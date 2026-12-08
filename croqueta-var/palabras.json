@@ -1,0 +1,702 @@
+[
+{
+"text": "¿Quién",
+"start": 0.06,
+"end": 0.38
+},
+{
+"text": "se",
+"start": 0.38,
+"end": 0.51
+},
+{
+"text": "llevó",
+"start": 0.51,
+"end": 0.83
+},
+{
+"text": "la",
+"start": 0.83,
+"end": 0.96
+},
+{
+"text": "última",
+"start": 0.96,
+"end": 1.36
+},
+{
+"text": "croqueta",
+"start": 1.36,
+"end": 1.89
+},
+{
+"text": "de",
+"start": 1.89,
+"end": 1.96
+},
+{
+"text": "Nochebuena?",
+"start": 2.04,
+"end": 2.94
+},
+{
+"text": "Mi",
+"start": 2.94,
+"end": 3.01
+},
+{
+"text": "abuela",
+"start": 3.32,
+"end": 3.71
+},
+{
+"text": "pidió",
+"start": 3.71,
+"end": 4.19
+},
+{
+"text": "el",
+"start": 4.19,
+"end": 4.38
+},
+{
+"text": "VAR.",
+"start": 4.38,
+"end": 4.9
+},
+{
+"text": "Minuto",
+"start": 4.98,
+"end": 5.48
+},
+{
+"text": "noventa.",
+"start": 5.48,
+"end": 6.15
+},
+{
+"text": "Queda",
+"start": 6.22,
+"end": 6.69
+},
+{
+"text": "una",
+"start": 6.69,
+"end": 6.95
+},
+{
+"text": "croqueta.",
+"start": 7.03,
+"end": 7.6
+},
+{
+"text": "Mi",
+"start": 7.6,
+"end": 7.68
+},
+{
+"text": "tía",
+"start": 7.74,
+"end": 7.95
+},
+{
+"text": "planta",
+"start": 7.95,
+"end": 8.39
+},
+{
+"text": "una",
+"start": 8.39,
+"end": 8.57
+},
+{
+"text": "servilleta",
+"start": 8.65,
+"end": 9.34
+},
+{
+"text": "al",
+"start": 9.34,
+"end": 9.45
+},
+{
+"text": "lado",
+"start": 9.55,
+"end": 9.77
+},
+{
+"text": "para",
+"start": 9.77,
+"end": 10.06
+},
+{
+"text": "reservarla.",
+"start": 10.06,
+"end": 11.1
+},
+{
+"text": "Mi",
+"start": 11.1,
+"end": 11.18
+},
+{
+"text": "primo",
+"start": 11.45,
+"end": 11.55
+},
+{
+"text": "ve",
+"start": 11.63,
+"end": 11.78
+},
+{
+"text": "el",
+"start": 11.78,
+"end": 11.91
+},
+{
+"text": "hueco",
+"start": 11.96,
+"end": 12.31
+},
+{
+"text": "y",
+"start": 12.31,
+"end": 12.37
+},
+{
+"text": "entra",
+"start": 12.52,
+"end": 12.76
+},
+{
+"text": "con",
+"start": 12.76,
+"end": 12.95
+},
+{
+"text": "el",
+"start": 13.01,
+"end": 13.14
+},
+{
+"text": "tenedor.",
+"start": 13.14,
+"end": 13.96
+},
+{
+"text": "Justo",
+"start": 13.96,
+"end": 14.36
+},
+{
+"text": "cuando",
+"start": 14.47,
+"end": 14.78
+},
+{
+"text": "va",
+"start": 14.86,
+"end": 15
+},
+{
+"text": "a",
+"start": 15.01,
+"end": 15.09
+},
+{
+"text": "pincharla,",
+"start": 15.09,
+"end": 15.94
+},
+{
+"text": "mi",
+"start": 15.97,
+"end": 16.13
+},
+{
+"text": "tío",
+"start": 16.13,
+"end": 16.31
+},
+{
+"text": "se",
+"start": 16.43,
+"end": 16.53
+},
+{
+"text": "levanta",
+"start": 16.53,
+"end": 17.1
+},
+{
+"text": "a",
+"start": 17.1,
+"end": 17.15
+},
+{
+"text": "brindar.",
+"start": 17.23,
+"end": 17.84
+},
+{
+"text": "Su",
+"start": 18.03,
+"end": 18.08
+},
+{
+"text": "jersey",
+"start": 18.22,
+"end": 18.63
+},
+{
+"text": "tapa",
+"start": 18.63,
+"end": 18.83
+},
+{
+"text": "toda",
+"start": 18.95,
+"end": 19.23
+},
+{
+"text": "la",
+"start": 19.38,
+"end": 19.43
+},
+{
+"text": "jugada.",
+"start": 19.43,
+"end": 20.15
+},
+{
+"text": "Cuando",
+"start": 20.15,
+"end": 20.39
+},
+{
+"text": "se",
+"start": 20.39,
+"end": 20.84
+},
+{
+"text": "sienta…",
+"start": 20.84,
+"end": 21.44
+},
+{
+"text": "el",
+"start": 21.44,
+"end": 21.58
+},
+{
+"text": "plato",
+"start": 21.66,
+"end": 21.96
+},
+{
+"text": "está",
+"start": 22.09,
+"end": 22.25
+},
+{
+"text": "vacío.",
+"start": 22.34,
+"end": 23.13
+},
+{
+"text": "Todos",
+"start": 24.06,
+"end": 24.25
+},
+{
+"text": "señalan",
+"start": 24.25,
+"end": 24.79
+},
+{
+"text": "al",
+"start": 24.79,
+"end": 24.94
+},
+{
+"text": "primo.",
+"start": 24.94,
+"end": 25.56
+},
+{
+"text": "Tenedor",
+"start": 25.56,
+"end": 26.09
+},
+{
+"text": "limpio.",
+"start": 26.09,
+"end": 26.78
+},
+{
+"text": "Vamos",
+"start": 26.78,
+"end": 26.87
+},
+{
+"text": "al",
+"start": 27.26,
+"end": 27.32
+},
+{
+"text": "reflejo",
+"start": 27.32,
+"end": 27.86
+},
+{
+"text": "del",
+"start": 27.86,
+"end": 28.09
+},
+{
+"text": "horno.",
+"start": 28.09,
+"end": 28.7
+},
+{
+"text": "Ahí,",
+"start": 28.7,
+"end": 28.92
+},
+{
+"text": "a",
+"start": 28.92,
+"end": 28.97
+},
+{
+"text": "la",
+"start": 29.12,
+"end": 29.15
+},
+{
+"text": "izquierda.",
+"start": 29.15,
+"end": 30.043
+},
+{
+"text": "¿Veis",
+"start": 30.043,
+"end": 30.44
+},
+{
+"text": "esa",
+"start": 30.47,
+"end": 30.67
+},
+{
+"text": "mano",
+"start": 30.67,
+"end": 30.98
+},
+{
+"text": "con",
+"start": 30.98,
+"end": 31.21
+},
+{
+"text": "el",
+"start": 31.21,
+"end": 31.29
+},
+{
+"text": "anillo",
+"start": 31.38,
+"end": 31.82
+},
+{
+"text": "rojo?",
+"start": 31.82,
+"end": 32.35
+},
+{
+"text": "Ese",
+"start": 32.35,
+"end": 32.57
+},
+{
+"text": "anillo",
+"start": 32.57,
+"end": 33.03
+},
+{
+"text": "es",
+"start": 33.03,
+"end": 33.18
+},
+{
+"text": "de",
+"start": 33.18,
+"end": 33.31
+},
+{
+"text": "mi",
+"start": 33.41,
+"end": 33.48
+},
+{
+"text": "abuela.",
+"start": 33.48,
+"end": 34.09
+},
+{
+"text": "La",
+"start": 34.09,
+"end": 34.23
+},
+{
+"text": "árbitra.",
+"start": 34.24,
+"end": 35.4
+},
+{
+"text": "Ella",
+"start": 35.4,
+"end": 35.69
+},
+{
+"text": "mira",
+"start": 35.69,
+"end": 35.98
+},
+{
+"text": "la",
+"start": 35.98,
+"end": 36.12
+},
+{
+"text": "repetición,",
+"start": 36.12,
+"end": 36.99
+},
+{
+"text": "abre",
+"start": 36.99,
+"end": 37.27
+},
+{
+"text": "su",
+"start": 37.28,
+"end": 37.42
+},
+{
+"text": "servilleta",
+"start": 37.42,
+"end": 38.12
+},
+{
+"text": "y",
+"start": 38.12,
+"end": 38.31
+},
+{
+"text": "ahí",
+"start": 38.31,
+"end": 38.44
+},
+{
+"text": "está",
+"start": 38.44,
+"end": 38.73
+},
+{
+"text": "la",
+"start": 38.73,
+"end": 38.87
+},
+{
+"text": "croqueta.",
+"start": 38.87,
+"end": 39.78
+},
+{
+"text": "Mi",
+"start": 39.78,
+"end": 39.95
+},
+{
+"text": "abuela",
+"start": 39.95,
+"end": 40.47
+},
+{
+"text": "pide",
+"start": 40.47,
+"end": 40.8
+},
+{
+"text": "silencio.",
+"start": 40.81,
+"end": 41.7
+},
+{
+"text": "«Sí,",
+"start": 41.88,
+"end": 42.13
+},
+{
+"text": "ha",
+"start": 42.13,
+"end": 42.27
+},
+{
+"text": "sido",
+"start": 42.29,
+"end": 42.61
+},
+{
+"text": "mano.",
+"start": 42.61,
+"end": 43.09
+},
+{
+"text": "Y",
+"start": 43.24,
+"end": 43.293
+},
+{
+"text": "el",
+"start": 43.293,
+"end": 43.4
+},
+{
+"text": "que",
+"start": 43.4,
+"end": 43.62
+},
+{
+"text": "proteste",
+"start": 43.63,
+"end": 44.25
+},
+{
+"text": "se",
+"start": 44.25,
+"end": 44.29
+},
+{
+"text": "queda",
+"start": 44.7,
+"end": 44.82
+},
+{
+"text": "sin",
+"start": 44.82,
+"end": 45.05
+},
+{
+"text": "turrón».",
+"start": 45.06,
+"end": 45.81
+},
+{
+"text": "Señoras",
+"start": 45.81,
+"end": 46.285
+},
+{
+"text": "y",
+"start": 46.285,
+"end": 46.76
+},
+{
+"text": "señores,",
+"start": 46.76,
+"end": 47.52
+},
+{
+"text": "la",
+"start": 47.52,
+"end": 47.72
+},
+{
+"text": "árbitra",
+"start": 47.72,
+"end": 48.42
+},
+{
+"text": "se",
+"start": 48.44,
+"end": 48.62
+},
+{
+"text": "acaba",
+"start": 48.62,
+"end": 49.12
+},
+{
+"text": "de",
+"start": 49.12,
+"end": 49.32
+},
+{
+"text": "comer",
+"start": 49.32,
+"end": 49.56
+},
+{
+"text": "el",
+"start": 49.96,
+"end": 50.02
+},
+{
+"text": "balón.",
+"start": 50.02,
+"end": 50.88
+},
+{
+"text": "Comenta",
+"start": 50.88,
+"end": 51.42
+},
+{
+"text": "quién",
+"start": 51.42,
+"end": 51.61
+},
+{
+"text": "se",
+"start": 51.82,
+"end": 51.96
+},
+{
+"text": "come",
+"start": 51.96,
+"end": 52.27
+},
+{
+"text": "la",
+"start": 52.27,
+"end": 52.42
+},
+{
+"text": "última",
+"start": 52.42,
+"end": 52.86
+},
+{
+"text": "croqueta",
+"start": 52.88,
+"end": 53.75
+},
+{
+"text": "en",
+"start": 54.06,
+"end": 54.1
+},
+{
+"text": "tu",
+"start": 54.1,
+"end": 54.33
+},
+{
+"text": "casa.",
+"start": 54.34,
+"end": 54.82
+}
+]
