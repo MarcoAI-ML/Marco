@@ -3,25 +3,25 @@
 **Nombre:** Animia
 **Usuario (igual en las dos redes):** @animia (si está cogido: @animia.tv, @soyanimia o @animia.es)
 
-> **Actualizado:** el canal se centra en la serie «El VAR de casa» (ver `ESTRATEGIA.md`). Usa estas versiones; las de debajo eran las del canal general.
+> **Actualizado:** el canal se centra en la serie «Sube de nivel» (ver `ESTRATEGIA.md`). Usa estas versiones; las de debajo eran las del canal general.
 
 ### TikTok (serie)
 
-`Dramas familiares narrados como un partido ⚽🟥 El VAR de casa` (61)
+`Leo sube del nivel 1 al 100 ⚔️ Un poder nuevo en cada episodio ✨` (64)
 
 ### YouTube (serie)
 
 ```
 Bienvenido a Animia ✨
 
-⚽ El VAR de casa: los dramas de tu familia narrados como un partido de fútbol. La última croqueta, el mando de la tele, quién no fregó… revisados por el VAR, con la abuela de árbitra.
+⚔️ Sube de nivel: Leo es un chaval normal hasta que le aparece el Sistema. Del nivel 1 al 100, un episodio cada vez, aprendiendo un poder nuevo con sus maestros… y con su rival siempre un nivel por delante.
 
 🎬 Episodios nuevos cada semana
-💬 Cuéntanos qué pasa en tu casa: la mejor historia sale en el próximo episodio
-🔔 Suscríbete para no perderte ninguna jugada
+💬 Comenta qué habilidad debería aprender Leo: la más votada sale en un episodio
+🔔 Suscríbete y sube de nivel con él
 ```
 
-**Primer comentario fijado:** `¿Quién es el árbitro en tu casa? 👇 La mejor historia sale en el próximo episodio`
+**Primer comentario fijado:** `¿Qué habilidad debería aprender Leo después? 👇 La más votada sale en un episodio`
 
 ## Versión anterior (canal general)
 
