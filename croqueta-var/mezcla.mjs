@@ -9,10 +9,13 @@ const { dur, sfx } = JSON.parse(fs.readFileSync("sfx.json", "utf8"));
 const VOZ = "assets/voz.wav", MUSICA = "assets/bgm/musica.wav", OUT = "assets/mezcla.wav";
 // nombre del efecto en sfx.json -> archivo, volumen extra y si se alinea por el pico o por el inicio
 const MAPA = {
-  impacto: ["impact-bass-1", 1.0], whoosh1: ["whoosh", 0.8], whoosh2: ["whoosh-short", 0.8], pop: ["pop", 0.7], magia: ["sparkle", 0.6],
-  puerta: ["impact-bass-2", 0.5], alarma: ["ping", 0.6], tick: ["click-soft", 0.8], nivel: ["chime", 0.55], grave: ["impact-bass-2", 0.7],
-  teclado: ["typing", 0.5, "inicio"], caida: ["impact-bass-1", 0.45], notif: ["notification", 0.5, "inicio"], punch: ["click", 0.7],
-  riser: ["riser", 0.45], click: ["click", 1.0],
+  impacto: ["impact-bass-1", 0.9], whoosh1: ["whoosh", 0.8], whoosh2: ["whoosh-short", 0.8], pop: ["pop", 0.7], magia: ["sparkle", 0.6],
+  tick: ["click-soft", 0.8], nivel: ["chime", 0.55], grave: ["impact-bass-2", 0.7], golpe: ["impact-bass-1", 0.6], sello: ["impact-bass-2", 0.55],
+  teclado: ["typing", 0.5, "inicio"], riser: ["riser", 0.45], click: ["click", 1.0], rebobinar: ["whoosh-cinematic", 0.5, "inicio"], pausa: ["click-soft", 1.0],
+  // sintetizados con ffmpeg (ver COMO-REHACERLO.md)
+  silbato: ["silbato.wav", 0.5, "inicio"], silbato_final: ["silbato_final.wav", 0.5, "inicio"], pitido: ["pitido.wav", 0.45, "inicio"],
+  grada: ["grada.wav", 0.45, "inicio"], brindis: ["brindis.wav", 0.6], mordisco: ["mordisco.wav", 0.7, "inicio"], shh: ["shh.wav", 0.6, "inicio"],
+  candado: ["candado.wav", 0.7, "inicio"],
 };
 const ff = (args) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", ...args], { maxBuffer: 1 << 28 });
 
@@ -42,7 +45,7 @@ if (hayMusica) mezclar.push("[mus]");
 sfx.forEach((e, i) => {
   const [name, gain, modo] = MAPA[e.s] || [];
   if (!name) { console.warn("efecto sin archivo:", e.s); return; }
-  const file = `assets/sfx/${name}.mp3`;
+  const file = `assets/sfx/${name.includes(".") ? name : name + ".mp3"}`;
   const off = modo === "inicio" ? 0 : pico(file);
   let start = e.t + 1 / 30 - off; // el pico, un fotograma después de la imagen
   let trim = 0; if (start < 0) { trim = -start; start = 0; }

@@ -2,7 +2,7 @@
 import sys, numpy as np, soundfile as sf, torch
 from transformers import AutoProcessor, MusicgenForConditionalGeneration
 torch.manual_seed(7)
-PROMPT = "epic heroic video game adventure soundtrack, driving drums, bright synth arpeggio, orchestral strings, building energy, 120 bpm, no vocals"
+PROMPT = "playful comedic christmas tune, sleigh bells, pizzicato strings, glockenspiel, light bouncy bass, cheerful, 112 bpm, no vocals"
 proc = AutoProcessor.from_pretrained("facebook/musicgen-small")
 model = MusicgenForConditionalGeneration.from_pretrained("facebook/musicgen-small")
 inputs = proc(text=[PROMPT], padding=True, return_tensors="pt")

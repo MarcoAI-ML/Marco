@@ -1,830 +1,830 @@
 [
   {
     "text": "¿Quién",
-    "start": 0.06,
-    "end": 0.38,
+    "start": 0,
+    "end": 0.32,
     "id": "w0"
   },
   {
     "text": "se",
-    "start": 0.38,
-    "end": 0.51,
+    "start": 0.32,
+    "end": 0.43,
     "id": "w1"
   },
   {
     "text": "llevó",
-    "start": 0.51,
-    "end": 0.83,
+    "start": 0.43,
+    "end": 0.69,
     "id": "w2"
   },
   {
     "text": "la",
-    "start": 0.83,
-    "end": 0.96,
+    "start": 0.7,
+    "end": 0.81,
     "id": "w3"
   },
   {
     "text": "última",
-    "start": 0.96,
-    "end": 1.36,
+    "start": 0.81,
+    "end": 1.08,
     "id": "w4"
   },
   {
     "text": "croqueta",
-    "start": 1.36,
-    "end": 1.89,
+    "start": 1.16,
+    "end": 1.52,
     "id": "w5"
   },
   {
     "text": "de",
-    "start": 1.89,
-    "end": 1.96,
+    "start": 1.6,
+    "end": 1.68,
     "id": "w6"
   },
   {
     "text": "Nochebuena?",
-    "start": 2.04,
-    "end": 2.94,
+    "start": 1.68,
+    "end": 2.48,
     "id": "w7"
   },
   {
     "text": "Mi",
-    "start": 2.94,
-    "end": 3.01,
+    "start": 2.48,
+    "end": 2.52,
     "id": "w8"
   },
   {
     "text": "abuela",
-    "start": 3.32,
-    "end": 3.71,
+    "start": 2.78,
+    "end": 3.09,
     "id": "w9"
   },
   {
     "text": "pidió",
-    "start": 3.71,
-    "end": 4.19,
+    "start": 3.09,
+    "end": 3.47,
     "id": "w10"
   },
   {
     "text": "el",
-    "start": 4.19,
-    "end": 4.38,
+    "start": 3.47,
+    "end": 3.62,
     "id": "w11"
   },
   {
     "text": "VAR.",
-    "start": 4.38,
-    "end": 4.9,
+    "start": 3.62,
+    "end": 4.13,
     "id": "w12"
   },
   {
     "text": "Minuto",
-    "start": 4.98,
-    "end": 5.48,
+    "start": 4.13,
+    "end": 4.52,
     "id": "w13"
   },
   {
     "text": "90.",
-    "start": 5.48,
-    "end": 6.15,
+    "start": 4.52,
+    "end": 5.02,
     "id": "w14"
   },
   {
     "text": "Queda",
-    "start": 6.22,
-    "end": 6.69,
+    "start": 5.09,
+    "end": 5.5,
     "id": "w15"
   },
   {
     "text": "una",
-    "start": 6.69,
-    "end": 6.95,
+    "start": 5.5,
+    "end": 5.73,
     "id": "w16"
   },
   {
     "text": "croqueta.",
-    "start": 7.03,
-    "end": 7.6,
+    "start": 5.8,
+    "end": 6.24,
     "id": "w17"
   },
   {
     "text": "Mi",
-    "start": 7.6,
-    "end": 7.68,
+    "start": 6.24,
+    "end": 6.3,
     "id": "w18"
   },
   {
     "text": "tía",
-    "start": 7.74,
-    "end": 7.95,
+    "start": 6.4,
+    "end": 6.54,
     "id": "w19"
   },
   {
     "text": "planta",
-    "start": 7.95,
-    "end": 8.39,
+    "start": 6.54,
+    "end": 6.91,
     "id": "w20"
   },
   {
     "text": "una",
-    "start": 8.39,
-    "end": 8.57,
+    "start": 6.93,
+    "end": 7.09,
     "id": "w21"
   },
   {
     "text": "servilleta",
-    "start": 8.65,
-    "end": 9.34,
+    "start": 7.09,
+    "end": 7.69,
     "id": "w22"
   },
   {
     "text": "al",
-    "start": 9.34,
-    "end": 9.45,
+    "start": 7.7,
+    "end": 7.82,
     "id": "w23"
   },
   {
     "text": "lado",
-    "start": 9.55,
-    "end": 9.77,
+    "start": 7.82,
+    "end": 8.07,
     "id": "w24"
   },
   {
     "text": "para",
-    "start": 9.77,
-    "end": 10.06,
+    "start": 8.07,
+    "end": 8.31,
     "id": "w25"
   },
   {
     "text": "reservarla.",
-    "start": 10.06,
-    "end": 11.1,
+    "start": 8.31,
+    "end": 9.18,
     "id": "w26"
   },
   {
     "text": "Mi",
-    "start": 11.1,
-    "end": 11.18,
+    "start": 9.18,
+    "end": 9.25,
     "id": "w27"
   },
   {
     "text": "primo",
-    "start": 11.45,
-    "end": 11.55,
+    "start": 9.47,
+    "end": 9.57,
     "id": "w28"
   },
   {
     "text": "ve",
-    "start": 11.63,
-    "end": 11.78,
+    "start": 9.65,
+    "end": 9.73,
     "id": "w29"
   },
   {
     "text": "el",
-    "start": 11.78,
-    "end": 11.91,
+    "start": 9.73,
+    "end": 9.84,
     "id": "w30"
   },
   {
     "text": "hueco",
-    "start": 11.96,
-    "end": 12.31,
+    "start": 9.85,
+    "end": 10.16,
     "id": "w31"
   },
   {
     "text": "y",
-    "start": 12.31,
-    "end": 12.37,
+    "start": 10.16,
+    "end": 10.21,
     "id": "w32"
   },
   {
     "text": "entra",
-    "start": 12.52,
-    "end": 12.76,
+    "start": 10.33,
+    "end": 10.52,
     "id": "w33"
   },
   {
     "text": "con",
-    "start": 12.76,
-    "end": 12.95,
+    "start": 10.53,
+    "end": 10.69,
     "id": "w34"
   },
   {
     "text": "el",
-    "start": 13.01,
-    "end": 13.14,
+    "start": 10.75,
+    "end": 10.84,
     "id": "w35"
   },
   {
     "text": "tenedor.",
-    "start": 13.14,
-    "end": 13.96,
+    "start": 10.84,
+    "end": 11.53,
     "id": "w36"
   },
   {
     "text": "Justo",
-    "start": 13.96,
-    "end": 14.36,
+    "start": 11.53,
+    "end": 11.85,
     "id": "w37"
   },
   {
     "text": "cuando",
-    "start": 14.47,
-    "end": 14.78,
+    "start": 11.93,
+    "end": 12.16,
     "id": "w38"
   },
   {
     "text": "va",
-    "start": 14.86,
-    "end": 15,
+    "start": 12.23,
+    "end": 12.35,
     "id": "w39"
   },
   {
     "text": "a",
-    "start": 15.01,
-    "end": 15.09,
+    "start": 12.35,
+    "end": 12.41,
     "id": "w40"
   },
   {
     "text": "pincharla,",
-    "start": 15.09,
-    "end": 15.94,
+    "start": 12.41,
+    "end": 13.07,
     "id": "w41"
   },
   {
     "text": "mi",
-    "start": 15.97,
-    "end": 16.13,
+    "start": 13.11,
+    "end": 13.21,
     "id": "w42"
   },
   {
     "text": "tío",
-    "start": 16.13,
-    "end": 16.31,
+    "start": 13.21,
+    "end": 13.35,
     "id": "w43"
   },
   {
     "text": "se",
-    "start": 16.43,
-    "end": 16.53,
+    "start": 13.45,
+    "end": 13.51,
     "id": "w44"
   },
   {
     "text": "levanta",
-    "start": 16.53,
-    "end": 17.1,
+    "start": 13.51,
+    "end": 13.95,
     "id": "w45"
   },
   {
     "text": "a",
-    "start": 17.1,
-    "end": 17.15,
+    "start": 13.95,
+    "end": 14.01,
     "id": "w46"
   },
   {
     "text": "brindar.",
-    "start": 17.23,
-    "end": 17.84,
+    "start": 14.01,
+    "end": 14.61,
     "id": "w47"
   },
   {
     "text": "Su",
-    "start": 18.03,
-    "end": 18.08,
+    "start": 14.61,
+    "end": 14.91,
     "id": "w48"
   },
   {
     "text": "jersey",
-    "start": 18.22,
-    "end": 18.63,
+    "start": 14.91,
+    "end": 15.13,
     "id": "w49"
   },
   {
     "text": "tapa",
-    "start": 18.63,
-    "end": 18.83,
+    "start": 15.13,
+    "end": 15.38,
     "id": "w50"
   },
   {
     "text": "toda",
-    "start": 18.95,
-    "end": 19.23,
+    "start": 15.38,
+    "end": 15.61,
     "id": "w51"
   },
   {
     "text": "la",
-    "start": 19.38,
-    "end": 19.43,
+    "start": 15.69,
+    "end": 15.75,
     "id": "w52"
   },
   {
     "text": "jugada.",
-    "start": 19.43,
-    "end": 20.15,
+    "start": 15.85,
+    "end": 16.31,
     "id": "w53"
   },
   {
     "text": "Cuando",
-    "start": 20.15,
-    "end": 20.39,
+    "start": 16.31,
+    "end": 16.61,
     "id": "w54"
   },
   {
     "text": "se",
-    "start": 20.39,
-    "end": 20.84,
+    "start": 16.75,
+    "end": 16.8,
     "id": "w55"
   },
   {
     "text": "sienta,",
-    "start": 20.84,
-    "end": 21.44,
+    "start": 16.88,
+    "end": 17.31,
     "id": "w56"
   },
   {
     "text": "el",
-    "start": 21.44,
-    "end": 21.58,
+    "start": 17.31,
+    "end": 17.43,
     "id": "w57"
   },
   {
     "text": "plato",
-    "start": 21.66,
-    "end": 21.96,
+    "start": 17.43,
+    "end": 17.74,
     "id": "w58"
   },
   {
     "text": "está",
-    "start": 22.09,
-    "end": 22.25,
+    "start": 17.74,
+    "end": 17.99,
     "id": "w59"
   },
   {
     "text": "vacío.",
-    "start": 22.34,
-    "end": 23.13,
+    "start": 17.99,
+    "end": 18.73,
     "id": "w60"
   },
   {
     "text": "Todos",
-    "start": 24.06,
-    "end": 24.25,
+    "start": 20.11,
+    "end": 20.18,
     "id": "w61"
   },
   {
     "text": "señalan",
-    "start": 24.25,
-    "end": 24.79,
+    "start": 20.18,
+    "end": 20.6,
     "id": "w62"
   },
   {
     "text": "al",
-    "start": 24.79,
-    "end": 24.94,
+    "start": 20.6,
+    "end": 20.72,
     "id": "w63"
   },
   {
     "text": "primo.",
-    "start": 24.94,
-    "end": 25.56,
+    "start": 20.72,
+    "end": 21.2,
     "id": "w64"
   },
   {
     "text": "Tenedor",
-    "start": 25.56,
-    "end": 26.09,
+    "start": 21.2,
+    "end": 21.56,
     "id": "w65"
   },
   {
     "text": "limpio.",
-    "start": 26.09,
-    "end": 26.78,
+    "start": 21.63,
+    "end": 22.16,
     "id": "w66"
   },
   {
     "text": "Vamos",
-    "start": 26.78,
-    "end": 26.87,
+    "start": 22.16,
+    "end": 22.4,
     "id": "w67"
   },
   {
     "text": "al",
-    "start": 27.26,
-    "end": 27.32,
+    "start": 22.4,
+    "end": 22.73,
     "id": "w68"
   },
   {
     "text": "reflejo",
-    "start": 27.32,
-    "end": 27.86,
+    "start": 22.73,
+    "end": 23,
     "id": "w69"
   },
   {
     "text": "del",
-    "start": 27.86,
-    "end": 28.09,
+    "start": 23,
+    "end": 23.13,
     "id": "w70"
   },
   {
     "text": "horno.",
-    "start": 28.09,
-    "end": 28.7,
+    "start": 23.23,
+    "end": 23.63,
     "id": "w71"
   },
   {
     "text": "Ahí",
-    "start": 28.7,
-    "end": 28.92,
+    "start": 23.66,
+    "end": 23.84,
     "id": "w72"
   },
   {
     "text": "a",
-    "start": 28.92,
-    "end": 28.97,
+    "start": 23.84,
+    "end": 23.9,
     "id": "w73"
   },
   {
     "text": "la",
-    "start": 29.12,
-    "end": 29.15,
+    "start": 23.9,
+    "end": 24.02,
     "id": "w74"
   },
   {
     "text": "izquierda.¿Veis",
-    "start": 29.15,
-    "end": 30.44,
+    "start": 24.02,
+    "end": 25.05,
     "id": "w75"
   },
   {
     "text": "esa",
-    "start": 30.47,
-    "end": 30.67,
+    "start": 25.05,
+    "end": 25.29,
     "id": "w76"
   },
   {
     "text": "mano",
-    "start": 30.67,
-    "end": 30.98,
+    "start": 25.29,
+    "end": 25.47,
     "id": "w77"
   },
   {
     "text": "con",
-    "start": 30.98,
-    "end": 31.21,
+    "start": 25.47,
+    "end": 25.61,
     "id": "w78"
   },
   {
     "text": "el",
-    "start": 31.21,
-    "end": 31.29,
+    "start": 25.68,
+    "end": 25.77,
     "id": "w79"
   },
   {
     "text": "anillo",
-    "start": 31.38,
-    "end": 31.82,
+    "start": 25.77,
+    "end": 26.13,
     "id": "w80"
   },
   {
     "text": "rojo?",
-    "start": 31.82,
-    "end": 32.35,
+    "start": 26.13,
+    "end": 26.49,
     "id": "w81"
   },
   {
     "text": "Ese",
-    "start": 32.35,
-    "end": 32.57,
+    "start": 26.58,
+    "end": 26.71,
     "id": "w82"
   },
   {
     "text": "anillo",
-    "start": 32.57,
-    "end": 33.03,
+    "start": 26.81,
+    "end": 27.09,
     "id": "w83"
   },
   {
     "text": "es",
-    "start": 33.03,
-    "end": 33.18,
+    "start": 27.09,
+    "end": 27.21,
     "id": "w84"
   },
   {
     "text": "de",
-    "start": 33.18,
-    "end": 33.31,
+    "start": 27.21,
+    "end": 27.33,
     "id": "w85"
   },
   {
     "text": "mi",
-    "start": 33.41,
-    "end": 33.48,
+    "start": 27.33,
+    "end": 27.45,
     "id": "w86"
   },
   {
     "text": "abuela,",
-    "start": 33.48,
-    "end": 34.09,
+    "start": 27.45,
+    "end": 27.93,
     "id": "w87"
   },
   {
     "text": "la",
-    "start": 34.09,
-    "end": 34.23,
+    "start": 27.93,
+    "end": 28.05,
     "id": "w88"
   },
   {
     "text": "árbitra.",
-    "start": 34.24,
-    "end": 35.4,
+    "start": 28.05,
+    "end": 28.9,
     "id": "w89"
   },
   {
     "text": "Ella",
-    "start": 35.4,
-    "end": 35.69,
+    "start": 28.92,
+    "end": 29.11,
     "id": "w90"
   },
   {
     "text": "mira",
-    "start": 35.69,
-    "end": 35.98,
+    "start": 29.35,
+    "end": 29.38,
     "id": "w91"
   },
   {
     "text": "la",
-    "start": 35.98,
-    "end": 36.12,
+    "start": 29.38,
+    "end": 29.45,
     "id": "w92"
   },
   {
     "text": "repetición,",
-    "start": 36.12,
-    "end": 36.99,
+    "start": 29.53,
+    "end": 30.09,
     "id": "w93"
   },
   {
     "text": "abre",
-    "start": 36.99,
-    "end": 37.27,
+    "start": 30.21,
+    "end": 30.4,
     "id": "w94"
   },
   {
     "text": "su",
-    "start": 37.28,
-    "end": 37.42,
+    "start": 30.4,
+    "end": 30.51,
     "id": "w95"
   },
   {
     "text": "servilleta",
-    "start": 37.42,
-    "end": 38.12,
+    "start": 30.51,
+    "end": 31.08,
     "id": "w96"
   },
   {
     "text": "y",
-    "start": 38.12,
-    "end": 38.31,
+    "start": 31.08,
+    "end": 31.13,
     "id": "w97"
   },
   {
     "text": "ahí",
-    "start": 38.31,
-    "end": 38.44,
+    "start": 31.13,
+    "end": 31.3,
     "id": "w98"
   },
   {
     "text": "está",
-    "start": 38.44,
-    "end": 38.73,
+    "start": 31.3,
+    "end": 31.43,
     "id": "w99"
   },
   {
     "text": "la",
-    "start": 38.73,
-    "end": 38.87,
+    "start": 31.55,
+    "end": 31.64,
     "id": "w100"
   },
   {
     "text": "croqueta.",
-    "start": 38.87,
-    "end": 39.78,
+    "start": 31.81,
+    "end": 32.31,
     "id": "w101"
   },
   {
     "text": "Mi",
-    "start": 39.78,
-    "end": 39.95,
+    "start": 32.32,
+    "end": 32.46,
     "id": "w102"
   },
   {
     "text": "abuela",
-    "start": 39.95,
-    "end": 40.47,
+    "start": 32.46,
+    "end": 32.88,
     "id": "w103"
   },
   {
     "text": "pide",
-    "start": 40.47,
-    "end": 40.8,
+    "start": 32.88,
+    "end": 33.16,
     "id": "w104"
   },
   {
     "text": "silencio.",
-    "start": 40.81,
-    "end": 41.7,
+    "start": 33.16,
+    "end": 33.91,
     "id": "w105"
   },
   {
     "text": "Sí,",
-    "start": 41.88,
-    "end": 42.13,
+    "start": 33.98,
+    "end": 34.22,
     "id": "w106"
   },
   {
     "text": "ha",
-    "start": 42.13,
-    "end": 42.27,
+    "start": 34.22,
+    "end": 34.34,
     "id": "w107"
   },
   {
     "text": "sido",
-    "start": 42.29,
-    "end": 42.61,
+    "start": 34.35,
+    "end": 34.49,
     "id": "w108"
   },
   {
     "text": "mano.",
-    "start": 42.61,
-    "end": 43.09,
+    "start": 34.79,
+    "end": 35.09,
     "id": "w109"
   },
   {
     "text": "Yel",
-    "start": 43.24,
-    "end": 43.4,
+    "start": 35.09,
+    "end": 35.28,
     "id": "w110"
   },
   {
     "text": "que",
-    "start": 43.4,
-    "end": 43.62,
+    "start": 35.28,
+    "end": 35.48,
     "id": "w111"
   },
   {
     "text": "proteste",
-    "start": 43.63,
-    "end": 44.25,
+    "start": 35.48,
+    "end": 36.01,
     "id": "w112"
   },
   {
     "text": "se",
-    "start": 44.25,
-    "end": 44.29,
+    "start": 36.01,
+    "end": 36.14,
     "id": "w113"
   },
   {
     "text": "queda",
-    "start": 44.7,
-    "end": 44.82,
+    "start": 36.14,
+    "end": 36.45,
     "id": "w114"
   },
   {
     "text": "sin",
-    "start": 44.82,
-    "end": 45.05,
+    "start": 36.45,
+    "end": 36.52,
     "id": "w115"
   },
   {
     "text": "turrón.",
-    "start": 45.06,
-    "end": 45.81,
+    "start": 36.84,
+    "end": 37.34,
     "id": "w116"
   },
   {
     "text": "Señoras",
-    "start": 45.81,
-    "end": 46.285,
+    "start": 37.34,
+    "end": 37.71,
     "id": "w117"
   },
   {
     "text": "y",
-    "start": 46.285,
-    "end": 46.76,
+    "start": 37.71,
+    "end": 38.08,
     "id": "w118"
   },
   {
     "text": "señores,",
-    "start": 46.76,
-    "end": 47.52,
+    "start": 38.08,
+    "end": 38.6,
     "id": "w119"
   },
   {
     "text": "la",
-    "start": 47.52,
-    "end": 47.72,
+    "start": 38.6,
+    "end": 38.74,
     "id": "w120"
   },
   {
     "text": "árbitra",
-    "start": 47.72,
-    "end": 48.42,
+    "start": 38.75,
+    "end": 39.27,
     "id": "w121"
   },
   {
     "text": "se",
-    "start": 48.44,
-    "end": 48.62,
+    "start": 39.27,
+    "end": 39.42,
     "id": "w122"
   },
   {
     "text": "acaba",
-    "start": 48.62,
-    "end": 49.12,
+    "start": 39.42,
+    "end": 39.76,
     "id": "w123"
   },
   {
     "text": "de",
-    "start": 49.12,
-    "end": 49.32,
+    "start": 39.83,
+    "end": 39.94,
     "id": "w124"
   },
   {
     "text": "comer",
-    "start": 49.32,
-    "end": 49.56,
+    "start": 39.94,
+    "end": 40.3,
     "id": "w125"
   },
   {
     "text": "el",
-    "start": 49.96,
-    "end": 50.02,
+    "start": 40.31,
+    "end": 40.46,
     "id": "w126"
   },
   {
     "text": "balón.",
-    "start": 50.02,
-    "end": 50.88,
+    "start": 40.46,
+    "end": 41.05,
     "id": "w127"
   },
   {
     "text": "Comenta",
-    "start": 50.88,
-    "end": 51.42,
+    "start": 41.05,
+    "end": 41.57,
     "id": "w128"
   },
   {
     "text": "quién",
-    "start": 51.42,
-    "end": 51.61,
+    "start": 41.57,
+    "end": 41.94,
     "id": "w129"
   },
   {
     "text": "se",
-    "start": 51.82,
-    "end": 51.96,
+    "start": 41.94,
+    "end": 42.09,
     "id": "w130"
   },
   {
     "text": "come",
-    "start": 51.96,
-    "end": 52.27,
+    "start": 42.09,
+    "end": 42.27,
     "id": "w131"
   },
   {
     "text": "la",
-    "start": 52.27,
-    "end": 52.42,
+    "start": 42.44,
+    "end": 42.54,
     "id": "w132"
   },
   {
     "text": "última",
-    "start": 52.42,
-    "end": 52.86,
+    "start": 42.54,
+    "end": 42.99,
     "id": "w133"
   },
   {
-    "text": "croqueta.",
-    "start": 52.88,
-    "end": 53.75,
+    "text": "croqueta",
+    "start": 42.99,
+    "end": 43.58,
     "id": "w134"
   },
   {
-    "text": "En",
-    "start": 54.06,
-    "end": 54.1,
+    "text": "en",
+    "start": 43.59,
+    "end": 43.73,
     "id": "w135"
   },
   {
     "text": "tu",
-    "start": 54.1,
-    "end": 54.33,
+    "start": 43.73,
+    "end": 43.81,
     "id": "w136"
   },
   {
     "text": "casa.",
-    "start": 54.34,
-    "end": 54.82,
+    "start": 43.88,
+    "end": 44.33,
     "id": "w137"
   }
 ]

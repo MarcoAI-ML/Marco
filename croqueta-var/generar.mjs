@@ -68,6 +68,9 @@ const RING_A = handWorld(XA, FEET, -30, 1).map((v) => +v.toFixed(1)); // anillo 
 const REFL = { t0: C.vamos, base: -205, amp: 55, w: 4.2 };
 const RING_R = [+(REFL.base + REFL.amp * Math.sin((C.mano1 - C.vamos) * REFL.w) + 2).toFixed(1), 1378];
 
+const MOUTH_A = [1035, 985];
+const FORK_UP = handWorld(XP, FEET, -70, -1, [61, -178]).map((v, i) => +(v + (i ? -70 : 0)).toFixed(1)); // tenedor de pie en la mano del primo
+
 // ---------- la línea de tiza que une las jugadas ----------
 const NODES = [[1900, 1090], [XT, 800], [XP, 800], [XO, 800], [1900, 1090], [OVEN, 1000], [XA, 800]];
 const SEGS = NODES.slice(1).map((b, i) => { const a = NODES[i]; return [a, [(a[0] + b[0]) / 2, Math.min(a[1], b[1]) - 260], b]; });
@@ -87,13 +90,13 @@ const CAM_KEYS = [
   [C.tio + 0.5, 2380, 1080, 0.72], [C.brindar, 2420, 1070, 0.75], [C.brindar + 0.5, 2780, 985, 1.25], [C.jersey - 0.05, 2790, 985, 1.3],
   [C.jersey + 0.45, 2800, 964, 6.0], [C.cuando2, 2800, 968, 6.2], [C.cuando2 + 1.1, 1900, 1215, 1.7], [C.vacio, 1900, 1220, 1.8],
   [C.vacio + 0.35, 1900, 1225, 2.4], [C.todos - 0.55, 1900, 1228, 2.65], [C.todos - 0.05, 1900, 1140, 0.5],
-  [C.tenedor2 - 0.2, 1900, 1140, 0.5], [C.tenedor2 + 0.3, 2205, 1080, 2.2], [C.vamos, 2200, 1080, 2.3],
-  [C.horno, OVEN, 1260, 1.15], [C.ahi1, OVEN, 1265, 1.2], [C.ahi1 + 0.4, OVEN, 1330, 2.3], [C.izquierda, OVEN, 1330, 2.35],
+  [C.tenedor2 - 0.2, 1900, 1140, 0.5], [C.tenedor2 + 0.3, FORK_UP[0] + 20, FORK_UP[1] + 40, 2.2], [C.vamos, FORK_UP[0] + 20, FORK_UP[1] + 40, 2.3],
+  [C.horno, OVEN, 1260, 1.15], [C.ahi1, OVEN, 1265, 1.2], [Math.min(C.ahi1 + 0.4, C.izquierda - 0.05), OVEN, 1330, 2.3], [C.izquierda, OVEN, 1330, 2.35],
   [C.izquierda + 0.5, -195, 1345, 2.6], [C.anillo1, -195, 1345, 2.6], [C.anillo1 + 0.35, ...RING_R, 2.9], [C.rojo + 0.3, ...RING_R, 5.2],
   [C.anillo2 - 0.05, ...RING_R, 5.3], [C.anillo2 + 0.35, ...RING_A, 5.3], [C.abuela2, ...RING_A, 5.0], [C.abuela2 + 0.5, 1030, 1010, 1.3],
-  [C.ella, 1020, 1010, 1.3], [C.ella + 0.5, 720, 1010, 0.95], [C.abre - 0.1, 730, 1010, 0.98], [C.abre + 0.4, 1080, 1215, 2.0],
-  [C.croqueta3 + 0.3, 1085, 1215, 2.1], [C.croqueta3 + 0.8, 1300, 1100, 0.72], [C.pide, 1300, 1100, 0.72], [C.pide + 0.4, 1020, 1000, 1.3],
-  [C.si, 1030, 1000, 1.3], [C.mano2 + 0.3, 1010, 990, 1.35], [C.proteste - 0.4, 1010, 990, 1.35], [C.proteste, 1420, 1060, 1.25],
+  [C.ella, 1020, 1010, 1.3], [C.ella + 0.5, 720, 1010, 0.95], [C.abre - 0.1, 730, 1010, 0.98], [C.abre + 0.4, 1080, 1120, 1.6],
+  [C.croqueta3 + 0.3, 1085, 1120, 1.65], [C.croqueta3 + 0.8, 1300, 1100, 0.72], [C.pide, 1300, 1100, 0.72], [C.pide + 0.4, 1020, 1000, 1.3],
+  [C.si, 1030, 1000, 1.3], [Math.min(C.mano2 + 0.3, C.proteste - 0.45), 1010, 990, 1.35], [C.proteste - 0.4, 1010, 990, 1.35], [C.proteste, 1420, 1060, 1.25],
   [C.turron + 0.5, 1420, 1060, 1.3], [C.senoras, 1420, 1060, 1.3], [C.senoras + 0.6, 1900, 1140, 0.48], [C.arbitra2 - 0.1, 1900, 1140, 0.5],
   [C.arbitra2 + 0.4, 1040, 1000, 1.35], [C.comer, 1030, 990, 1.45], [C.balon, 1030, 990, 1.5], [C.balon + 0.25, 1030, 990, 1.25],
   [C.comenta, 1030, 990, 1.25], [C.comenta + 0.6, 1750, 1190, 0.55], [DUR + 1, 1760, 1190, 0.56],
@@ -147,7 +150,6 @@ const TIO = {
 const CHARS = [ABUELA, TIA, PRIMO, TIO];
 
 // ---------- objetos que se mueven: [t, x, y, giro, escalaX, escalaY, opacidad] ----------
-const MOUTH_A = [1035, 985];
 const PROPS = [
   { id: "crq", keys: [[0, ...CRQ, 0, 1, 1, 0], [C.croqueta2, CRQ[0], 1060, 0, 1, 1, 0], [C.croqueta2 + 0.02, CRQ[0], 1060, 0, 1, 1, 1],
     [C.croqueta2 + 0.3, ...CRQ, 0, 1.12, 0.84, 1], [C.croqueta2 + 0.42, CRQ[0], 1206, 0, 0.95, 1.06, 1], [C.croqueta2 + 0.55, ...CRQ, 0, 1, 1, 1],
@@ -156,8 +158,8 @@ const PROPS = [
     [C.arbitra2 + 0.9, ...MOUTH_A, -20, 0.6, 0.6, 1], [C.comer, ...MOUTH_A, -20, 0.6, 0.6, 1], [C.comer + 0.15, 1010, 988, -20, 0.1, 0.1, 0]] },
   { id: "fork", keys: [[0, 2190, 1150, -15, 1, 1, 0], [C.entra, 2190, 1150, -15, 1, 1, 0], [C.entra + 0.2, 2185, 1160, -12, 1, 1, 1],
     [C.pincharla, 1960, 1213, -4, 1, 1, 1], [C.tio, 1952, 1215, -4, 1, 1, 1], [C.jersey + 0.6, 1952, 1215, -4, 1, 1, 1], [C.jersey + 1.4, 2190, 1150, -15, 1, 1, 1],
-    [C.tenedor2 - 0.2, 2190, 1150, -15, 1, 1, 1], [C.tenedor2 + 0.3, 2200, 1070, 90, 1.15, 1.15, 1], [C.vamos + 0.2, 2200, 1070, 90, 1.15, 1.15, 1],
-    [C.vamos + 0.6, 2200, 1070, 90, 1.15, 1.15, 0]] },
+    [C.tenedor2 - 0.2, 2190, 1150, -15, 1, 1, 1], [C.tenedor2 + 0.3, ...FORK_UP, 90, 1.15, 1.15, 1], [C.vamos + 0.2, ...FORK_UP, 90, 1.15, 1.15, 1],
+    [C.vamos + 0.6, ...FORK_UP, 90, 1.15, 1.15, 0]] },
   { id: "napT", keys: [[0, 1560, 1214, -20, 1, 1, 0], [C.planta, 1560, 1214, -20, 1, 1, 0], [C.planta + 0.1, 1570, 1214, -20, 1, 1, 1], [C.servilleta1, 1806, 1234, 0, 1, 1, 1]] },
   { id: "napAf", keys: [[0, ...NAP, 0, 1, 1, 1], [C.servilleta2, ...NAP, 0, 1, 1, 1], [C.servilleta2 + 0.2, ...NAP, 0, 1, 0.2, 0]] },
   { id: "napAo", keys: [[0, ...NAP, 0, 1, 0, 0], [C.servilleta2 + 0.1, ...NAP, 0, 1, 0, 1], [C.servilleta2 + 0.5, ...NAP, 0, 1, 1, 1]], ease: "o3" },
@@ -311,11 +313,11 @@ const mundoHTML_items = `
   <div id="quedan" class="wcard col" style="left:1650px; top:960px"><span class="ql">QUEDAN</span><div class="qn" id="quedan-n">${rollHTML(2, 84, 70)}</div></div>
   ${tag("tag-tia", XT, "TÍA", "#0d9488")}${tag("tag-primo", XP, "PRIMO", "#dc2626")}${tag("tag-tio", XO, "TÍO", "#b91c1c")}
   <div class="ntag" id="tag-arb" style="left:${XA - 210}px; top:690px; width:420px; background:#111827; border:6px solid #facc15">${icon("megaphone", "#facc15", 56)}<span>ÁRBITRA</span></div>
-  <div id="reservada" style="left:1700px; top:1120px">RESERVADA</div>
-  <div id="hueco-l" class="wchip" style="left:1905px; top:1124px; background:#16a34a">HUECO</div>
-  <div id="limpio" style="left:2232px; top:1000px">${icon("check-circle", "#16a34a", 34)}<span>LIMPIO</span></div>
+  <div id="reservada" style="left:1690px; top:1140px">RESERVADA</div>
+  <div id="hueco-l" class="wchip" style="left:1955px; top:1300px; background:#16a34a">HUECO</div>
+  <div id="limpio" style="left:${FORK_UP[0] - 150}px; top:${FORK_UP[1] - 115}px">${icon("check-circle", "#16a34a", 34)}<span>LIMPIO</span></div>
   <div id="shh" class="bubble" style="left:1090px; top:800px">¡SHHH!</div>
-  <div id="habla" class="bubble" style="left:1090px; top:760px; width:440px"><span id="habla-t">${[..."¡SÍ, HA SIDO MANO!"].map((ch, i) => `<span id="hb-${i}" style="display:none">${ch === " " ? "&nbsp;" : ch}</span>`).join("")}</span></div>
+  <div id="habla" class="bubble" style="left:1068px; top:720px; width:330px"><span id="habla-t">${[..."¡SÍ, HA SIDO MANO!"].map((ch, i) => `<span id="hb-${i}" style="display:none">${ch}</span>`).join("")}</span></div>
   <div id="manocard" style="left:820px; top:660px">${icon("hand-palm", "#111827", 60)}<span>MANO</span></div>
   <div id="lock" style="left:${TUR[0] - 50}px; top:1110px">${icon("lock", "#dc2626", 100)}</div>
   <div id="ball" style="left:1070px; top:830px">${icon("soccer-ball", "#fff", 110)}</div>
@@ -346,10 +348,11 @@ CHIPS.forEach(([t], i) => {
 });
 popIn("#quedan", C.queda); fadeOut("#quedan", C.tia, 0.3);
 // 1 · minuto noventa
-[["#tag-tia", C.tia + 0.35, C.primo1], ["#tag-primo", C.primo1 + 0.2, C.tio], ["#tag-tio", C.tio + 0.3, C.jersey], ["#tag-arb", C.arbitra1, C.abre]].forEach(([s, a, b]) => { popIn(s, a, "y:30"); fadeOut(s, b, 0.3); });
+[["#tag-tia", C.tia + 0.35, C.primo1], ["#tag-primo", C.primo1 + 0.2, C.entra], ["#tag-tio", C.tio + 0.3, C.levanta + 0.25], ["#tag-arb", C.arbitra1, C.abre]].forEach(([s, a, b]) => { popIn(s, a, "y:30"); fadeOut(s, b, 0.3); });
 g.push(`tl.fromTo("#reservada", {scale:2.2, opacity:0, rotation:-25}, {scale:1, opacity:1, rotation:-8, duration:.3, ease:"power4.out"}, ${at(C.reservarla)});`);
+g.push(`tl.to("#reservada", {opacity:0, duration:.25}, ${at(C.entra)}); tl.to("#reservada", {opacity:1, duration:.25}, ${at(C.plato)});`);
 g.push(`tl.to("#reservada", {y:140, rotation:40, opacity:0, duration:.7, ease:"power2.in"}, ${at(C.vacio + 0.7)});`);
-popIn("#hueco-l", C.hueco); fadeOut("#hueco-l", C.entra + 0.3); g.push(`tl.to("#hueco-c", {opacity:0, duration:.3}, ${at(C.entra + 0.3)});`);
+popIn("#hueco-l", C.hueco); fadeOut("#hueco-l", C.entra - 0.1, 0.2); g.push(`tl.to("#hueco-c", {opacity:0, duration:.3}, ${at(C.entra + 0.3)});`);
 g.push(`tl.fromTo("#slow", {opacity:0, x:-60}, {opacity:1, x:0, duration:.35, ease:"power3.out"}, ${at(C.entra)}); tl.to("#slow", {opacity:0, duration:.25}, ${at(C.tio)});`);
 g.push(`tl.fromTo("#slowvig", {opacity:0}, {opacity:1, duration:.5}, ${at(C.entra)}); tl.to("#slowvig", {opacity:0, duration:.3}, ${at(C.tio)});`);
 // 2 · la jugada tapada
@@ -424,17 +427,17 @@ const mundoHTML = `<template>
   .qn { display:flex; }
   .qn .roll-col { color:#dc2626; }
   .ntag { width:340px; display:flex; align-items:center; justify-content:center; gap:12px; text-align:center; padding:8px 0; color:#fff; font-weight:900; font-size:66px; border-radius:999px; box-shadow:0 12px 30px rgba(0,0,0,.5); opacity:0; transform-origin:50% 100%; }
-  #reservada { padding:6px 18px; border:6px solid #dc2626; color:#dc2626; background:#fff; font-size:44px; font-weight:900; border-radius:12px; letter-spacing:2px; opacity:0; }
+  #reservada { padding:4px 14px; border:5px solid #dc2626; color:#dc2626; background:#fff; font-size:40px; font-weight:900; border-radius:12px; letter-spacing:2px; opacity:0; }
   .wchip { padding:6px 18px; color:#fff; font-size:46px; font-weight:900; border-radius:14px; opacity:0; }
   #limpio { display:flex; align-items:center; gap:8px; padding:4px 12px; border:5px solid #16a34a; color:#16a34a; background:#fff; font-size:30px; font-weight:900; border-radius:10px; opacity:0; }
-  .bubble { padding:16px 24px; background:#fff; border-radius:30px; font-size:40px; font-weight:900; color:#0b0d14; box-shadow:0 14px 34px rgba(0,0,0,.5); opacity:0; transform-origin:0% 100%; }
+  .bubble { white-space:normal; line-height:1.15; padding:16px 24px; background:#fff; border-radius:30px; font-size:40px; font-weight:900; color:#0b0d14; box-shadow:0 14px 34px rgba(0,0,0,.5); opacity:0; transform-origin:0% 100%; }
   #manocard { display:flex; flex-direction:column; align-items:center; gap:4px; width:150px; padding:16px 0; background:#facc15; border-radius:16px; font-size:40px; font-weight:900; color:#111827; box-shadow:0 14px 30px rgba(0,0,0,.5); opacity:0; }
   #lock, #ball, #glint, #clink { opacity:0; }
   .roll-win { overflow:hidden; }
   .roll-col { font-weight:900; text-align:center; }
   /* capas fijas a la pantalla */
   #slowvig { position:absolute; inset:0; background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.7) 100%); opacity:0; }
-  #slow { position:absolute; left:60px; top:430px; display:flex; align-items:center; gap:14px; padding:10px 22px; background:#facc15; color:#111827; font-size:48px; font-weight:900; border-radius:16px; opacity:0; }
+  #slow { position:absolute; left:60px; top:1168px; display:flex; align-items:center; gap:14px; padding:10px 22px; background:#facc15; color:#111827; font-size:48px; font-weight:900; border-radius:16px; opacity:0; }
   #varov { position:absolute; inset:0; opacity:0; }
   #var-scan { position:absolute; left:0; right:0; top:-20px; bottom:-20px; background: repeating-linear-gradient(0deg, rgba(56,189,248,.10) 0 3px, transparent 3px 12px); }
   #var-tint { position:absolute; inset:0; background: radial-gradient(ellipse at center, rgba(14,165,233,.06), rgba(2,6,23,.55) 100%); }
@@ -627,6 +630,16 @@ ${SIN_SUBS ? "" : `    <div id="subs" data-composition-id="subs" data-compositio
 </html>
 `;
 
+// comprobación: todas las listas de claves deben ir en orden de tiempo
+{
+  const mal = [];
+  const mira = (nombre, keys, i = 0) => keys.forEach((k, j) => { if (j && k[i] < keys[j - 1][i] - 1e-6) mal.push(`${nombre}: ${keys[j - 1][i].toFixed(2)} > ${k[i].toFixed(2)}`); });
+  mira("cámara", CAM_KEYS);
+  CHARS.forEach((D) => ["face", "arms", "expr", "lean", "eyeS", "browUp", "colors"].forEach((k) => D[k] && mira(D.id + "." + k, D[k])));
+  CHARS.forEach((D) => D.moves && mira(D.id + ".moves", D.moves));
+  PROPS.forEach((p) => mira(p.id, p.keys)); DRAWS.forEach((d) => mira(d.ids[0], d.keys)); ROLLS.forEach((r) => mira(r.id, r.keys));
+  if (mal.length) { console.error("Claves fuera de orden (los márgenes fijos se pisan con esta voz):\n  " + mal.join("\n  ")); process.exit(1); }
+}
 fs.mkdirSync("compositions", { recursive: true });
 fs.writeFileSync("compositions/mesa.html", mundoHTML);
 fs.writeFileSync("compositions/subs.html", subsHTML);
