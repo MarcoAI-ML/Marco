@@ -3,7 +3,29 @@
 **Nombre:** Animia
 **Usuario (igual en las dos redes):** @animia (si está cogido: @animia.tv, @soyanimia o @animia.es)
 
-## TikTok (máx. 80 caracteres)
+> **Actualizado:** el canal se centra en la serie «El VAR de casa» (ver `ESTRATEGIA.md`). Usa estas versiones; las de debajo eran las del canal general.
+
+### TikTok (serie)
+
+`Dramas familiares narrados como un partido ⚽🟥 El VAR de casa` (61)
+
+### YouTube (serie)
+
+```
+Bienvenido a Animia ✨
+
+⚽ El VAR de casa: los dramas de tu familia narrados como un partido de fútbol. La última croqueta, el mando de la tele, quién no fregó… revisados por el VAR, con la abuela de árbitra.
+
+🎬 Episodios nuevos cada semana
+💬 Cuéntanos qué pasa en tu casa: la mejor historia sale en el próximo episodio
+🔔 Suscríbete para no perderte ninguna jugada
+```
+
+**Primer comentario fijado:** `¿Quién es el árbitro en tu casa? 👇 La mejor historia sale en el próximo episodio`
+
+## Versión anterior (canal general)
+
+### TikTok (máx. 80 caracteres)
 
 Elige una:
 
