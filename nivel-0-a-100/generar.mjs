@@ -167,6 +167,7 @@ const SOMBRA = {
 const SVGT = [
   { id: "clock", from: [0, 0], tw: [[C.alarma, 0.5, 1, 1, "back"], [C.treinta1, 0.4, 0.72, 1, "io"]] },
   { id: "giant", from: [0, 0], tw: [[C.gigante, 0.6, 1, 1, "back"], [C.sigue1, 0.9, 0.25, 1, "io"]] },
+  { id: "bag", from: [0, 0], tw: [[C.nadie2 + 0.1, 0.5, 1, 1, "back"]] }, // aparece cuando se apaga el título «LA SOLEDAD»
   { id: "burst", from: [0.2, 0], tw: [[C.golpe, 0.01, 0.2, 1, "lin"], [C.golpe + 0.01, 0.6, 2.2, 0, "o3"]] },
 ];
 const DOORS = [{ id: "door", crack: C.abre, rise: C.puerta, gone: C.maz1 + 0.7 }, { id: "bdoor", crack: C.ultima + 0.7, rise: C.puerta2, gone: C.golpe + 0.2 }];
@@ -265,16 +266,16 @@ const gigante = `<g transform="translate(${gx},${gy})"><g id="giant" style="opac
 </g></g></g>`;
 // sala 4: saco de boxeo
 const [bx, by] = A(R4, 525, 230);
-const saco = `<g transform="translate(${bx},${by})"><rect x="-150" y="-12" width="300" height="20" rx="8" fill="#3f2d1f"/><g id="bag-swing">
+const saco = `<g transform="translate(${bx},${by})"><g id="bag"><rect x="-150" y="-12" width="300" height="20" rx="8" fill="#3f2d1f"/><g id="bag-swing">
   <path d="M0,0 v70" stroke="#9ca3af" stroke-width="8"/><rect x="-60" y="70" width="120" height="280" rx="54" fill="#b91c1c" stroke="#7f1d1d" stroke-width="8"/>
-  <rect x="-60" y="130" width="120" height="16" fill="#7f1d1d"/><rect x="-60" y="280" width="120" height="16" fill="#7f1d1d"/></g></g>`;
+  <rect x="-60" y="130" width="120" height="16" fill="#7f1d1d"/><rect x="-60" y="280" width="120" height="16" fill="#7f1d1d"/></g></g></g>`;
 // jefe: el estallido del golpe
 const [ix, iy] = A(RB, 570, 480);
 const impacto = `<g transform="translate(${ix},${iy})"><g id="burst" style="opacity:0"><circle r="120" fill="none" stroke="#facc15" stroke-width="22"/>
   ${Array.from({ length: 12 }, (_, i) => { const a = (i / 12) * Math.PI * 2; return `<path d="M${(Math.cos(a) * 150).toFixed(0)},${(Math.sin(a) * 150).toFixed(0)} L${(Math.cos(a) * 280).toFixed(0)},${(Math.sin(a) * 280).toFixed(0)}" stroke="#fde68a" stroke-width="16" stroke-linecap="round"/>`; }).join("")}</g></g>`;
 
 // ---------- piezas HTML del mundo ----------
-function rollHTML(n, h, fsz) { return Array.from({ length: n }, () => `<div class="roll-win" style="height:${h}px"><div class="roll-col" style="font-size:${fsz}px; line-height:${h}px; width:${Math.round(fsz * 0.62)}px">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map((d) => `<div style="height:${h}px">${d}</div>`).join("")}</div></div>`).join(""); }
+function rollHTML(n, h, fsz) { return Array.from({ length: n }, () => `<div class="roll-win" style="height:${h}px"><div class="roll-col" style="font-size:${fsz}px; line-height:${h}px; width:${Math.round(fsz * 0.74)}px">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map((d) => `<div style="height:${h}px">${d}</div>`).join("")}</div></div>`).join(""); }
 const salas = R.map((r) => `<div class="room" id="${r.id}" style="left:${r.x}px; top:${r.y}px"><div class="bricks"></div><div class="rfloor"></div>
       <div class="rnum" id="${r.id}-num">${r.num}</div><div class="rname${r.boss ? " boss" : ""}" id="${r.id}-name">${r.name}</div></div>`).join("\n    ");
 const calendario = (() => { const [x, y] = A(R1, 450, 250); return `<div id="cal" class="card" style="left:${x}px; top:${y}px; width:380px">
@@ -333,7 +334,7 @@ popIn("#r3card", C.cae);
 g.push(`tl.to("#r3card", {backgroundColor:"#16a34a", duration:.35, ease:"power2.inOut"}, ${at(C.once)});`);
 g.push(`tl.to("#c3l1", {opacity:0, filter:"blur(6px)", duration:.15}, ${at(C.levanta)}); tl.fromTo("#c3l2", {opacity:0, filter:"blur(6px)"}, {opacity:1, filter:"blur(0px)", duration:.2}, ${at(C.levanta + 0.1)});`);
 // sala 4
-popIn("#phone", C.soledad + 0.3);
+popIn("#phone", C.nadie2 - 0.05); // entra cuando el título «LA SOLEDAD» se apaga
 g.push(`tl.fromTo("#n1", {y:-160, opacity:0}, {y:0, opacity:1, duration:.45, ease:"bounce.out"}, ${at(C.aplaude)});`);
 g.push(`tl.fromTo("#n2", {y:-160, opacity:0}, {y:0, opacity:1, duration:.45, ease:"bounce.out"}, ${at(C.mira2)});`);
 g.push(`tl.to("#phone", {opacity:.4, scale:.92, duration:.4}, ${at(C.entrenando)});`);
@@ -368,13 +369,13 @@ sx(0.2, "impacto", 0.7); sx(C.sin1 + 0.1, "whoosh1", 0.5);
 sx(C.abre, "magia", 0.6); sx(C.puerta + 0.3, "puerta", 0.6);
 [C.maz1, C.maz2, C.maz3, C.maz4].forEach((t, i) => sx(t + 0.05, i % 2 ? "whoosh2" : "whoosh1", 0.55)); sx(C.ultima, "whoosh2", 0.7);
 numCue.slice(0, 4).forEach((t) => sx(t, "pop", 0.45));
-sx(C.alarma, "pop", 0.55); sx(C.suena, "alarma", 0.4);
+sx(C.alarma, "pop", 0.55); for (let t = C.suena; t < C.treinta1 - 0.1; t += 0.22) sx(t, "alarma", 0.3);
 for (let i = 0; i < 30; i += 3) sx(tickT0 + (i / 29) * (tickT1 - tickT0), "tick", 0.35);
 [C.diez1, C.treinta2, C.cincuenta, C.setenta].forEach((t) => sx(t, "nivel", 0.55));
 sx(C.gigante, "grave", 0.6); sx(C.no - 0.05, "teclado", 0.5); sx(C.sigue1, "whoosh2", 0.35);
 [C.cae, C.diez2 + 0.08, C.veces].forEach((t) => sx(t + 0.1, "caida", 0.5));
 sx(C.aplaude, "notif", 0.55); sx(C.mira2, "notif", 0.55); punchesD4.forEach(([t], i) => i % 2 === 0 && sx(t + 0.1, "punch", 0.45));
-sx(C.jefe, "grave", 0.5); sx(C.golpe - 0.6, "riser", 0.5); sx(C.golpe, "impacto", 1.0); sx(C.cien1, "nivel", 0.8);
+sx(C.jefe, "grave", 0.5); sx(C.golpe, "riser", 0.5); sx(C.golpe, "impacto", 1.0); sx(C.cien1, "nivel", 0.8);
 sx(C.nace, "whoosh1", 0.5); lightCue.forEach((t) => sx(t, "pop", 0.35));
 sx(C.comenta, "whoosh2", 0.5); sx(C.comenta + 0.45, "teclado", 0.5); sx(C.mandaselo, "pop", 0.5); sx(C.quien, "click", 0.8); sx(C.siga, "nivel", 0.4);
 fs.writeFileSync("sfx.json", JSON.stringify({ dur: DUR, sfx: SFX }, null, 1));

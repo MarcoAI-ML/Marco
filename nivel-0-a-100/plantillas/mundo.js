@@ -106,7 +106,8 @@
 
   // ---------- HUD y contadores tipo rodillo ----------
   const hud = { el: $("#hud"), badge: $("#hud-badge"), rank: $("#hud-rank"), fill: $("#hud-fill") };
-  const RANKS = [[0, "NOVATO", "#ef4444"], [10, "APRENDIZ", "#f59e0b"], [30, "GUERRERO", "#22c55e"], [50, "VETERANO", "#a78bfa"], [75, "ÉLITE", "#38bdf8"], [100, "LEYENDA", "#eab308"]];
+  // [nivel, nombre, color de brillo y barra, color del texto sobre blanco (contraste AA)]
+  const RANKS = [[0, "NOVATO", "#ef4444", "#dc2626"], [10, "APRENDIZ", "#f59e0b", "#b45309"], [30, "GUERRERO", "#22c55e", "#15803d"], [50, "VETERANO", "#a78bfa", "#7c3aed"], [75, "ÉLITE", "#38bdf8", "#0369a1"], [100, "LEYENDA", "#eab308", "#a16207"]];
   function roll(cols, v, h) { // odómetro: la última columna son las unidades
     const n = cols.length;
     cols.forEach((col, i) => {
@@ -146,7 +147,7 @@
     const hookIn = prog(t, 0.08, 0.22, E.back), toSlot = prog(t, C_.sin1 + 0.1, 0.5, E.io3);
     hud.el.style.transform = `translate(0px,${lerp(860 - 1405, 0, toSlot)}px) scale(${lerp(lerp(1.0, 1.1, hookIn), 1, toSlot)})`;
     let rk = RANKS[0]; for (const r of RANKS) if (nivel >= r[0] - 0.01) rk = r;
-    hud.rank.textContent = rk[1]; hud.rank.style.color = rk[2]; hud.badge.style.borderColor = rk[2];
+    hud.rank.textContent = rk[1]; hud.rank.style.color = rk[3]; hud.badge.style.borderColor = rk[2];
     hud.fill.style.transform = `scaleX(${clamp(nivel / 100)})`; hud.fill.style.background = rk[2];
     const lvPulse = Math.max(0, ...LEVEL_KEYS.slice(1).map((k) => 1 - Math.abs(t - k[0]) / 0.5), 1 - Math.abs(t - C_.cero) / 0.35);
     hud.badge.style.boxShadow = `0 0 ${20 + lvPulse * 60}px ${rk[2]}`;
