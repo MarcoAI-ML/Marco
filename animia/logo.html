@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Animia · logo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: transparent; font-family: "Inter", sans-serif; }
+  .board { position: relative; overflow: hidden; background: #07080c; }
+  /* fondo de los vídeos: rejilla suave + brillo morado abajo */
+  .board::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,.045) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.045) 2px, transparent 2px);
+    background-size: var(--grid) var(--grid); background-position: center; }
+  .board::after { content: ""; position: absolute; left: -20%; right: -20%; bottom: -35%; height: 80%;
+    background: radial-gradient(ellipse at center, rgba(124,58,237,.55), rgba(124,58,237,0) 65%); }
+  .content { position: relative; z-index: 1; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+  .mark { filter: drop-shadow(0 0 calc(var(--glow) * 1px) rgba(167,139,250,.65)); }
+  .word { font-weight: 900; color: #fff; letter-spacing: -0.03em; line-height: 1; display: flex; align-items: center; }
+  .word .ia { background: #7c3aed; border-radius: .16em; padding: .02em .14em .08em; margin-left: .04em; box-shadow: 0 0 .5em rgba(124,58,237,.6); }
+  .word .an { position: relative; z-index: 1; }
+  .tag { color: #c4b5fd; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+
+  #perfil { width: 1080px; height: 1080px; --grid: 72px; --glow: 40; }
+  #banner { width: 2560px; height: 1440px; --grid: 96px; --glow: 40; }
+  #banner .content { gap: 64px; }
+  #horizontal { width: 2000px; height: 600px; background: transparent; --glow: 24; }
+  #horizontal::before, #horizontal::after { display: none; }
+  #horizontal .content { gap: 48px; }
+</style>
+</head>
+<body>
+<!-- símbolo: una «A» con forma de botón de play y una chispa de IA en el centro -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <symbol id="animia" viewBox="0 0 200 200">
+      <path d="M100 26 L176 166 L24 166 Z" fill="url(#g)" stroke="url(#g)" stroke-width="26" stroke-linejoin="round"/>
+      <path d="M100 86 C103 108 108 113 130 116 C108 119 103 124 100 146 C97 124 92 119 70 116 C92 113 97 108 100 86 Z" fill="#fff"/>
+      <path d="M160 22 C161.5 33 164 35.5 175 37 C164 38.5 161.5 41 160 52 C158.5 41 156 38.5 145 37 C156 35.5 158.5 33 160 22 Z" fill="#facc15"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="board" id="perfil"><div class="content">
+  <svg class="mark" width="640" height="640"><use href="#animia"/></svg>
+</div></div>
+
+<div class="board" id="banner"><div class="content">
+  <svg class="mark" width="330" height="330"><use href="#animia"/></svg>
+  <div>
+    <div class="word" style="font-size:230px"><span class="an">anim</span><span class="ia">ia</span></div>
+    <div class="tag" style="font-size:46px; margin-top:30px">Historias animadas con IA</div>
+  </div>
+</div></div>
+
+<div class="board" id="horizontal"><div class="content">
+  <svg class="mark" width="420" height="420"><use href="#animia"/></svg>
+  <div class="word" style="font-size:280px"><span class="an">anim</span><span class="ia">ia</span></div>
+</div></div>
+</body>
+</html>
