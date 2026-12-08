@@ -4,3 +4,4 @@ voz-raw.wav
 __pycache__/
 assets/bgm/musica-raw.wav
 tmp/
+work-*/

@@ -277,7 +277,6 @@ const guirnalda = (() => { const pts = []; let d = "M300,560"; for (let x = 300;
 const horno = `<g transform="translate(${OVEN},0)">
   <rect x="-230" y="1060" width="460" height="${FLOOR - 1060}" rx="18" fill="#cbd5e1" stroke="#94a3b8" stroke-width="6"/>
   <rect x="-230" y="1060" width="460" height="70" rx="14" fill="#94a3b8"/>${[-150, -75, 75, 150].map((x) => `<circle cx="${x}" cy="1095" r="16" fill="#334155"/>`).join("")}
-  <rect x="-60" y="1080" width="120" height="30" rx="6" fill="#0f172a"/><text x="0" y="1104" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#22c55e">21:59</text>
   <rect x="-170" y="1170" width="340" height="16" rx="8" fill="#64748b"/>
   <rect x="-160" y="1220" width="320" height="220" rx="16" fill="#0b1220" stroke="#475569" stroke-width="8"/>
   <g clip-path="url(#glassClip)">
