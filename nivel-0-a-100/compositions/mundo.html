@@ -1,0 +1,344 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; background:#07080c; font-family:Inter, sans-serif; }
+  #mundo-w { position:absolute; inset:0; }
+  #glow { position:absolute; inset:0; background: radial-gradient(120% 45% at 50% 108%, rgba(124,58,237,.55), rgba(124,58,237,.12) 55%, transparent 75%); }
+  #grid { position:absolute; left:0; top:0; width:1260px; height:2100px; background-image: linear-gradient(rgba(255,255,255,.05) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px); background-size:90px 90px; }
+  .ember { position:absolute; left:0; top:0; width:6px; height:6px; border-radius:50%; background:#fbbf24; box-shadow:0 0 12px 4px rgba(251,191,36,.6); }
+  #cam { position:absolute; left:0; top:0; width:10px; height:10px; transform-origin:0 0; }
+  #cam > * { position:absolute; }
+  #zero-mon { left:610px; top:240px; font-size:1050px; line-height:1; font-weight:900; color:transparent; -webkit-text-stroke:8px rgba(239,68,68,.13); }
+  .floor { height:70px; background:linear-gradient(#1a1e2b,#0d0f16); border-top:5px solid #2c3347; border-radius:14px; }
+  #stats { left:1090px; top:690px; width:410px; padding:26px 30px; background:#fff; border-radius:34px; box-shadow:0 30px 60px rgba(0,0,0,.5); transform-origin:0% 100%; }
+  .row { display:flex; align-items:center; gap:18px; height:100px; }
+  .row .l { font-size:50px; font-weight:900; color:#0b0d14; letter-spacing:-.5px; flex:1; }
+  .row .v { font-size:60px; font-weight:900; color:#ef4444; display:inline-block; }
+  #world { left:0; top:0; overflow:visible; }
+  #nametag { left:0; top:0; width:220px; text-align:center; padding:6px 0; background:#7c3aed; color:#fff; font-weight:900; font-size:58px; border-radius:999px; box-shadow:0 10px 30px rgba(124,58,237,.6); transform-origin:50% 100%; }
+  #d1-room { left:560px; top:2150px; width:880px; height:1000px; border-radius:40px; border:6px solid #2c3347; transform-origin:50% 0;
+    background: linear-gradient(rgba(7,8,12,.2), rgba(7,8,12,.85)), repeating-linear-gradient(0deg, #151925 0 78px, #0e1119 78px 84px), #151925; overflow:hidden; }
+  #d1-room .bricks { position:absolute; inset:0; background: repeating-linear-gradient(90deg, transparent 0 150px, #0e1119 150px 156px); opacity:.7; }
+  #d1-num { position:absolute; left:0; right:0; top:70px; text-align:center; font-size:54px; font-weight:900; color:#cbd5e1; letter-spacing:10px; }
+  #d1-name { position:absolute; left:0; right:0; top:140px; text-align:center; font-size:128px; font-weight:900; color:#ef4444; letter-spacing:-3px; text-shadow:0 0 40px rgba(239,68,68,.45); }
+  #dim { position:absolute; inset:0; background:#000; pointer-events:none; }
+  #hud { position:absolute; left:70px; top:1330px; width:940px; height:150px; background:#fff; border-radius:40px; display:flex; align-items:center; gap:26px; padding:0 34px 0 18px; box-shadow:0 30px 70px rgba(0,0,0,.55); transform-origin:50% 50%; }
+  #hud-badge { width:124px; height:124px; border-radius:50%; background:#0b0d14; border:7px solid #ef4444; display:flex; align-items:center; justify-content:center; flex:none; }
+  .roll-win { height:92px; overflow:hidden; }
+  .roll-col { color:#fff; font-size:78px; font-weight:900; line-height:92px; width:46px; text-align:center; }
+  .roll-col div { height:92px; }
+  #hud-right { flex:1; display:flex; flex-direction:column; gap:14px; }
+  #hud-top { display:flex; justify-content:space-between; align-items:baseline; }
+  #hud-top b { font-size:48px; font-weight:900; color:#0b0d14; }
+  #hud-rank { font-size:48px; font-weight:900; }
+  #hud-bar { height:26px; border-radius:13px; background:#e5e7eb; overflow:hidden; }
+  #hud-fill { height:100%; width:100%; transform-origin:0 50%; transform:scaleX(0); border-radius:13px; }
+</style>
+<div id="root" data-composition-id="mundo" data-width="1080" data-height="1920">
+ <div id="mundo-w">
+  <div id="glow"></div>
+  <div id="grid"></div>
+  <div class="ember" id="ember-0"></div><div class="ember" id="ember-1"></div><div class="ember" id="ember-2"></div><div class="ember" id="ember-3"></div><div class="ember" id="ember-4"></div><div class="ember" id="ember-5"></div><div class="ember" id="ember-6"></div><div class="ember" id="ember-7"></div><div class="ember" id="ember-8"></div><div class="ember" id="ember-9"></div><div class="ember" id="ember-10"></div><div class="ember" id="ember-11"></div><div class="ember" id="ember-12"></div><div class="ember" id="ember-13"></div><div class="ember" id="ember-14"></div><div class="ember" id="ember-15"></div><div class="ember" id="ember-16"></div><div class="ember" id="ember-17"></div><div class="ember" id="ember-18"></div><div class="ember" id="ember-19"></div><div class="ember" id="ember-20"></div><div class="ember" id="ember-21"></div><div class="ember" id="ember-22"></div><div class="ember" id="ember-23"></div><div class="ember" id="ember-24"></div><div class="ember" id="ember-25"></div>
+  <div id="cam">
+    <div id="zero-mon">0</div>
+    <div class="floor" style="left:470px; top:1150px; width:1340px"></div>
+    <div id="d1-room"><div class="bricks"></div><div id="d1-num">MAZMORRA 01</div><div id="d1-name">LA PEREZA</div></div>
+    <div id="stats">
+      <div class="row" id="st-fuerza"><svg width="58" height="58" style="color:#ef4444;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V192a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V136H104v56a16,16,0,0,1-16,16H72a16,16,0,0,1-16-16V64A16,16,0,0,1,72,48H88a16,16,0,0,1,16,16v56h48V64a16,16,0,0,1,16-16h16A16,16,0,0,1,200,64ZM36,72H32A16,16,0,0,0,16,88v32H8.27A8.18,8.18,0,0,0,0,127.47,8,8,0,0,0,8,136h8v32a16,16,0,0,0,16,16h4a4,4,0,0,0,4-4V76A4,4,0,0,0,36,72Zm220,55.47a8.18,8.18,0,0,0-8.25-7.47H240V88a16,16,0,0,0-16-16h-4a4,4,0,0,0-4,4V180a4,4,0,0,0,4,4h4a16,16,0,0,0,16-16V136h8A8,8,0,0,0,256,127.47Z"/></svg><span class="l">FUERZA</span><span class="v">0</span></div>
+      <div class="row" id="st-dinero"><svg width="58" height="58" style="color:#ef4444;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM56,146.87C36.41,141.4,24,132.39,24,124V109.93c8.16,5.78,19.09,10.44,32,13.57Zm80-23.37c12.91-3.13,23.84-7.79,32-13.57V124c0,8.39-12.41,17.4-32,22.87Zm-16,71.37C100.41,189.4,88,180.39,88,172v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41Zm0-44.62A163,163,0,0,1,96,152a163,163,0,0,1-24-1.75V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54Zm64,48a165.45,165.45,0,0,1-48,0V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54ZM232,172c0,8.39-12.41,17.4-32,22.87V171.5c12.91-3.13,23.84-7.79,32-13.57Z"/></svg><span class="l">DINERO</span><span class="v">0</span></div>
+      <div class="row" id="st-nadie"><svg width="58" height="58" style="color:#ef4444;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M164.47,195.63a8,8,0,0,1-6.7,12.37H10.23a8,8,0,0,1-6.7-12.37,95.83,95.83,0,0,1,47.22-37.71,60,60,0,1,1,66.5,0A95.83,95.83,0,0,1,164.47,195.63Zm87.91-.15a95.87,95.87,0,0,0-47.13-37.56A60,60,0,0,0,144.7,54.59a4,4,0,0,0-1.33,6A75.83,75.83,0,0,1,147,150.53a4,4,0,0,0,1.07,5.53,112.32,112.32,0,0,1,29.85,30.83,23.92,23.92,0,0,1,3.65,16.47,4,4,0,0,0,3.95,4.64h60.3a8,8,0,0,0,7.73-5.93A8.22,8.22,0,0,0,252.38,195.48Z"/></svg><span class="l">AMIGOS</span><span class="v">0</span></div>
+    </div>
+    <svg id="world" width="2400" height="9000" viewBox="0 0 2400 9000">
+      <defs>
+        <radialGradient id="auraG"><stop offset="0" stop-color="#facc15" stop-opacity=".7"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient>
+        <linearGradient id="doorG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+        <clipPath id="doorClip"><path d="M-125,0 L-125,-290 A125,125 0 0 1 125,-290 L125,0 Z"/></clipPath>
+        <filter id="glowF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+      </defs>
+      <path id="camino-glow" d="M 820 1150 L 1480 1150 C 1740 1650, 1000 1590, 1000 2150" fill="none" stroke="#a78bfa" stroke-width="26" stroke-linecap="round" opacity=".35" filter="url(#glowF)" stroke-dasharray="1884"/>
+      <path id="camino" d="M 820 1150 L 1480 1150 C 1740 1650, 1000 1590, 1000 2150" fill="none" stroke="#c4b5fd" stroke-width="10" stroke-linecap="round" stroke-dasharray="1884"/>
+      <g transform="translate(1480,1150)">
+        <g id="rays" style="opacity:0"><path d="M0,-230 L900,-230 L893.5277722684797,-122.25901343997258 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L728.283762889229,298.7747731425027 L659.7456138969895,382.15661798569533 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L278.6605317513218,625.7735144558229 L174.21004603944039,652.9784028270092 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L-277.2972281501931,626.2162386104458 L-377.80261864652414,586.8630125938063 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L-727.440684542379,299.9340057710158 L-785.6489632334293,209.03952734376628 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L-899.9988585547856,-228.56661237516187 L-893.6982330282833,-336.317770302636 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L-729.1249939115994,-757.6141992530244 L-660.7197301827782,-841.1050958282026 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L-280.023128517494,-1085.3286195932387 L-175.61610322209395,-1112.6998268319117 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L275.933221172189,-1086.6567909341172 L376.5011602304897,-1047.4636850313873 Z" fill="#c4b5fd" opacity=".10"/><path d="M0,-230 L726.5957610095554,-761.091894198118 L784.9487292328087,-670.2902366346532 Z" fill="#c4b5fd" opacity=".10"/></g>
+        <rect id="crack" x="-170" y="-7" width="340" height="14" rx="7" fill="#c4b5fd" filter="url(#glowF)" style="opacity:0"/>
+        <g id="door" style="opacity:0">
+          <path d="M-165,0 L-165,-300 A165,165 0 0 1 165,-300 L165,0 Z" fill="#1d1730" stroke="#7c3aed" stroke-width="12"/>
+          <path id="doorlight" d="M-125,0 L-125,-290 A125,125 0 0 1 125,-290 L125,0 Z" fill="url(#doorG)" style="opacity:.15"/>
+          <g clip-path="url(#doorClip)">
+            <g id="leafL"><rect x="-125" y="-420" width="125" height="420" fill="#4a3424"/><path d="M-84,-420 v420 M-42,-420 v420" stroke="#2e2016" stroke-width="6"/><circle cx="-22" cy="-160" r="9" fill="#facc15"/></g>
+            <g id="leafR"><rect x="0" y="-420" width="125" height="420" fill="#4a3424"/><path d="M42,-420 v420 M84,-420 v420" stroke="#2e2016" stroke-width="6"/><circle cx="22" cy="-160" r="9" fill="#facc15"/></g>
+          </g>
+          <circle cx="-145" cy="-90" r="8" fill="#c4b5fd"/><circle cx="-145" cy="-200" r="8" fill="#c4b5fd"/><circle cx="-145" cy="-300" r="8" fill="#c4b5fd"/><circle cx="145" cy="-90" r="8" fill="#c4b5fd"/><circle cx="145" cy="-200" r="8" fill="#c4b5fd"/><circle cx="145" cy="-300" r="8" fill="#c4b5fd"/>
+        </g>
+      </g>
+      <g id="leo" style="--hood:#6b7280;--hoodD:#4b5563">
+  <ellipse cx="0" cy="4" rx="95" ry="16" fill="#000" opacity=".55"/>
+  <g class="aura" style="opacity:0"><ellipse cx="0" cy="-240" rx="190" ry="300" fill="url(#auraG)"/></g>
+  <g class="body">
+    <g class="legB"><rect x="-42" y="-190" width="40" height="180" rx="20" fill="#1f2937"/><path d="M-50,-16 h50 a12,12 0 0 1 12,12 v8 h-62 z" fill="#e5e7eb"/></g>
+    <g class="armB"><rect x="-80" y="-334" width="38" height="152" rx="19" style="fill:var(--hoodD)"/><circle cx="-61" cy="-178" r="21" fill="#f2c6a0"/></g>
+    <g class="legF"><rect x="2" y="-190" width="40" height="180" rx="20" fill="#1f2937"/><path d="M0,-16 h52 a12,12 0 0 1 12,12 v8 h-64 z" fill="#e5e7eb"/></g>
+    <g class="torso"><rect x="-78" y="-352" width="156" height="192" rx="50" style="fill:var(--hood)"/>
+      <rect x="-46" y="-242" width="92" height="40" rx="14" fill="#000" opacity=".15"/>
+      <path d="M-20,-340 v40 M20,-340 v40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
+    <g class="armF"><rect x="42" y="-334" width="38" height="152" rx="19" style="fill:var(--hoodD)"/><circle cx="61" cy="-178" r="21" fill="#f2c6a0"/></g>
+    <g class="head">
+      <rect x="-18" y="-366" width="36" height="32" fill="#f2c6a0"/>
+      <circle cx="-70" cy="-416" r="15" fill="#f2c6a0"/>
+      <circle cx="0" cy="-420" r="74" fill="#f2c6a0"/>
+      <path d="M-78,-424 C-86,-512 72,-534 82,-436 C66,-474 26,-484 -6,-474 C-30,-494 -62,-472 -78,-424 Z" fill="#2b1d14"/>
+      <circle cx="-40" cy="-392" r="11" fill="#ef8f8f" opacity=".35"/><circle cx="44" cy="-392" r="11" fill="#ef8f8f" opacity=".35"/>
+      <g class="eyes"><ellipse cx="-24" cy="-420" rx="10" ry="14" fill="#111"/><ellipse cx="28" cy="-420" rx="10" ry="14" fill="#111"/>
+        <circle cx="-21" cy="-425" r="3.5" fill="#fff"/><circle cx="31" cy="-425" r="3.5" fill="#fff"/></g>
+      <path class="browL" d="M-40,-450 L-10,-450" stroke="#2b1d14" stroke-width="8" stroke-linecap="round"/>
+      <path class="browR" d="M12,-450 L42,-450" stroke="#2b1d14" stroke-width="8" stroke-linecap="round"/>
+      <path class="mouth" d="M-17,-382 L17,-382" stroke="#3b1d12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+</g>
+    </svg>
+    <div id="nametag">LEO</div>
+  </div>
+  <div id="dim"></div>
+  <div id="hud">
+    <div id="hud-badge"><div class="roll-win"><div class="roll-col" id="roll-0"><div>0</div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>0</div></div></div><div class="roll-win"><div class="roll-col" id="roll-1"><div>0</div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>0</div></div></div><div class="roll-win"><div class="roll-col" id="roll-2"><div>0</div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>0</div></div></div></div>
+    <div id="hud-right"><div id="hud-top"><b>NIVEL</b><span id="hud-rank">NOVATO</span></div><div id="hud-bar"><div id="hud-fill"></div></div></div>
+  </div>
+ </div>
+</div>
+<script>
+  window.DUR = 8; var DUR = window.DUR;
+  window.C = {"nivel0":0,"cero":0.31,"sin1":0.6,"fuerza":0.91,"dinero":1.5,"nadie":2.14,"asi":3.45,"leo":4.25,"hasta":4.73,"abre":5.72,"puerta":6.14,"mazmorra1":6.78,"uno":7.16,"pereza":7.64,"end":8};
+  window.CAM_KEYS = [[0,1000,880,1.15],[0.6,1000,900,1.15],[1.2999999999999998,1060,900,1],[3.45,1050,900,1],[4.15,860,880,1.3],[4.73,870,880,1.3],[5.630000000000001,1150,960,0.95],[6.78,1170,960,0.95],[7.63,1000,2470,1]];
+  window.SHAKES = [[0.24,16,0.35],[0.31,9,0.3],[6.4399999999999995,6,0.3]];
+  window.LEVEL_KEYS = [[0,0]];
+  window.LEO_START = [820,1150];
+  window.LEO_MOVES = [[6.59,7.13,1480,1146]];
+  window.LEO_FACE = [[0,1]];
+  window.LEO_SLOUCH = [[0,1],[4.25,1],[4.75,0.45],[6.14,0.45],[6.54,0]];
+  window.LEO_OP = [[0,1],[6.88,1],[7.180000000000001,0]];
+  window.PATH_KEYS = [[0,0],[6.59,0],[6.78,0.3522571467092135],[7.63,1]];
+</script>
+<script>
+// Motor del mundo: todo se dibuja en render(t) a partir del tiempo t.
+// generar.mjs inyecta antes de este archivo: DUR, C (tiempos de cada palabra clave) e ICON (svgs).
+(function () {
+  const root = document.getElementById("mundo-w");
+  const $ = (s) => root.querySelector(s);
+
+  // ---------- utilidades ----------
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const lerp = (a, b, p) => a + (b - a) * p;
+  const E = {
+    lin: (x) => x,
+    o3: (x) => 1 - Math.pow(1 - x, 3),
+    o4: (x) => 1 - Math.pow(1 - x, 4),
+    expo: (x) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x)),
+    io2: (x) => (x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2),
+    io3: (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+    i3: (x) => x * x * x,
+    back: (x) => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); },
+  };
+  const prog = (t, t0, d, e = E.o4) => e(clamp((t - t0) / d));
+  // pista de claves [[t, v0, v1, ...], ...] interpolada con suavizado entre claves
+  function track(t, keys, ease = E.io2) {
+    if (t <= keys[0][0]) return keys[0].slice(1);
+    for (let i = 1; i < keys.length; i++) {
+      const a = keys[i - 1], b = keys[i];
+      if (t < b[0]) {
+        const p = ease((t - a[0]) / (b[0] - a[0]));
+        return a.slice(1).map((v, j) => lerp(v, b[j + 1], p));
+      }
+    }
+    return keys[keys.length - 1].slice(1);
+  }
+  // pistas de movimiento: cada clave [tInicio, tFin, x, y] -> se mueve de la posición anterior a (x,y)
+  function moveTrack(t, start, moves) {
+    let x = start[0], y = start[1], dist = 0, moving = false;
+    for (const m of moves) {
+      const [t0, t1, nx, ny, ease] = m;
+      const len = Math.hypot(nx - x, ny - y);
+      if (t >= t1) { dist += len; x = nx; y = ny; continue; }
+      if (t > t0) {
+        const p = (ease || E.io2)((t - t0) / (t1 - t0));
+        dist += len * p; moving = true;
+        return { x: lerp(x, nx, p), y: lerp(y, ny, p), dist, moving };
+      }
+      break;
+    }
+    return { x, y, dist, moving };
+  }
+  function mulberry32(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  const set = (el, tf, op) => { if (!el) return; if (tf !== undefined) el.style.transform = tf; if (op !== undefined) el.style.opacity = op; };
+  const pop = (t, t0, d = 0.45) => { // aparición con rebote: escala y opacidad
+    const p = clamp((t - t0) / d);
+    return { s: t < t0 ? 0.001 : E.back(p) * 1, o: clamp((t - t0) / 0.12) };
+  };
+
+  // ---------- cámara ----------
+  const FY = 860; // altura de pantalla donde cae el foco (zona de acción)
+  const CAM = window.CAM_KEYS;
+  function camAt(t) { return track(t, CAM, E.io3); }
+
+  // ---------- personajes ----------
+  const RIG = {};
+  function rig(id) {
+    const g = $("#" + id);
+    const q = (c) => g.querySelector("." + c);
+    return { g, body: q("body"), legF: q("legF"), legB: q("legB"), armF: q("armF"), armB: q("armB"), head: q("head"), eyes: q("eyes"), mouth: q("mouth"), browL: q("browL"), browR: q("browR"), torso: q("torso"), aura: q("aura") };
+  }
+  const MOUTH = {
+    sad: "M-20,-376 Q0,-390 20,-376",
+    flat: "M-17,-382 L17,-382",
+    smile: "M-22,-386 Q0,-366 22,-386",
+    open: "M-16,-388 Q0,-356 16,-388 Z",
+    grit: "M-20,-384 L20,-384 L16,-374 L-16,-374 Z",
+  };
+  function blinkAmount(t, seed) {
+    // parpadeos deterministas cada 2,4–3,8 s
+    const r = mulberry32(seed); let tt = 0.6 + r() * 1.5;
+    while (tt < t + 1) { const d = t - tt; if (d >= 0 && d < 0.16) return 1 - Math.sin((d / 0.16) * Math.PI); tt += 2.4 + r() * 1.4; }
+    return 1;
+  }
+  function poseChar(R, t, st) {
+    // st: x,y,face,walk(dist),moving,slouch(0..1),lean,armF,armB,mouth,brow(-1 triste..1 decidido),scale,op,seed,look
+    const breath = Math.sin((t / 2.3) * Math.PI * 2);
+    let legA = 0, armSwing = 0, bob = 0;
+    if (st.moving) { const ph = st.walk / 38; legA = Math.sin(ph) * 26; armSwing = -Math.sin(ph) * 30; bob = -Math.abs(Math.cos(ph)) * 10; }
+    const sl = st.slouch || 0;
+    R.g.setAttribute("transform", `translate(${st.x},${st.y}) scale(${(st.face || 1) * (st.scale || 1)},${st.scale || 1})`);
+    R.g.style.opacity = st.op === undefined ? 1 : st.op;
+    R.body.setAttribute("transform", `translate(0,${bob + sl * 14}) rotate(${(st.lean || 0) + sl * 7},0,-170)`);
+    R.torso.setAttribute("transform", `translate(0,-170) scale(1,${1 + breath * 0.018}) translate(0,170)`);
+    R.legF.setAttribute("transform", `rotate(${legA},18,-178)`);
+    R.legB.setAttribute("transform", `rotate(${-legA},-18,-178)`);
+    R.armF.setAttribute("transform", `rotate(${(st.armF || 0) + armSwing + 6 + breath * 1.5},60,-318)`);
+    R.armB.setAttribute("transform", `rotate(${(st.armB || 0) - armSwing - 6 - breath * 1.5},-60,-318)`);
+    R.head.setAttribute("transform", `translate(${st.look || 0},${sl * 16 + breath * 2}) rotate(${sl * 16 + (st.tilt || 0)},0,-345)`);
+    const bl = blinkAmount(t, st.seed || 7);
+    R.eyes.setAttribute("transform", `translate(0,-420) scale(1,${Math.max(0.08, bl)}) translate(0,420)`);
+    R.mouth.setAttribute("d", MOUTH[st.mouth || "flat"]);
+    const b = st.brow || 0; // -1 triste (interior arriba), 1 decidido (interior abajo)
+    R.browL.setAttribute("transform", `rotate(${b * 14},-26,-450)`);
+    R.browR.setAttribute("transform", `rotate(${-b * 14},26,-450)`);
+    if (st.hoodie) { R.g.style.setProperty("--hood", st.hoodie); R.g.style.setProperty("--hoodD", st.hoodieD || st.hoodie); }
+    R.mouth.setAttribute("fill", /Z$/.test(MOUTH[st.mouth || "flat"]) ? "#3b1d12" : "none");
+    if (R.aura) R.aura.style.opacity = st.aura || 0;
+  }
+
+  // ---------- objetos del mundo ----------
+  const hud = { el: $("#hud"), badge: $("#hud-badge"), rank: $("#hud-rank"), fill: $("#hud-fill"), bar: $("#hud-bar"), digits: [...root.querySelectorAll(".roll-col")] };
+  const RANKS = [[0, "NOVATO", "#ef4444"], [10, "APRENDIZ", "#f59e0b"], [30, "GUERRERO", "#22c55e"], [50, "VETERANO", "#22c55e"], [75, "ÉLITE", "#38bdf8"], [100, "LEYENDA", "#facc15"]];
+  function levelAt(t) { return track(t, window.LEVEL_KEYS, E.io3)[0]; }
+  function rollTo(v) {
+    // odómetro: centenas, decenas, unidades
+    const places = [100, 10, 1];
+    hud.digits.forEach((col, i) => {
+      const p = places[i];
+      let d = Math.floor(v / p) % 10;
+      const below = v % p; let frac = 0;
+      if (p === 1) frac = v - Math.floor(v);
+      else if (below > p - 1) frac = below - (p - 1);
+      const pos = d + frac;
+      col.style.transform = `translateY(${-pos * 92}px)`;
+      col.parentElement.style.display = (p === 100 && v < 99.5) || (p === 10 && v < 9.5) ? "none" : "block";
+    });
+  }
+
+  const pathEl = $("#camino");
+  const pathLen = pathEl.getTotalLength(); // se mide una vez al iniciar
+  const leo = rig("leo");
+  const embers = [...root.querySelectorAll(".ember")];
+  const er = mulberry32(42); const EM = embers.map(() => ({ x: er() * 1080, y: er() * 1920, sp: 30 + er() * 60, sz: 3 + er() * 6, ph: er() * 6.28, par: 0.08 + er() * 0.2 }));
+
+  const C_ = window.C;
+  function render(t) {
+    // cámara
+    const [cx, cy, s] = camAt(t);
+    const [cx2, cy2, s2] = camAt(t + 1 / 30);
+    const speed = Math.hypot((cx2 - cx) * s, (cy2 - cy) * s) * 30 + Math.abs(s2 - s) * 3000;
+    const blur = clamp((speed - 900) / 500, 0, 1) * 7;
+    let shake = 0; for (const h of window.SHAKES) { const d = t - h[0]; if (d >= 0 && d < h[2]) shake += h[1] * (1 - d / h[2]) * Math.sin(d * 90); }
+    const cam = $("#cam");
+    cam.style.transform = `translate(${540 - cx * s + shake}px,${FY - cy * s + shake * 0.6}px) scale(${s})`;
+    cam.style.filter = blur > 0.3 ? `blur(${blur.toFixed(2)}px)` : "none";
+    // rejilla con paralaje
+    $("#grid").style.transform = `translate(${(-cx * 0.35) % 90 - 90}px,${(-cy * 0.35) % 90 - 90}px)`;
+    // brasas flotando
+    embers.forEach((el, i) => { const e = EM[i]; const y = (((e.y - t * e.sp - cy * e.par) % 2100) + 2100) % 2100 - 90; const x = e.x + Math.sin(t * 0.9 + e.ph) * 22 - cx * e.par * 0.3; el.style.transform = `translate(${((x % 1080) + 1080) % 1080}px,${y}px) scale(${e.sz / 6})`; el.style.opacity = 0.25 + 0.35 * Math.sin(t * 1.7 + e.ph) ** 2; });
+
+    // ----- gancho: HUD en el centro y luego a su sitio -----
+    const nivel = levelAt(t);
+    rollTo(nivel);
+    const hookIn = prog(t, 0.08, 0.22, E.back);
+    const toSlot = prog(t, C_.sin1 + 0.1, 0.5, E.io3);
+    const hs = lerp(lerp(1.0, 1.1, hookIn), 1, toSlot);
+    const hy = lerp(860 - 1405, 0, toSlot); // el HUD vive en top:1330 (centro 1405)
+    set(hud.el, `translate(0px,${hy}px) scale(${hs})`, 1);
+    let rk = RANKS[0]; for (const r of RANKS) if (nivel >= r[0] - 0.01) rk = r;
+    hud.rank.textContent = rk[1]; hud.rank.style.color = rk[2];
+    hud.badge.style.borderColor = rk[2];
+    hud.fill.style.transform = `scaleX(${clamp(nivel / 100)})`;
+    hud.fill.style.background = rk[2];
+    const pulse = Math.max(0, 1 - Math.abs(t - C_.cero) / 0.35);
+    hud.badge.style.boxShadow = `0 0 ${20 + pulse * 60}px ${rk[2]}${pulse > 0.05 ? "cc" : "55"}`;
+    $("#dim").style.opacity = lerp(0.6, 0, prog(t, C_.sin1, 0.6, E.io2));
+
+    // ----- Leo -----
+    const L = moveTrack(t, window.LEO_START, window.LEO_MOVES);
+    const face = track(t, window.LEO_FACE, E.lin)[0] >= 0 ? 1 : -1;
+    const slouch = track(t, window.LEO_SLOUCH, E.io2)[0];
+    const leoOp = track(t, window.LEO_OP, E.io2)[0];
+    const st = { x: L.x, y: L.y, walk: L.dist, moving: L.moving, face, slouch, seed: 11, op: leoOp,
+      mouth: slouch > 0.5 ? "sad" : "flat", brow: slouch > 0.5 ? -1 : 0.3, armF: 0, armB: 0, look: 0 };
+    if (t > C_.puerta) { st.mouth = "open"; st.brow = 0.2; }
+    if (t > C_.puerta + 0.6) { st.mouth = "flat"; st.brow = 0.8; }
+    poseChar(leo, t, st);
+
+    // tarjeta de estadísticas
+    const card = pop(t, C_.sin1, 0.5);
+    const fold = prog(t, C_.hasta, 0.4, E.io3); // la tarjeta se pliega hacia Leo antes de que salga la puerta
+    set($("#stats"), `scale(${card.s * (1 - fold)})`, card.o * (1 - fold));
+    const zp = Math.max(0, 1 - Math.abs(t - C_.cero - 0.1) / 0.5);
+    $("#zero-mon").style.webkitTextStroke = `8px rgba(239,68,68,${(0.13 + zp * 0.4).toFixed(3)})`;
+    ["fuerza", "dinero", "nadie"].forEach((k, i) => { const p = pop(t, C_[k], 0.4); set($("#st-" + k), `translateX(${(1 - E.o4(clamp((t - C_[k]) / 0.35))) * 60}px)`, p.o); const v = $("#st-" + k + " .v"); const hit = Math.max(0, 1 - Math.abs(t - C_[k] - 0.15) / 0.25); v.style.transform = `scale(${1 + hit * 0.35})`; });
+    // placa del nombre
+    const nt = pop(t, C_.leo, 0.45);
+    set($("#nametag"), `translate(${L.x - 110}px,${L.y - 600 + (1 - nt.s) * 30}px) scale(${nt.s})`, nt.o * leoOp);
+
+    // ----- la puerta -----
+    const crack = prog(t, C_.abre, 0.4, E.o3);
+    const rise = prog(t, C_.puerta, 0.5, E.back);
+    const open = prog(t, C_.puerta + 0.35, 0.55, E.io3);
+    $("#crack").style.opacity = crack * (1 - rise * 0.6);
+    $("#crack").setAttribute("transform", `scale(${0.2 + crack * 0.8},1)`);
+    set($("#door"), `translateY(${(1 - rise) * 120}px) scale(${0.6 + rise * 0.4})`, clamp(rise * 2));
+    $("#leafL").setAttribute("transform", `translate(-125,0) scale(${1 - open * 0.85},1) translate(125,0)`);
+    $("#leafR").setAttribute("transform", `translate(125,0) scale(${1 - open * 0.85},1) translate(-125,0)`);
+    $("#doorlight").style.opacity = 0.15 + open * 0.85 + Math.sin(t * 7) * 0.04 * open;
+    $("#rays").style.opacity = open * (0.6 + Math.sin(t * 3) * 0.1);
+    $("#rays").setAttribute("transform", `rotate(${t * 8},0,-230)`);
+
+    // ----- camino que se dibuja -----
+    const pf = track(t, window.PATH_KEYS, E.io2)[0];
+    pathEl.style.strokeDashoffset = pathLen * (1 - pf);
+    $("#camino-glow").style.strokeDashoffset = pathLen * (1 - pf);
+
+    // ----- mazmorra 1 -----
+    const d1 = prog(t, C_.mazmorra1, 0.7, E.o3);
+    set($("#d1-room"), `scale(${0.92 + d1 * 0.08})`, d1);
+    const tn = pop(t, C_.uno, 0.45);
+    set($("#d1-num"), `scale(${tn.s})`, tn.o);
+    const tw = clamp((t - C_.pereza) / 0.3);
+    set($("#d1-name"), `scale(${lerp(1.25, 1, E.o4(tw))})`, tw);
+    $("#d1-name").style.filter = `blur(${(1 - E.o4(tw)) * 8}px)`;
+    root.querySelectorAll(".torch-flame").forEach((f, i) => { const n = Math.sin(t * 13 + i * 2) * 0.08 + Math.sin(t * 7.3 + i) * 0.06; f.setAttribute("transform", `translate(0,-40) scale(${1 + n},${1 + n * 1.6}) translate(0,40)`); });
+  }
+
+  const tl = gsap.timeline({ paused: true });
+  const clock = { t: 0 };
+  tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => render(clock.t) }, 0);
+  window.__timelines["mundo"] = tl;
+  render(0);
+})();
+
+</script>
+</template>

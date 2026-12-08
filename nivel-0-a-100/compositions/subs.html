@@ -1,0 +1,83 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; pointer-events:none; }
+  .grp { position:absolute; left:60px; right:60px; top:292px; text-align:center; }
+  .grp .in { display:block; font-family:Inter, sans-serif; font-weight:900; line-height:1.15; color:#fff; letter-spacing:-1px; transform-origin:50% 50%; }
+  .w { display:inline-block; position:relative; padding:0 10px; }
+  .w .tx { position:relative; -webkit-text-stroke:12px #000; paint-order:stroke fill; }
+  .kw .tx { -webkit-text-stroke:0; }
+  .kwbg { position:absolute; left:-4px; right:-4px; top:2px; bottom:-2px; border-radius:16px; transform-origin:0 50%; box-shadow:0 8px 0 rgba(0,0,0,.45); }
+</style>
+<div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
+  <div class="grp clip" id="sub-g0" data-start="0.100" data-duration="0.440" data-track-index="0"><div class="in" id="sub-g0-in" style="font-size:84px"><span class="w" id="sub-0-0"><span class="tx">NIVEL</span></span> <span class="w kw" id="sub-0-1"><span class="kwbg" id="sub-0-1-bg" style="background:#ef4444"></span><span class="tx">CERO</span></span></div></div>
+  <div class="grp clip" id="sub-g1" data-start="0.540" data-duration="0.710" data-track-index="0"><div class="in" id="sub-g1-in" style="font-size:84px"><span class="w" id="sub-1-0"><span class="tx">SIN</span></span> <span class="w kw" id="sub-1-1"><span class="kwbg" id="sub-1-1-bg" style="background:#ef4444"></span><span class="tx">FUERZA</span></span></div></div>
+  <div class="grp clip" id="sub-g2" data-start="1.250" data-duration="0.640" data-track-index="0"><div class="in" id="sub-g2-in" style="font-size:84px"><span class="w" id="sub-2-0"><span class="tx">SIN</span></span> <span class="w kw" id="sub-2-1"><span class="kwbg" id="sub-2-1-bg" style="background:#ef4444"></span><span class="tx">DINERO</span></span> <span class="w" id="sub-2-2"><span class="tx">Y</span></span></div></div>
+  <div class="grp clip" id="sub-g3" data-start="1.890" data-duration="0.710" data-track-index="0"><div class="in" id="sub-g3-in" style="font-size:84px"><span class="w" id="sub-3-0"><span class="tx">SIN</span></span> <span class="w kw" id="sub-3-1"><span class="kwbg" id="sub-3-1-bg" style="background:#ef4444"></span><span class="tx">NADIE</span></span> <span class="w" id="sub-3-2"><span class="tx">QUE</span></span></div></div>
+  <div class="grp clip" id="sub-g4" data-start="2.600" data-duration="0.790" data-track-index="0"><div class="in" id="sub-g4-in" style="font-size:84px"><span class="w" id="sub-4-0"><span class="tx">CREA</span></span> <span class="w" id="sub-4-1"><span class="tx">EN</span></span> <span class="w" id="sub-4-2"><span class="tx">ÉL</span></span></div></div>
+  <div class="grp clip" id="sub-g5" data-start="3.390" data-duration="1.280" data-track-index="0"><div class="in" id="sub-g5-in" style="font-size:84px"><span class="w" id="sub-5-0"><span class="tx">ASÍ</span></span> <span class="w" id="sub-5-1"><span class="tx">EMPIEZA</span></span> <span class="w kw" id="sub-5-2"><span class="kwbg" id="sub-5-2-bg" style="background:#7c3aed"></span><span class="tx">LEO</span></span></div></div>
+  <div class="grp clip" id="sub-g6" data-start="4.670" data-duration="0.870" data-track-index="0"><div class="in" id="sub-g6-in" style="font-size:84px"><span class="w" id="sub-6-0"><span class="tx">HASTA</span></span> <span class="w" id="sub-6-1"><span class="tx">QUE</span></span> <span class="w" id="sub-6-2"><span class="tx">UN</span></span> <span class="w" id="sub-6-3"><span class="tx">DÍA</span></span></div></div>
+  <div class="grp clip" id="sub-g7" data-start="5.540" data-duration="1.180" data-track-index="0"><div class="in" id="sub-g7-in" style="font-size:78px"><span class="w" id="sub-7-0"><span class="tx">SE</span></span> <span class="w" id="sub-7-1"><span class="tx">ABRE</span></span> <span class="w" id="sub-7-2"><span class="tx">UNA</span></span> <span class="w kw" id="sub-7-3"><span class="kwbg" id="sub-7-3-bg" style="background:#7c3aed"></span><span class="tx">PUERTA</span></span></div></div>
+  <div class="grp clip" id="sub-g8" data-start="6.720" data-duration="0.740" data-track-index="0"><div class="in" id="sub-g8-in" style="font-size:84px"><span class="w" id="sub-8-0"><span class="tx">MAZMORRA</span></span> <span class="w kw" id="sub-8-1"><span class="kwbg" id="sub-8-1-bg" style="background:#7c3aed"></span><span class="tx">UNO</span></span></div></div>
+  <div class="grp clip" id="sub-g9" data-start="7.460" data-duration="0.540" data-track-index="0"><div class="in" id="sub-g9-in" style="font-size:84px"><span class="w" id="sub-9-0"><span class="tx">LA</span></span> <span class="w kw" id="sub-9-1"><span class="kwbg" id="sub-9-1-bg" style="background:#ef4444"></span><span class="tx">PEREZA</span></span></div></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#sub-g0-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 0.100);
+  tl.fromTo("#sub-0-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 0.100);
+  tl.fromTo("#sub-0-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 0.310);
+  tl.fromTo("#sub-0-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 0.310);
+  tl.to("#sub-g0-in", {opacity:0, duration:.08, ease:"power2.in"}, 0.450);
+  tl.fromTo("#sub-g1-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 0.540);
+  tl.fromTo("#sub-1-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 0.600);
+  tl.fromTo("#sub-1-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 0.910);
+  tl.fromTo("#sub-1-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 0.910);
+  tl.to("#sub-g1-in", {opacity:0, duration:.08, ease:"power2.in"}, 1.160);
+  tl.fromTo("#sub-g2-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 1.250);
+  tl.fromTo("#sub-2-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 1.310);
+  tl.fromTo("#sub-2-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 1.500);
+  tl.fromTo("#sub-2-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 1.500);
+  tl.fromTo("#sub-2-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 1.890);
+  tl.to("#sub-g2-in", {opacity:0, duration:.08, ease:"power2.in"}, 1.800);
+  tl.fromTo("#sub-g3-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 1.890);
+  tl.fromTo("#sub-3-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 1.950);
+  tl.fromTo("#sub-3-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 2.140);
+  tl.fromTo("#sub-3-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 2.140);
+  tl.fromTo("#sub-3-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 2.470);
+  tl.to("#sub-g3-in", {opacity:0, duration:.08, ease:"power2.in"}, 2.510);
+  tl.fromTo("#sub-g4-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 2.600);
+  tl.fromTo("#sub-4-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 2.660);
+  tl.fromTo("#sub-4-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 2.940);
+  tl.fromTo("#sub-4-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 3.040);
+  tl.to("#sub-g4-in", {opacity:0, duration:.08, ease:"power2.in"}, 3.300);
+  tl.fromTo("#sub-g5-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 3.390);
+  tl.fromTo("#sub-5-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 3.450);
+  tl.fromTo("#sub-5-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 3.770);
+  tl.fromTo("#sub-5-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 4.250);
+  tl.fromTo("#sub-5-2-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 4.250);
+  tl.to("#sub-g5-in", {opacity:0, duration:.08, ease:"power2.in"}, 4.580);
+  tl.fromTo("#sub-g6-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 4.670);
+  tl.fromTo("#sub-6-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 4.730);
+  tl.fromTo("#sub-6-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.120);
+  tl.fromTo("#sub-6-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.300);
+  tl.fromTo("#sub-6-3", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.420);
+  tl.to("#sub-g6-in", {opacity:0, duration:.08, ease:"power2.in"}, 5.450);
+  tl.fromTo("#sub-g7-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 5.540);
+  tl.fromTo("#sub-7-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.600);
+  tl.fromTo("#sub-7-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.720);
+  tl.fromTo("#sub-7-2", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 5.960);
+  tl.fromTo("#sub-7-3", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 6.140);
+  tl.fromTo("#sub-7-3-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 6.140);
+  tl.to("#sub-g7-in", {opacity:0, duration:.08, ease:"power2.in"}, 6.630);
+  tl.fromTo("#sub-g8-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 6.720);
+  tl.fromTo("#sub-8-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 6.780);
+  tl.fromTo("#sub-8-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 7.160);
+  tl.fromTo("#sub-8-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 7.160);
+  tl.to("#sub-g8-in", {opacity:0, duration:.08, ease:"power2.in"}, 7.370);
+  tl.fromTo("#sub-g9-in", {opacity:0, scale:.86}, {opacity:1, scale:1, duration:.16, ease:"back.out(2)"}, 7.460);
+  tl.fromTo("#sub-9-0", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 7.520);
+  tl.fromTo("#sub-9-1", {opacity:.38, y:10}, {opacity:1, y:0, duration:.1, ease:"power2.out"}, 7.640);
+  tl.fromTo("#sub-9-1-bg", {scaleX:0}, {scaleX:1, duration:.2, ease:"back.out(1.6)"}, 7.640);
+  tl.to("#sub-g9-in", {opacity:0, duration:.08, ease:"power2.in"}, 7.910);
+  window.__timelines["subs"] = tl;
+</script>
+</template>
