@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y nueve. Leo ha perdido seis clientes en una semana.",
+  "start": 0.25,
+  "end": 4.243
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Se encierra en su cuarto. Y piensa en dejarlo todo.",
+  "start": 4.383,
+  "end": 7.068
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "El fénix no se rinde al arder. Renace de sus cenizas.",
+  "start": 7.388,
+  "end": 10.647
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: averigua qué pasó.",
+  "start": 11.027,
+  "end": 12.847
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo llama a sus antiguos clientes. Y pregunta sin enfadarse.",
+  "start": 12.987,
+  "end": 16.48
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Respuesta: el centro cívico da clases gratis los martes.",
+  "start": 16.62,
+  "end": 19.934
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: no es personal.",
+  "start": 20.314,
+  "end": 21.988
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "No ha fallado Leo. Ha cambiado el mercado.",
+  "start": 22.128,
+  "end": 24.347
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Fracasar es un resultado, no una identidad.",
+  "start": 24.487,
+  "end": 26.901
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: cambia y prueba en pequeño.",
+  "start": 27.281,
+  "end": 29.523
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lo que el centro no hace: ir a casa y arreglar el móvil en el momento.",
+  "start": 29.663,
+  "end": 33.364
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo lo prueba con tres vecinos. Funciona.",
+  "start": 33.504,
+  "end": 35.9
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En un mes, recupera a sus clientes. Y consigue ocho más.",
+  "start": 36.04,
+  "end": 39.175
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Su negocio ahora es más fuerte que antes.",
+  "start": 39.315,
+  "end": 41.729
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Mente de Fénix.",
+  "start": 41.869,
+  "end": 43.993
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 44.133,
+  "end": 45.595
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta!",
+  "start": 45.735,
+  "end": 46.755
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Caer está permitido. Quedarse en el suelo, no.",
+  "start": 47.075,
+  "end": 49.903
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero llega la feria de jóvenes emprendedores. Y el Norte también tiene un negocio.",
+  "start": 50.223,
+  "end": 54.542
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta un fracaso del que aprendiste algo.",
+  "start": 54.682,
+  "end": 57.129
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver el gran final del arco.",
+  "start": 57.269,
+  "end": 59.813
+ }
+]

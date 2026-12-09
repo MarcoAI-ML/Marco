@@ -44,6 +44,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 36 | Reloj Maestro | 36 → 37 | **Reloj Maestro**: organizar el tiempo (lo importante primero, bloques en el calendario, decir que no) | Cómo cien euros se convierten en mil | ✅ hecho
 | 37 | Semilla Compuesta | 37 → 38 | **Semilla Compuesta**: el interés compuesto (el interés, la bola de nieve, el tiempo como secreto) | Los amigos le retan a algo peligroso | ✅ hecho
 | 38 | Voz Firme | 38 → 39 | **Voz Firme**: la presión del grupo (un no corto, proponer otra cosa, buscar un aliado) | Leo pierde la mitad de sus clientes | ✅ hecho
+| 39 | Mente de Fénix | 39 → 40 | **Mente de Fénix**: aprender de un fracaso (averiguar qué pasó, no es personal, cambiar y probar en pequeño) | La feria de jóvenes emprendedores contra el Norte | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
