@@ -18,6 +18,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 10 | Escudo de Calma | 10 → 11 | **Escudo de Calma**: nervios (respirar 4-4-4, nombrar el miedo, el siguiente paso) | Maestro Ren; Leo se queda sin dinero | ✅ hecho
 | 11 | Alquimia del Oro | 11 → 12 | **Alquimia del Oro**: ahorrar (bote primero, regla de 24 h, pequeños trabajos) | Llega algo «de muy lejos» | ✅ hecho
 | 12 | Lengua Universal | 12 → 13 | **Lengua Universal**: idiomas (10 min al día, rodearse, hablar sin miedo) | Llega Emma; Kai también quiere hablar con ella | ✅ hecho
+| 13 | Armadura del Sueño | 13 → 14 | **Armadura del Sueño**: dormir (móvil fuera 1 h antes, misma hora, cuarto oscuro y fresco) | Ren obliga a Leo a hacer un trabajo con Kai | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

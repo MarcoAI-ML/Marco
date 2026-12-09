@@ -36,7 +36,7 @@ export default (T) => ({
     ["L3", "bocadillo", "ren", "Un guerrero sin dormir es un guerrero a medias.", "L3e+0.2", -1],
     ["L3", "pose", "leo", "neutral", 0.3],
     ["L3", "cara", "leo", "o", 0.5],
-    ["L3", "marca", "leo", "!", "L4"],
+    ["L3e", "marca", "leo", "!", "L4+0.5"],
     // LECCIÓN 1: móvil fuera
     ["L4", "pose", "ren", "neutral", 0.3],
     ["L4", "viaje", "salon", 300],
@@ -60,10 +60,12 @@ export default (T) => ({
     ["semana", "prop", "cal", { sala: "cocina", icono: "calendar-check", color: "#22c55e", x: 330, y: 250, tam: 90, anim: "late", hasta: "L11" }],
     ["semana", "cara", "leo", "smug", 0.5],
     // LECCIÓN 3: la cueva y 8 horas
-    ["L11", "viaje", "cuarto", 600],
+    ["L11", "viaje", "cuarto", 300],
     ["L12", "cam", "cuarto", "accion", null, 0.4],
     ["oscuras", "prop", "luna2", { sala: "cuarto", icono: "moon-stars", color: "#818cf8", x: 600, y: 230, tam: 90, anim: "flota", hasta: "L14" }],
     ["abierta", "prop", "frio", { sala: "cuarto", icono: "snowflake", color: "#7dd3fc", x: 760, y: 240, tam: 80, anim: "gira", hasta: "L14" }],
+    ["Fresquito", "mira", "leo", 1],
+    ["Fresquito", "mover", "leo", 585, 0.3],
     ["Fresquito", "pose", "leo", "cama", 0.5],
     ["Fresquito", "cara", "leo", "flat", 0, 1],
     ["L13", "panel", { tipo: "exito", titulo: "SUEÑO", texto: "Horas seguidas", contador: [["L13", "5 h"], ["seguidas", "8 h"]], hasta: "L14-0.1" }],
