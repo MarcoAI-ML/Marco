@@ -29,6 +29,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 21 | Ojo de Halcón | 21 → 22 | **Ojo de Halcón**: bulos (quién lo dice, segunda fuente, pensar antes de compartir) | «Sé tu contraseña» | ✅ hecho
 | 22 | Escudo Digital | 22 → 23 | **Escudo Digital**: seguridad en internet (frase larga y distinta + verificación, perfil privado, ciberacoso: capturas, bloquear, denunciar, contarlo) | Vega le da un libro de 300 páginas | ✅ hecho
 | 23 | Raíz Profunda | 23 → 24 | **Raíz Profunda**: leer (veinte páginas al día, móvil fuera, contar lo leído) | Cambian a Leo de clase: no conoce a nadie | ✅ hecho
+| 24 | Puente de Amistad | 24 → 25 | **Puente de Amistad**: hacer amigos (primer paso con una pregunta, recordar nombres y detalles, proponer un plan concreto) | Club de robótica o entreno: el mismo día | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veinticinco. Y Leo tiene que elegir: el entreno o el club de robótica.",
+  "start": 0.25,
+  "end": 4.394
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Los dos, el jueves a la misma hora.",
+  "start": 4.534,
+  "end": 6.592
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Cuando no sabes adónde ir, saca tu brújula.",
+  "start": 6.912,
+  "end": 9.592
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Brújula Interior.",
+  "start": 9.972,
+  "end": 11.964
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Primero, papel y boli. Pros y contras de cada opción.",
+  "start": 12.104,
+  "end": 15.298
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El entreno: el equipo y el torneo. El club: aprender algo nuevo con sus amigos.",
+  "start": 15.438,
+  "end": 19.981
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ¿qué te importa de verdad?",
+  "start": 20.361,
+  "end": 22.316
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Leo se pregunta: ¿quién quiero ser dentro de cinco años?",
+  "start": 22.456,
+  "end": 25.517
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y descubre que quiere las dos cosas.",
+  "start": 25.657,
+  "end": 27.649
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: busca una tercera opción.",
+  "start": 28.029,
+  "end": 30.298
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "No siempre es A o B. Leo habla con Bruno y con Dani.",
+  "start": 30.438,
+  "end": 33.332
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y resulta que el club también se reúne los sábados.",
+  "start": 33.472,
+  "end": 36.307
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo entrena el jueves. Y el sábado, construye robots.",
+  "start": 36.447,
+  "end": 39.536
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Ha elegido sin perder nada.",
+  "start": 39.676,
+  "end": 41.321
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Brújula Interior.",
+  "start": 41.461,
+  "end": 43.58
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 43.72,
+  "end": 45.182
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintiséis!",
+  "start": 45.322,
+  "end": 46.593
+ },
+ {
+  "i": 18,
+  "quien": "DANI",
+  "texto": "¡Nuestro primer robot se llamará Leo!",
+  "start": 46.913,
+  "end": 49.032
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero en el entreno, Kai se ríe del club. Y Leo se enfada como nunca.",
+  "start": 49.352,
+  "end": 53.047
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué decisión difícil has tomado tú.",
+  "start": 53.187,
+  "end": 55.753
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué hace Leo.",
+  "start": 55.893,
+  "end": 57.971
+ }
+]

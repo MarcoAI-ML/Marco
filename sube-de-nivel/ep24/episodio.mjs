@@ -16,10 +16,10 @@ export default (T) => ({
   reparto: [
     { id: "vega", tipo: "vega", sala: "aula", x: 800, cara: -1, oculto: true },
     { id: "dani", tipo: "dani", sala: "parque", x: 680, cara: -1 },
-    { id: "dani2", tipo: "dani", sala: "calle", x: 600, cara: -1 },
-    { id: "sara", tipo: "sara", sala: "calle", x: 760, cara: -1 },
-    { id: "dani3", tipo: "dani", sala: "comedor", x: 620, cara: -1 },
-    { id: "sara3", tipo: "sara", sala: "comedor", x: 790, cara: -1 },
+    { id: "dani2", tipo: "dani", sala: "calle", x: 570, cara: -1 },
+    { id: "sara", tipo: "sara", sala: "calle", x: 790, cara: -1 },
+    { id: "dani3", tipo: "dani", sala: "comedor", x: 590, cara: -1 },
+    { id: "sara3", tipo: "sara", sala: "comedor", x: 810, cara: -1 },
   ],
   guion: [
     // GANCHO: clase nueva, no conoce a nadie
@@ -50,9 +50,9 @@ export default (T) => ({
     // LECCIÓN 2: los nombres
     ["L7", "viaje", "calle", 300],
     ["L8", "cam", "calle", "accion", null, 0.4],
-    ["Dani", "prop", "tag1", { sala: "calle", icono: "identification-card", color: "#16a34a", x: 600, y: 250, tam: 80, texto: "DANI", anim: "late", hasta: "L10" }],
+    ["Dani", "prop", "tag1", { sala: "calle", icono: "identification-card", color: "#16a34a", x: 570, y: 250, tam: 80, texto: "DANI", anim: "late", hasta: "L10" }],
     ["Dani", "cara", "dani2", "grin", 0.4],
-    ["Sara", "prop", "tag2", { sala: "calle", icono: "identification-card", color: "#f97316", x: 780, y: 250, tam: 80, texto: "SARA", anim: "late", hasta: "L10" }],
+    ["Sara", "prop", "tag2", { sala: "calle", icono: "identification-card", color: "#f97316", x: 800, y: 250, tam: 80, texto: "SARA", anim: "late", hasta: "L10" }],
     ["Sara", "cara", "sara", "smile", 0.4],
     ["hablar", "hablar", "leo", "L8e"],
     ["batería", "prop", "musica", { sala: "calle", icono: "music-notes", color: "#f97316", x: 460, y: 280, tam: 90, anim: "vibra", hasta: "L10" }],
