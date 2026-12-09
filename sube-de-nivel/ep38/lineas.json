@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y ocho. Kai reta a Leo a saltar la valla del polideportivo cerrado. De noche.",
+  "start": 0.25,
+  "end": 5.468
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Todos le miran. Y si dice que no, será el cobarde del grupo.",
+  "start": 5.608,
+  "end": 8.802
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "Hace falta más valor para decir que no que para seguir al grupo.",
+  "start": 9.122,
+  "end": 12.695
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: un no corto.",
+  "start": 13.075,
+  "end": 14.588
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Sin excusas largas. Sin pedir perdón. Solo: no, paso.",
+  "start": 14.728,
+  "end": 17.846
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo lo dice mirando a Kai. Y no se mueve.",
+  "start": 17.986,
+  "end": 20.281
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: propón otra cosa.",
+  "start": 20.661,
+  "end": 22.534
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "¿Y si echamos un partido en la pista de al lado?",
+  "start": 22.674,
+  "end": 25.193
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Un no con una alternativa es más fácil de aceptar.",
+  "start": 25.333,
+  "end": 28.276
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: busca un aliado.",
+  "start": 28.656,
+  "end": 30.401
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Casi siempre hay alguien que tampoco quiere. Solo espera a que otro hable primero.",
+  "start": 30.541,
+  "end": 34.909
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Hugo da un paso adelante: yo tampoco salto.",
+  "start": 35.049,
+  "end": 37.519
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Kai se queda solo. Y al final, se apunta al partido.",
+  "start": 37.659,
+  "end": 40.578
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Nadie salta la valla. Y ganan cinco a tres.",
+  "start": 40.718,
+  "end": 43.236
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Voz Firme.",
+  "start": 43.376,
+  "end": 45.203
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 45.343,
+  "end": 46.805
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y nueve!",
+  "start": 46.945,
+  "end": 48.51
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Un no a tiempo te ahorra cien problemas.",
+  "start": 48.83,
+  "end": 51.126
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero a la semana siguiente, Leo pierde la mitad de sus clientes.",
+  "start": 51.446,
+  "end": 54.786
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cuándo te costó decir que no.",
+  "start": 54.926,
+  "end": 57.126
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué ha pasado.",
+  "start": 57.266,
+  "end": 59.267
+ }
+]
