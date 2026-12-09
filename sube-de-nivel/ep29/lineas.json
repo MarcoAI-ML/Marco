@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintinueve. Leo tiene la espalda torcida. Y le duele el cuello cada noche.",
+  "start": 0.25,
+  "end": 4.694
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Seis horas al día mirando el móvil, encorvado como una gamba.",
+  "start": 4.834,
+  "end": 8.252
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Tu cuerpo es tu armadura. Y la estás oxidando.",
+  "start": 8.572,
+  "end": 11.414
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la regla del hilo.",
+  "start": 11.794,
+  "end": 13.636
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Imagina un hilo que tira de tu cabeza hacia el cielo.",
+  "start": 13.776,
+  "end": 16.62
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Hombros atrás. Pantalla a la altura de los ojos.",
+  "start": 16.76,
+  "end": 19.254
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: agua primero.",
+  "start": 19.634,
+  "end": 21.254
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Leo bebía refrescos todo el día. Ahora, una botella de agua siempre en la mochila.",
+  "start": 21.394,
+  "end": 25.962
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "A la semana, se acabó el dolor de cabeza.",
+  "start": 26.102,
+  "end": 28.279
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: muévete cada hora.",
+  "start": 28.659,
+  "end": 30.554
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Cincuenta minutos sentado. Diez de pie, estirando.",
+  "start": 30.694,
+  "end": 33.537
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo pone una alarma. Y estira hasta en clase.",
+  "start": 33.677,
+  "end": 36.15
+ },
+ {
+  "i": 13,
+  "quien": "SARA",
+  "texto": "¿Qué haces?",
+  "start": 36.47,
+  "end": 37.134
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Al mes, el médico lo revisa. La espalda está recta.",
+  "start": 37.454,
+  "end": 40.324
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Forja del Cuerpo.",
+  "start": 40.464,
+  "end": 42.66
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.8,
+  "end": 44.262
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta!",
+  "start": 44.402,
+  "end": 45.459
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Cuida tu cuerpo. Es el único sitio donde vas a vivir siempre.",
+  "start": 45.779,
+  "end": 49.502
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero llega la olimpiada del instituto. Y el Norte también compite.",
+  "start": 49.822,
+  "end": 53.391
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cuántas horas al día miras el móvil.",
+  "start": 53.531,
+  "end": 56.207
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver el gran final del arco.",
+  "start": 56.347,
+  "end": 58.891
+ }
+]

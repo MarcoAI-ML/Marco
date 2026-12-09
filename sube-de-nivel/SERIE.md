@@ -34,6 +34,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 26 | Corriente Serena | 26 → 27 | **Corriente Serena**: el enfado (pausa de diez segundos, ponerle nombre, hablar en «yo») | Ocho exámenes en una semana | ✅ hecho
 | 27 | Mente de Estratega | 27 → 28 | **Mente de Estratega**: estudiar (cerrar el libro y recordar, repaso espaciado, explicarlo como profe) | Dani suspende y no quiere ayuda | ✅ hecho
 | 28 | Mano Abierta | 28 → 29 | **Mano Abierta**: ayudar (ofrecer sin humillar, enseñar a pescar, dar las gracias de verdad) | La espalda torcida de Leo | ✅ hecho
+| 29 | Forja del Cuerpo | 29 → 30 | **Forja del Cuerpo**: cuidar el cuerpo (la regla del hilo, agua primero, moverse cada hora) | La olimpiada del instituto contra el Norte | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
