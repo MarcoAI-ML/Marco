@@ -19,7 +19,7 @@ export const iconosUsados = () => [...usados];
 const HAIR = {
   corto: (c) => `<path d="M-78,-424 C-86,-512 72,-534 82,-436 C66,-474 26,-484 -6,-474 C-30,-494 -62,-472 -78,-424 Z" fill="${c}"/>`,
   moño: (c) => `<circle cx="6" cy="-502" r="34" fill="${c}"/><path d="M-80,-418 C-90,-516 86,-520 80,-418 C66,-470 30,-478 0,-468 C-30,-478 -66,-470 -80,-418 Z" fill="${c}"/>`,
-  larga: (c) => `<path d="M-82,-430 C-104,-330 -98,-300 -66,-296 L66,-296 C98,-300 104,-330 82,-430 Z" fill="${c}"/><path d="M-80,-420 C-86,-516 84,-520 80,-420 C70,-462 40,-484 8,-476 C-20,-486 -60,-470 -80,-420 Z" fill="${c}"/>`,
+  larga: (c) => `<path d="M-80,-420 C-86,-516 84,-520 80,-420 C70,-462 40,-484 8,-476 C-20,-486 -60,-470 -80,-420 Z" fill="${c}"/>`,
   coletas: (c) => `<ellipse cx="-92" cy="-440" rx="22" ry="44" fill="${c}" transform="rotate(-20,-92,-440)"/><ellipse cx="92" cy="-440" rx="22" ry="44" fill="${c}" transform="rotate(20,92,-440)"/><path d="M-80,-420 C-86,-516 84,-520 80,-420 C60,-470 20,-490 -10,-470 C-40,-480 -66,-460 -80,-420 Z" fill="${c}"/>`,
   pincho: (c) => `<path d="M-78,-428 L-74,-478 L-50,-466 L-36,-506 L-12,-478 L10,-514 L30,-480 L56,-500 L60,-462 L80,-432 C64,-470 -40,-474 -78,-428 Z" fill="${c}"/>`,
   calvo: (c) => `<ellipse cx="-74" cy="-436" rx="12" ry="24" fill="${c}"/><ellipse cx="74" cy="-436" rx="12" ry="24" fill="${c}"/>`,
@@ -49,6 +49,8 @@ export const TIPOS = {
   emma: { hair: "#f3d27a", style: "larga", hood: "#7c3aed", hoodD: "#5b21b6", pants: "#1e3a8a", shoe: "#f9fafb", skin: "#f6d3bd", scale: 0.95 },
   bruno: { hair: "#111827", style: "gorra", hood: "#16a34a", hoodD: "#15803d", pants: "#14532d", shoe: "#f9fafb", skin: "#d6a37e", extra: ["silbato"], scale: 1.06 },
 };
+// pelo que va DETRÁS de la cara (melena larga)
+const HAIR_BACK = { larga: (c) => `<path d="M-82,-430 C-104,-330 -98,-300 -66,-296 L66,-296 C98,-300 104,-330 82,-430 Z" fill="${c}"/>` };
 export function personaje(id, tipo) {
   const o = TIPOS[tipo]; const skin = o.skin || "#f2c6a0";
   const extra = (o.extra || []).map((e) => EXTRA[e]).join("");
@@ -63,6 +65,7 @@ export function personaje(id, tipo) {
       <rect x="-46" y="-242" width="92" height="40" rx="14" fill="#000" opacity=".14"/></g>
     <g class="armF"><rect x="42" y="-334" width="38" height="152" rx="19" style="fill:var(--hoodD)"/><circle cx="61" cy="-178" r="21" fill="${skin}"/><g class="handF"></g></g>
     <g class="head">
+      ${(HAIR_BACK[o.style] || (() => ""))(o.hair)}
       <rect x="-18" y="-366" width="36" height="32" fill="${skin}"/>
       <circle cx="-70" cy="-416" r="15" fill="${skin}"/>
       <circle cx="0" cy="-420" r="74" fill="${skin}"/>

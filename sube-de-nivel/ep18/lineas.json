@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel dieciocho. Mamá está enferma y Leo tiene que hacer la cena.",
+  "start": 0.25,
+  "end": 3.893
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Lo único que sabe hacer son tostadas. Y se le queman.",
+  "start": 4.033,
+  "end": 7.027
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "El fuego no es tu enemigo. Es tu aliado, si lo respetas.",
+  "start": 7.347,
+  "end": 10.66
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Fuego de Cocina.",
+  "start": 11.04,
+  "end": 12.935
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Antes de encender nada, lee la receta y prepáralo todo.",
+  "start": 13.075,
+  "end": 16.276
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Pasta, tomate, ajo y queso. Todo en la mesa.",
+  "start": 16.416,
+  "end": 18.89
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: seguridad primero.",
+  "start": 19.27,
+  "end": 21.097
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Fuego medio. El mango de la sartén, hacia dentro.",
+  "start": 21.237,
+  "end": 23.847
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y al cortar, los dedos doblados. Como una garra.",
+  "start": 23.987,
+  "end": 26.489
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: prueba y ajusta.",
+  "start": 26.869,
+  "end": 28.676
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo prueba la salsa. Le falta sal.",
+  "start": 28.816,
+  "end": 30.985
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Una pizca más. Ahora sí.",
+  "start": 31.125,
+  "end": 32.63
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "La cena llega a la mesa.",
+  "start": 32.77,
+  "end": 34.265
+ },
+ {
+  "i": 14,
+  "quien": "MAMA",
+  "texto": "¡Está buenísima! ¿De verdad la has hecho tú?",
+  "start": 34.585,
+  "end": 36.993
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Fuego de Cocina.",
+  "start": 37.313,
+  "end": 39.409
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 39.549,
+  "end": 41.011
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel diecinueve!",
+  "start": 41.151,
+  "end": 42.291
+ },
+ {
+  "i": 18,
+  "quien": "PAPA",
+  "texto": "Pues mañana cocinas tú otra vez.",
+  "start": 42.611,
+  "end": 44.726
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero en el último entreno antes del torneo, Leo se tuerce el tobillo.",
+  "start": 45.046,
+  "end": 48.683
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué plato sabes cocinar tú.",
+  "start": 48.823,
+  "end": 50.858
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo llega al torneo.",
+  "start": 50.998,
+  "end": 53.598
+ }
+]
