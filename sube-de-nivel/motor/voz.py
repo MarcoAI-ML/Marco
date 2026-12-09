@@ -12,7 +12,7 @@ MODELOS = os.path.expanduser("~/.cache/hyperframes/tts")
 NARRADOR = ("em_alex", 1.08)
 VOCES = {  # personaje -> (voz, velocidad)
     "UME": ("ef_dora", 0.95), "NORA": ("ef_dora", 1.08), "MAMA": ("ef_dora", 1.0), "VEGA": ("ef_dora", 0.92), "EMMA": ("ef_dora", 1.02), "SARA": ("ef_dora", 1.12),
-    "KAI": ("em_alex", 1.08), "BRUNO": ("em_alex", 0.92), "PAPA": ("em_alex", 0.95), "SISTEMA": ("em_alex", 1.08), "EXTRAÑO": ("em_santa", 0.92), "REN": ("em_santa", 1.0), "DANI": ("em_alex", 1.16),
+    "KAI": ("em_alex", 1.08), "BRUNO": ("em_alex", 0.92), "PAPA": ("em_alex", 0.95), "SISTEMA": ("em_alex", 1.08), "EXTRAÑO": ("em_santa", 0.92), "REN": ("em_santa", 1.0), "DANI": ("em_alex", 1.16), "MATEO": ("em_santa", 0.96),
 }
 SR = 24000
 

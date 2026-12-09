@@ -1,0 +1,156 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta. La olimpiada del instituto. Y el Norte también compite.",
+  "start": 0.25,
+  "end": 4.219
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Tres pruebas. Si las gana, Leo sube al rango B.",
+  "start": 4.359,
+  "end": 7.048
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Hoy no compites solo. Compites con todo lo que has aprendido.",
+  "start": 7.368,
+  "end": 11.1
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Prueba uno: el concurso.",
+  "start": 11.48,
+  "end": 13.033
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Preguntas de biología e historia. Leo usa la Mente de Estratega.",
+  "start": 13.173,
+  "end": 17.016
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Lo que repasó, lo recuerda. ¡Primer punto!",
+  "start": 17.156,
+  "end": 19.5
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Prueba dos: el relevo.",
+  "start": 19.88,
+  "end": 21.273
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Dani tropieza y se queda atrás. El Norte se ríe.",
+  "start": 21.413,
+  "end": 24.257
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Leo no se enfada. Le grita: ¡tú puedes! Y Dani remonta.",
+  "start": 24.397,
+  "end": 27.592
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "¡Segundo punto!",
+  "start": 27.732,
+  "end": 28.752
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Prueba tres: el robot.",
+  "start": 29.132,
+  "end": 30.518
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "El Norte tira su robot al suelo. Leo respira. Diez segundos.",
+  "start": 30.658,
+  "end": 34.195
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Y con Sara y Dani, lo arreglan en dos minutos.",
+  "start": 34.335,
+  "end": 36.929
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "¡El robot cruza la meta! ¡Tercer punto!",
+  "start": 37.069,
+  "end": 39.32
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Olimpiada superada. ¡Rango B!",
+  "start": 39.46,
+  "end": 41.29
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 41.43,
+  "end": 42.892
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y uno!",
+  "start": 43.032,
+  "end": 44.427
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Ya no eres el chico que se escondía en su cuarto.",
+  "start": 44.747,
+  "end": 47.634
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Fin del arco tres.",
+  "start": 47.954,
+  "end": 49.157
+ },
+ {
+  "i": 20,
+  "quien": "SISTEMA",
+  "texto": "Nueva misión desbloqueada: tu primer dinero.",
+  "start": 49.477,
+  "end": 51.945
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad del arco tres te ha gustado más.",
+  "start": 52.265,
+  "end": 55.209
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: empieza el rango B.",
+  "start": 55.349,
+  "end": 57.464
+ }
+]

@@ -35,6 +35,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 27 | Mente de Estratega | 27 → 28 | **Mente de Estratega**: estudiar (cerrar el libro y recordar, repaso espaciado, explicarlo como profe) | Dani suspende y no quiere ayuda | ✅ hecho
 | 28 | Mano Abierta | 28 → 29 | **Mano Abierta**: ayudar (ofrecer sin humillar, enseñar a pescar, dar las gracias de verdad) | La espalda torcida de Leo | ✅ hecho
 | 29 | Forja del Cuerpo | 29 → 30 | **Forja del Cuerpo**: cuidar el cuerpo (la regla del hilo, agua primero, moverse cada hora) | La olimpiada del instituto contra el Norte | ✅ hecho
+| 30 | La olimpiada del instituto | 30 → 31 · **rango B** | Jefe del arco 3: Mente de Estratega, Mano Abierta, Corriente Serena y Puente de Amistad contra el Norte (3-0) | Nueva misión: tu primer dinero | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -96,3 +97,16 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 28. **Mano Abierta:** ayudar a otros y dar las gracias. Nivel 29.
 29. **Forja del Cuerpo:** postura, agua y moverse cada día. Nivel 30.
 30. **Jefe del arco 3:** la olimpiada del instituto → rango B.
+
+## Plan del arco 4 (rango B, niveles 31–40, el mundo real: dinero y trabajo). Mentor nuevo: **el tío Mateo** (pelo gris, barba gris, sudadera marrón, tipo `mateo`, voz `em_santa`)
+
+31. **Bolsa de Oro:** ahorrar (págate primero, tres huchas, la regla de las 24 horas). Nivel 32.
+32. **Ojo del Mercader:** comprar con cabeza (precio por kilo, necesidad o deseo, los trucos de las ofertas). Nivel 33.
+33. **Primer Encargo:** ganar tu primer dinero con un servicio (qué sabes hacer, ser puntual, poner precio). Nivel 34.
+34. **Lengua de Plata:** hablar en público (empezar con una historia, tres ideas, mirar a los ojos). Nivel 35.
+35. **Escudo Anti-Timo:** estafas en internet (demasiado bueno, prisa, piden datos). Nivel 36.
+36. **Reloj Maestro:** organizar el tiempo (lo importante primero, bloques, decir que no). Nivel 37.
+37. **Semilla Compuesta:** el interés compuesto y la paciencia. Nivel 38.
+38. **Voz Firme:** decir que no a la presión del grupo. Nivel 39.
+39. **Mente de Fénix:** aprender de un fracaso. Nivel 40.
+40. **Jefe del arco 4:** la feria de jóvenes emprendedores → rango A.
