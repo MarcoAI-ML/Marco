@@ -1,0 +1,170 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel siete. Y Leo ya es capitán.",
+  "start": 0.25,
+  "end": 2.242
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Pero tiene un problema: no sabe tirar faltas.",
+  "start": 2.382,
+  "end": 4.928
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Kai se sabe veinte trucos distintos.",
+  "start": 5.068,
+  "end": 7.267
+ },
+ {
+  "i": 4,
+  "quien": "BRUNO",
+  "texto": "Veinte trucos a medias no valen nada. Domina uno.",
+  "start": 7.587,
+  "end": 10.942
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: un solo tiro.",
+  "start": 11.262,
+  "end": 12.861
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo elige uno: el tiro con el interior.",
+  "start": 13.001,
+  "end": 15.27
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Y lo repite cien veces.",
+  "start": 15.41,
+  "end": 16.981
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: despacio primero.",
+  "start": 17.121,
+  "end": 18.991
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Al principio, no entra ni uno.",
+  "start": 19.131,
+  "end": 20.902
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Leo se graba… y ve el error: el pie de apoyo.",
+  "start": 21.042,
+  "end": 23.486
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lo corrige. Y el balón empieza a obedecer.",
+  "start": 23.626,
+  "end": 26.094
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: cada día.",
+  "start": 26.234,
+  "end": 27.715
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Lunes, martes, miércoles… mil tiros en una semana.",
+  "start": 27.855,
+  "end": 30.6
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Sábado. Partido. Falta en el último minuto.",
+  "start": 30.74,
+  "end": 33.161
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Kai quiere tirarla.",
+  "start": 33.301,
+  "end": 34.481
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Pero Bruno señala al capitán.",
+  "start": 34.621,
+  "end": 36.443
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Leo respira… y dispara.",
+  "start": 36.583,
+  "end": 38.085
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "¡Gol por la escuadra!",
+  "start": 38.225,
+  "end": 39.407
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Disparo Relámpago.",
+  "start": 39.547,
+  "end": 41.867
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.007,
+  "end": 43.469
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel ocho!",
+  "start": 43.609,
+  "end": 44.554
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Kai le mira en silencio. Y por primera vez, no sonríe.",
+  "start": 44.694,
+  "end": 47.81
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué repetirías tú mil veces.",
+  "start": 47.95,
+  "end": 50.088
+ },
+ {
+  "i": 24,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: el examen contra Kai se acerca.",
+  "start": 50.228,
+  "end": 53.047
+ }
+]

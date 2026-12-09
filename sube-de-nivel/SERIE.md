@@ -11,6 +11,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 3 | Paso Fantasma | 3 → 4 | **Paso Fantasma**: puntualidad (noche antes, cuenta atrás, margen) | Kai llega tarde; se acerca el primer examen | ✅ hecho
 | 4 | Copias de Estudio | 4 → 5 | **Copias de Estudio**: repartir temas, bloques cortos, autoexamen | Un desconocido le ofrece una fruta que brilla | ✅ hecho
 | 5 | Fruta Maldita | 5 → 6 | **Fruta Maldita**: no puede mentir (verdad, con cariño, admitir errores) | Bruno le apunta a la prueba de fútbol; Kai también juega | ✅ hecho
+| 6 | Ojo Táctico | 6 → 7 | **Ojo Táctico**: mirar antes de recibir, buscar el espacio, dar el pase | Leo capitán; Kai aprieta los puños | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -38,6 +39,6 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 4. **Copias de Estudio:** el primer examen; Leo estudia en bloques con copias de sí mismo. Nivel 5.
 5. **Fruta Maldita:** una «fruta» que da fuerza pero le prohíbe mentir; la ventaja tiene un precio. Nivel 6.
 6. **Ojo Táctico** (antes «Ojo del Egoísta», renombrado para no recordar a un anime concreto): prueba de fútbol con el Maestro Bruno; ve la jugada antes que nadie. Nivel 7.
-7. **Ritmo del Trueno:** mil repeticiones de un solo golpe (práctica deliberada). Nivel 8.
+7. **Disparo Relámpago** (antes «Ritmo del Trueno»): mil repeticiones de un solo golpe (práctica deliberada). Nivel 8.
 8. **Ejército de Ecos:** invoca a sus versiones pasadas y aprende de sus errores. Nivel 9.
 9. **Jefe del arco 1:** el examen final contra Kai. Nivel 10 → rango D.

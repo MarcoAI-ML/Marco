@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel ocho. Y en siete días tiene el examen de rango.",
+  "start": 0.25,
+  "end": 3.194
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Si lo aprueba, Leo pasa al rango D.",
+  "start": 3.334,
+  "end": 5.384
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Su rival en el examen: Kai.",
+  "start": 5.524,
+  "end": 7.075
+ },
+ {
+  "i": 4,
+  "quien": "UME",
+  "texto": "Para ganar mañana, mira tus errores de ayer.",
+  "start": 7.395,
+  "end": 9.914
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Ejército de Ecos.",
+  "start": 10.234,
+  "end": 12.227
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo invoca a sus versiones pasadas.",
+  "start": 12.367,
+  "end": 14.481
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "El Leo del nivel uno, que no se levantaba.",
+  "start": 14.621,
+  "end": 16.917
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "El del nivel tres, que llegaba tarde.",
+  "start": 17.057,
+  "end": 19.075
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y el del nivel cuatro, que estudiaba todo a la vez.",
+  "start": 19.215,
+  "end": 21.787
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: preguntar a cada eco.",
+  "start": 21.927,
+  "end": 23.954
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "¿Qué falló? ¿Y qué harías distinto?",
+  "start": 24.094,
+  "end": 25.888
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo lo apunta todo en una libreta.",
+  "start": 26.028,
+  "end": 27.886
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: no repetir.",
+  "start": 28.026,
+  "end": 29.607
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Cada error tiene ya su solución.",
+  "start": 29.747,
+  "end": 31.697
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Alarma lejos. Mochila lista. Móvil en la caja.",
+  "start": 31.837,
+  "end": 34.407
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Los ecos sonríen… y desaparecen.",
+  "start": 34.547,
+  "end": 36.539
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Ejército de Ecos.",
+  "start": 36.679,
+  "end": 38.9
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 39.04,
+  "end": 40.501
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel nueve!",
+  "start": 40.641,
+  "end": 41.555
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Igual que Kai.",
+  "start": 41.695,
+  "end": 42.739
+ },
+ {
+  "i": 21,
+  "quien": "KAI",
+  "texto": "Nos vemos en el examen, capitán.",
+  "start": 43.059,
+  "end": 44.949
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué error no vas a repetir.",
+  "start": 45.269,
+  "end": 47.479
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: el próximo episodio es la gran batalla.",
+  "start": 47.619,
+  "end": 50.736
+ }
+]

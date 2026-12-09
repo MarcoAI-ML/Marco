@@ -1,0 +1,717 @@
+[
+{
+"text": "Nivel",
+"start": 0,
+"end": 0.36
+},
+{
+"text": "seis.",
+"start": 0.36,
+"end": 0.57
+},
+{
+"text": "Y",
+"start": 0.6,
+"end": 0.65
+},
+{
+"text": "hoy",
+"start": 0.65,
+"end": 0.85
+},
+{
+"text": "es",
+"start": 0.86,
+"end": 0.96
+},
+{
+"text": "la",
+"start": 1.06,
+"end": 1.17
+},
+{
+"text": "prueba",
+"start": 1.17,
+"end": 1.54
+},
+{
+"text": "de",
+"start": 1.64,
+"end": 1.77
+},
+{
+"text": "fútbol.",
+"start": 1.77,
+"end": 2.46
+},
+{
+"text": "Kai",
+"start": 2.46,
+"end": 2.7
+},
+{
+"text": "lleva",
+"start": 2.7,
+"end": 3.02
+},
+{
+"text": "tres",
+"start": 3.02,
+"end": 3.29
+},
+{
+"text": "goles.",
+"start": 3.29,
+"end": 3.74
+},
+{
+"text": "Leo,",
+"start": 3.75,
+"end": 3.95
+},
+{
+"text": "ninguno.",
+"start": 3.95,
+"end": 4.7
+},
+{
+"text": "Y",
+"start": 4.7,
+"end": 4.796
+},
+{
+"text": "solo",
+"start": 4.796,
+"end": 5.18
+},
+{
+"text": "queda",
+"start": 5.18,
+"end": 5.68
+},
+{
+"text": "un",
+"start": 5.68,
+"end": 5.77
+},
+{
+"text": "partido.",
+"start": 5.77,
+"end": 6.24
+},
+{
+"text": "Miras",
+"start": 6.24,
+"end": 6.64
+},
+{
+"text": "el",
+"start": 6.75,
+"end": 6.8
+},
+{
+"text": "balón.",
+"start": 6.8,
+"end": 7.35
+},
+{
+"text": "Mira",
+"start": 7.35,
+"end": 7.66
+},
+{
+"text": "el",
+"start": 7.76,
+"end": 7.85
+},
+{
+"text": "campo.",
+"start": 7.85,
+"end": 8.56
+},
+{
+"text": "Lección",
+"start": 8.56,
+"end": 9.05
+},
+{
+"text": "uno:",
+"start": 9.05,
+"end": 9.4
+},
+{
+"text": "levantar",
+"start": 9.4,
+"end": 9.96
+},
+{
+"text": "la",
+"start": 9.96,
+"end": 10.1
+},
+{
+"text": "cabeza.",
+"start": 10.1,
+"end": 10.73
+},
+{
+"text": "Antes",
+"start": 10.73,
+"end": 10.97
+},
+{
+"text": "de",
+"start": 11.19,
+"end": 11.22
+},
+{
+"text": "recibir,",
+"start": 11.22,
+"end": 11.84
+},
+{
+"text": "Leo",
+"start": 11.85,
+"end": 12.01
+},
+{
+"text": "mira",
+"start": 12.19,
+"end": 12.34
+},
+{
+"text": "a",
+"start": 12.34,
+"end": 12.4
+},
+{
+"text": "los",
+"start": 12.41,
+"end": 12.6
+},
+{
+"text": "lados.",
+"start": 12.63,
+"end": 13.21
+},
+{
+"text": "Uno.",
+"start": 13.22,
+"end": 13.53
+},
+{
+"text": "Dos.",
+"start": 13.53,
+"end": 13.84
+},
+{
+"text": "Ya",
+"start": 13.84,
+"end": 13.96
+},
+{
+"text": "sabe",
+"start": 13.96,
+"end": 14.21
+},
+{
+"text": "dónde",
+"start": 14.21,
+"end": 14.52
+},
+{
+"text": "está",
+"start": 14.52,
+"end": 14.77
+},
+{
+"text": "cada",
+"start": 14.77,
+"end": 15.02
+},
+{
+"text": "uno.",
+"start": 15.02,
+"end": 15.4
+},
+{
+"text": "Tres.",
+"start": 15.4,
+"end": 15.61
+},
+{
+"text": "Hay",
+"start": 15.82,
+"end": 15.9
+},
+{
+"text": "un",
+"start": 15.9,
+"end": 16.02
+},
+{
+"text": "hueco",
+"start": 16.02,
+"end": 16.33
+},
+{
+"text": "a",
+"start": 16.33,
+"end": 16.39
+},
+{
+"text": "la",
+"start": 16.39,
+"end": 16.5
+},
+{
+"text": "izquierda.",
+"start": 16.5,
+"end": 17.37
+},
+{
+"text": "Lección",
+"start": 17.37,
+"end": 17.84
+},
+{
+"text": "dos:",
+"start": 17.84,
+"end": 18.17
+},
+{
+"text": "el",
+"start": 18.17,
+"end": 18.3
+},
+{
+"text": "espacio",
+"start": 18.3,
+"end": 18.76
+},
+{
+"text": "vacío.",
+"start": 18.85,
+"end": 19.34
+},
+{
+"text": "Todos",
+"start": 19.34,
+"end": 19.68
+},
+{
+"text": "corren",
+"start": 19.68,
+"end": 20.08
+},
+{
+"text": "hacia",
+"start": 20.08,
+"end": 20.42
+},
+{
+"text": "el",
+"start": 20.42,
+"end": 20.56
+},
+{
+"text": "balón.",
+"start": 20.56,
+"end": 21.09
+},
+{
+"text": "Leo",
+"start": 21.09,
+"end": 21.18
+},
+{
+"text": "corre",
+"start": 21.38,
+"end": 21.54
+},
+{
+"text": "hacia",
+"start": 21.63,
+"end": 21.97
+},
+{
+"text": "donde",
+"start": 21.97,
+"end": 22.31
+},
+{
+"text": "no",
+"start": 22.31,
+"end": 22.44
+},
+{
+"text": "hay",
+"start": 22.45,
+"end": 22.65
+},
+{
+"text": "nadie.",
+"start": 22.65,
+"end": 23.19
+},
+{
+"text": "Y",
+"start": 23.19,
+"end": 23.26
+},
+{
+"text": "el",
+"start": 23.26,
+"end": 23.4
+},
+{
+"text": "balón",
+"start": 23.44,
+"end": 23.73
+},
+{
+"text": "le",
+"start": 23.73,
+"end": 23.87
+},
+{
+"text": "llega",
+"start": 23.87,
+"end": 24.21
+},
+{
+"text": "solo.",
+"start": 24.21,
+"end": 24.85
+},
+{
+"text": "Lección",
+"start": 25.09,
+"end": 25.46
+},
+{
+"text": "tres:",
+"start": 25.46,
+"end": 25.83
+},
+{
+"text": "el",
+"start": 25.83,
+"end": 25.9
+},
+{
+"text": "pase.",
+"start": 26,
+"end": 26.48
+},
+{
+"text": "Kai",
+"start": 26.58,
+"end": 26.72
+},
+{
+"text": "pide",
+"start": 26.72,
+"end": 26.93
+},
+{
+"text": "el",
+"start": 27.04,
+"end": 27.16
+},
+{
+"text": "balón",
+"start": 27.16,
+"end": 27.42
+},
+{
+"text": "para",
+"start": 27.64,
+"end": 27.81
+},
+{
+"text": "lucirse.",
+"start": 27.85,
+"end": 28.56
+},
+{
+"text": "¡Dámela!",
+"start": 28.57,
+"end": 29.16
+},
+{
+"text": "¡Es",
+"start": 29.16,
+"end": 29.31
+},
+{
+"text": "mía!",
+"start": 29.31,
+"end": 29.67
+},
+{
+"text": "Pero",
+"start": 29.89,
+"end": 30.05
+},
+{
+"text": "Hugo",
+"start": 30.05,
+"end": 30.34
+},
+{
+"text": "está",
+"start": 30.46,
+"end": 30.65
+},
+{
+"text": "solo",
+"start": 30.65,
+"end": 30.92
+},
+{
+"text": "delante",
+"start": 31.02,
+"end": 31.31
+},
+{
+"text": "de",
+"start": 31.31,
+"end": 31.69
+},
+{
+"text": "la",
+"start": 31.69,
+"end": 31.77
+},
+{
+"text": "portería.",
+"start": 31.77,
+"end": 32.6
+},
+{
+"text": "Leo",
+"start": 32.7,
+"end": 32.92
+},
+{
+"text": "se",
+"start": 32.92,
+"end": 33.06
+},
+{
+"text": "la",
+"start": 33.06,
+"end": 33.2
+},
+{
+"text": "pasa.",
+"start": 33.2,
+"end": 33.6
+},
+{
+"text": "¡Gol!",
+"start": 33.85,
+"end": 34.04
+},
+{
+"text": "Y",
+"start": 34.09,
+"end": 34.153
+},
+{
+"text": "el",
+"start": 34.153,
+"end": 34.28
+},
+{
+"text": "equipo",
+"start": 34.28,
+"end": 34.68
+},
+{
+"text": "entero",
+"start": 34.77,
+"end": 35.16
+},
+{
+"text": "lo",
+"start": 35.16,
+"end": 35.3
+},
+{
+"text": "celebra.",
+"start": 35.3,
+"end": 35.88
+},
+{
+"text": "Habilidad",
+"start": 36.13,
+"end": 36.66
+},
+{
+"text": "aprendida:",
+"start": 36.67,
+"end": 37.39
+},
+{
+"text": "Ojo",
+"start": 37.39,
+"end": 37.58
+},
+{
+"text": "Táctico.",
+"start": 37.58,
+"end": 38.26
+},
+{
+"text": "Más",
+"start": 38.33,
+"end": 38.43
+},
+{
+"text": "cien",
+"start": 38.46,
+"end": 38.88
+},
+{
+"text": "de",
+"start": 38.89,
+"end": 38.96
+},
+{
+"text": "experiencia.",
+"start": 39.06,
+"end": 39.74
+},
+{
+"text": "¡Nivel",
+"start": 39.74,
+"end": 40.38
+},
+{
+"text": "siete!",
+"start": 40.38,
+"end": 40.54
+},
+{
+"text": "Kai,",
+"start": 40.54,
+"end": 40.78
+},
+{
+"text": "delantero.",
+"start": 40.78,
+"end": 41.66
+},
+{
+"text": "Leo,",
+"start": 41.66,
+"end": 41.9
+},
+{
+"text": "capitán.",
+"start": 41.9,
+"end": 42.62
+},
+{
+"text": "Kai",
+"start": 42.83,
+"end": 42.94
+},
+{
+"text": "aprieta",
+"start": 42.94,
+"end": 43.5
+},
+{
+"text": "los",
+"start": 43.5,
+"end": 43.74
+},
+{
+"text": "puños.",
+"start": 43.74,
+"end": 44.3
+},
+{
+"text": "Comenta:",
+"start": 44.3,
+"end": 44.84
+},
+{
+"text": "¿tú",
+"start": 44.85,
+"end": 44.87
+},
+{
+"text": "pasas",
+"start": 45.09,
+"end": 45.42
+},
+{
+"text": "o",
+"start": 45.42,
+"end": 45.5
+},
+{
+"text": "chutas?",
+"start": 45.5,
+"end": 46.12
+},
+{
+"text": "Y",
+"start": 46.12,
+"end": 46.22
+},
+{
+"text": "sigue",
+"start": 46.22,
+"end": 46.51
+},
+{
+"text": "la",
+"start": 46.51,
+"end": 46.89
+},
+{
+"text": "serie:",
+"start": 46.89,
+"end": 47.34
+},
+{
+"text": "Kai",
+"start": 47.34,
+"end": 47.58
+},
+{
+"text": "no",
+"start": 47.58,
+"end": 47.74
+},
+{
+"text": "se",
+"start": 47.74,
+"end": 47.81
+},
+{
+"text": "va",
+"start": 47.9,
+"end": 48.06
+},
+{
+"text": "a",
+"start": 48.06,
+"end": 48.14
+},
+{
+"text": "quedar",
+"start": 48.14,
+"end": 48.56
+},
+{
+"text": "atrás.",
+"start": 48.64,
+"end": 49.3
+}
+]
