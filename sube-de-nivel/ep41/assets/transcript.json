@@ -1,0 +1,992 @@
+[
+  {
+    "text": "Nivel",
+    "start": 0,
+    "end": 0.39,
+    "id": "w0"
+  },
+  {
+    "text": "41,",
+    "start": 0.39,
+    "end": 1.01,
+    "id": "w1"
+  },
+  {
+    "text": "rango",
+    "start": 1.01,
+    "end": 1.39,
+    "id": "w2"
+  },
+  {
+    "text": "A,",
+    "start": 1.39,
+    "end": 1.63,
+    "id": "w3"
+  },
+  {
+    "text": "y",
+    "start": 1.68,
+    "end": 1.71,
+    "id": "w4"
+  },
+  {
+    "text": "la",
+    "start": 1.71,
+    "end": 1.87,
+    "id": "w5"
+  },
+  {
+    "text": "primera",
+    "start": 1.87,
+    "end": 2.42,
+    "id": "w6"
+  },
+  {
+    "text": "misión",
+    "start": 2.42,
+    "end": 2.88,
+    "id": "w7"
+  },
+  {
+    "text": "es",
+    "start": 2.89,
+    "end": 3.05,
+    "id": "w8"
+  },
+  {
+    "text": "rara,",
+    "start": 3.05,
+    "end": 3.6,
+    "id": "w9"
+  },
+  {
+    "text": "entiende",
+    "start": 3.6,
+    "end": 4.05,
+    "id": "w10"
+  },
+  {
+    "text": "lo",
+    "start": 4.05,
+    "end": 4.15,
+    "id": "w11"
+  },
+  {
+    "text": "que",
+    "start": 4.15,
+    "end": 4.33,
+    "id": "w12"
+  },
+  {
+    "text": "sientes.",
+    "start": 4.33,
+    "end": 4.76,
+    "id": "w13"
+  },
+  {
+    "text": "Pero",
+    "start": 5.02,
+    "end": 5.03,
+    "id": "w14"
+  },
+  {
+    "text": "esa",
+    "start": 5.03,
+    "end": 5.3,
+    "id": "w15"
+  },
+  {
+    "text": "noche,",
+    "start": 5.3,
+    "end": 5.7,
+    "id": "w16"
+  },
+  {
+    "text": "Leo",
+    "start": 5.7,
+    "end": 5.9,
+    "id": "w17"
+  },
+  {
+    "text": "le",
+    "start": 5.9,
+    "end": 6.03,
+    "id": "w18"
+  },
+  {
+    "text": "grita",
+    "start": 6.03,
+    "end": 6.36,
+    "id": "w19"
+  },
+  {
+    "text": "a",
+    "start": 6.36,
+    "end": 6.42,
+    "id": "w20"
+  },
+  {
+    "text": "su",
+    "start": 6.42,
+    "end": 6.49,
+    "id": "w21"
+  },
+  {
+    "text": "madre",
+    "start": 6.7,
+    "end": 6.89,
+    "id": "w22"
+  },
+  {
+    "text": "por",
+    "start": 6.89,
+    "end": 7.09,
+    "id": "w23"
+  },
+  {
+    "text": "una",
+    "start": 7.09,
+    "end": 7.15,
+    "id": "w24"
+  },
+  {
+    "text": "tontería.",
+    "start": 7.33,
+    "end": 8.16,
+    "id": "w25"
+  },
+  {
+    "text": "Lo",
+    "start": 8.16,
+    "end": 8.56,
+    "id": "w26"
+  },
+  {
+    "text": "que",
+    "start": 8.56,
+    "end": 8.57,
+    "id": "w27"
+  },
+  {
+    "text": "no",
+    "start": 8.57,
+    "end": 8.84,
+    "id": "w28"
+  },
+  {
+    "text": "nombras",
+    "start": 8.84,
+    "end": 9.29,
+    "id": "w29"
+  },
+  {
+    "text": "te",
+    "start": 9.31,
+    "end": 9.47,
+    "id": "w30"
+  },
+  {
+    "text": "controla",
+    "start": 9.47,
+    "end": 10.03,
+    "id": "w31"
+  },
+  {
+    "text": "a",
+    "start": 10.03,
+    "end": 10.24,
+    "id": "w32"
+  },
+  {
+    "text": "ti.",
+    "start": 10.24,
+    "end": 10.66,
+    "id": "w33"
+  },
+  {
+    "text": "Lección",
+    "start": 11.14,
+    "end": 11.15,
+    "id": "w34"
+  },
+  {
+    "text": "1,",
+    "start": 11.36,
+    "end": 11.5,
+    "id": "w35"
+  },
+  {
+    "text": "ponle",
+    "start": 11.5,
+    "end": 11.85,
+    "id": "w36"
+  },
+  {
+    "text": "nombre.",
+    "start": 11.85,
+    "end": 12.49,
+    "id": "w37"
+  },
+  {
+    "text": "No",
+    "start": 12.49,
+    "end": 12.76,
+    "id": "w38"
+  },
+  {
+    "text": "es",
+    "start": 12.76,
+    "end": 12.78,
+    "id": "w39"
+  },
+  {
+    "text": "solo",
+    "start": 13.03,
+    "end": 13.06,
+    "id": "w40"
+  },
+  {
+    "text": "enfado,",
+    "start": 13.06,
+    "end": 13.62,
+    "id": "w41"
+  },
+  {
+    "text": "es",
+    "start": 13.62,
+    "end": 13.76,
+    "id": "w42"
+  },
+  {
+    "text": "cansancio",
+    "start": 13.76,
+    "end": 14.22,
+    "id": "w43"
+  },
+  {
+    "text": "y",
+    "start": 14.44,
+    "end": 14.45,
+    "id": "w44"
+  },
+  {
+    "text": "vergüenza",
+    "start": 14.46,
+    "end": 15.09,
+    "id": "w45"
+  },
+  {
+    "text": "por",
+    "start": 15.09,
+    "end": 15.3,
+    "id": "w46"
+  },
+  {
+    "text": "un",
+    "start": 15.3,
+    "end": 15.44,
+    "id": "w47"
+  },
+  {
+    "text": "examen.",
+    "start": 15.44,
+    "end": 16.04,
+    "id": "w48"
+  },
+  {
+    "text": "Nombrarlo",
+    "start": 16.34,
+    "end": 16.71,
+    "id": "w49"
+  },
+  {
+    "text": "le",
+    "start": 16.71,
+    "end": 16.84,
+    "id": "w50"
+  },
+  {
+    "text": "baja",
+    "start": 16.84,
+    "end": 17.11,
+    "id": "w51"
+  },
+  {
+    "text": "el",
+    "start": 17.11,
+    "end": 17.24,
+    "id": "w52"
+  },
+  {
+    "text": "volumen",
+    "start": 17.24,
+    "end": 17.69,
+    "id": "w53"
+  },
+  {
+    "text": "a",
+    "start": 17.7,
+    "end": 17.75,
+    "id": "w54"
+  },
+  {
+    "text": "la",
+    "start": 17.76,
+    "end": 17.81,
+    "id": "w55"
+  },
+  {
+    "text": "emoción.",
+    "start": 18.02,
+    "end": 18.47,
+    "id": "w56"
+  },
+  {
+    "text": "Lección",
+    "start": 19.08,
+    "end": 19.09,
+    "id": "w57"
+  },
+  {
+    "text": "2,",
+    "start": 19.29,
+    "end": 19.41,
+    "id": "w58"
+  },
+  {
+    "text": "búscalo",
+    "start": 19.42,
+    "end": 19.87,
+    "id": "w59"
+  },
+  {
+    "text": "en",
+    "start": 19.87,
+    "end": 19.99,
+    "id": "w60"
+  },
+  {
+    "text": "el",
+    "start": 20,
+    "end": 20.13,
+    "id": "w61"
+  },
+  {
+    "text": "cuerpo.",
+    "start": 20.13,
+    "end": 20.84,
+    "id": "w62"
+  },
+  {
+    "text": "Puños",
+    "start": 21.12,
+    "end": 21.14,
+    "id": "w63"
+  },
+  {
+    "text": "cerrados,",
+    "start": 21.32,
+    "end": 21.63,
+    "id": "w64"
+  },
+  {
+    "text": "mandíbula",
+    "start": 21.76,
+    "end": 22.27,
+    "id": "w65"
+  },
+  {
+    "text": "apretada,",
+    "start": 22.28,
+    "end": 22.88,
+    "id": "w66"
+  },
+  {
+    "text": "calor",
+    "start": 22.88,
+    "end": 23.18,
+    "id": "w67"
+  },
+  {
+    "text": "en",
+    "start": 23.18,
+    "end": 23.25,
+    "id": "w68"
+  },
+  {
+    "text": "la",
+    "start": 23.25,
+    "end": 23.44,
+    "id": "w69"
+  },
+  {
+    "text": "cara.",
+    "start": 23.44,
+    "end": 23.88,
+    "id": "w70"
+  },
+  {
+    "text": "El",
+    "start": 23.88,
+    "end": 24.38,
+    "id": "w71"
+  },
+  {
+    "text": "cuerpo",
+    "start": 24.38,
+    "end": 24.41,
+    "id": "w72"
+  },
+  {
+    "text": "avisa",
+    "start": 24.41,
+    "end": 24.61,
+    "id": "w73"
+  },
+  {
+    "text": "antes",
+    "start": 24.74,
+    "end": 25.02,
+    "id": "w74"
+  },
+  {
+    "text": "de",
+    "start": 25.09,
+    "end": 25.19,
+    "id": "w75"
+  },
+  {
+    "text": "que",
+    "start": 25.2,
+    "end": 25.4,
+    "id": "w76"
+  },
+  {
+    "text": "explotes.",
+    "start": 25.4,
+    "end": 26.16,
+    "id": "w77"
+  },
+  {
+    "text": "Lección",
+    "start": 26.66,
+    "end": 26.68,
+    "id": "w78"
+  },
+  {
+    "text": "3,",
+    "start": 26.9,
+    "end": 27.04,
+    "id": "w79"
+  },
+  {
+    "text": "pregunta",
+    "start": 27.04,
+    "end": 27.57,
+    "id": "w80"
+  },
+  {
+    "text": "qué",
+    "start": 27.65,
+    "end": 27.85,
+    "id": "w81"
+  },
+  {
+    "text": "te",
+    "start": 27.85,
+    "end": 28,
+    "id": "w82"
+  },
+  {
+    "text": "pide.",
+    "start": 28,
+    "end": 28.55,
+    "id": "w83"
+  },
+  {
+    "text": "El",
+    "start": 28.55,
+    "end": 28.84,
+    "id": "w84"
+  },
+  {
+    "text": "enfado",
+    "start": 28.84,
+    "end": 29.07,
+    "id": "w85"
+  },
+  {
+    "text": "pide",
+    "start": 29.15,
+    "end": 29.35,
+    "id": "w86"
+  },
+  {
+    "text": "un",
+    "start": 29.35,
+    "end": 29.47,
+    "id": "w87"
+  },
+  {
+    "text": "límite,",
+    "start": 29.54,
+    "end": 30,
+    "id": "w88"
+  },
+  {
+    "text": "la",
+    "start": 30,
+    "end": 30.03,
+    "id": "w89"
+  },
+  {
+    "text": "tristeza",
+    "start": 30.25,
+    "end": 30.67,
+    "id": "w90"
+  },
+  {
+    "text": "un",
+    "start": 30.67,
+    "end": 30.69,
+    "id": "w91"
+  },
+  {
+    "text": "abrazo,",
+    "start": 30.87,
+    "end": 31.33,
+    "id": "w92"
+  },
+  {
+    "text": "el",
+    "start": 31.33,
+    "end": 31.44,
+    "id": "w93"
+  },
+  {
+    "text": "miedo",
+    "start": 31.45,
+    "end": 31.8,
+    "id": "w94"
+  },
+  {
+    "text": "prepararte.",
+    "start": 31.8,
+    "end": 32.76,
+    "id": "w95"
+  },
+  {
+    "text": "Leo",
+    "start": 32.76,
+    "end": 33.24,
+    "id": "w96"
+  },
+  {
+    "text": "vuelve",
+    "start": 33.24,
+    "end": 33.35,
+    "id": "w97"
+  },
+  {
+    "text": "a",
+    "start": 33.36,
+    "end": 33.42,
+    "id": "w98"
+  },
+  {
+    "text": "la",
+    "start": 33.42,
+    "end": 33.53,
+    "id": "w99"
+  },
+  {
+    "text": "cocina",
+    "start": 33.66,
+    "end": 33.9,
+    "id": "w100"
+  },
+  {
+    "text": "y",
+    "start": 33.9,
+    "end": 33.93,
+    "id": "w101"
+  },
+  {
+    "text": "dice,",
+    "start": 34.01,
+    "end": 34.32,
+    "id": "w102"
+  },
+  {
+    "text": "perdona",
+    "start": 34.32,
+    "end": 34.74,
+    "id": "w103"
+  },
+  {
+    "text": "mamá,",
+    "start": 34.74,
+    "end": 35.1,
+    "id": "w104"
+  },
+  {
+    "text": "estaba",
+    "start": 35.1,
+    "end": 35.47,
+    "id": "w105"
+  },
+  {
+    "text": "agotado.",
+    "start": 35.47,
+    "end": 36.18,
+    "id": "w106"
+  },
+  {
+    "text": "Ella",
+    "start": 36.38,
+    "end": 36.46,
+    "id": "w107"
+  },
+  {
+    "text": "le",
+    "start": 36.46,
+    "end": 36.66,
+    "id": "w108"
+  },
+  {
+    "text": "abraza",
+    "start": 36.66,
+    "end": 36.89,
+    "id": "w109"
+  },
+  {
+    "text": "y",
+    "start": 37.02,
+    "end": 37.09,
+    "id": "w110"
+  },
+  {
+    "text": "la",
+    "start": 37.09,
+    "end": 37.23,
+    "id": "w111"
+  },
+  {
+    "text": "cena",
+    "start": 37.23,
+    "end": 37.51,
+    "id": "w112"
+  },
+  {
+    "text": "acaba",
+    "start": 37.51,
+    "end": 37.82,
+    "id": "w113"
+  },
+  {
+    "text": "entre",
+    "start": 38.06,
+    "end": 38.21,
+    "id": "w114"
+  },
+  {
+    "text": "risas.",
+    "start": 38.21,
+    "end": 38.84,
+    "id": "w115"
+  },
+  {
+    "text": "Habilidad",
+    "start": 39.06,
+    "end": 39.38,
+    "id": "w116"
+  },
+  {
+    "text": "aprendida,",
+    "start": 39.38,
+    "end": 39.97,
+    "id": "w117"
+  },
+  {
+    "text": "ojo",
+    "start": 40.05,
+    "end": 40.21,
+    "id": "w118"
+  },
+  {
+    "text": "del",
+    "start": 40.22,
+    "end": 40.4,
+    "id": "w119"
+  },
+  {
+    "text": "alma.",
+    "start": 40.4,
+    "end": 40.84,
+    "id": "w120"
+  },
+  {
+    "text": "Más",
+    "start": 40.84,
+    "end": 41.42,
+    "id": "w121"
+  },
+  {
+    "text": "100",
+    "start": 41.42,
+    "end": 41.47,
+    "id": "w122"
+  },
+  {
+    "text": "de",
+    "start": 41.47,
+    "end": 41.57,
+    "id": "w123"
+  },
+  {
+    "text": "experiencia.",
+    "start": 41.57,
+    "end": 42.34,
+    "id": "w124"
+  },
+  {
+    "text": "Nivel",
+    "start": 42.74,
+    "end": 42.76,
+    "id": "w125"
+  },
+  {
+    "text": "42,",
+    "start": 43.02,
+    "end": 43.45,
+    "id": "w126"
+  },
+  {
+    "text": "sentir",
+    "start": 43.45,
+    "end": 43.97,
+    "id": "w127"
+  },
+  {
+    "text": "no",
+    "start": 43.97,
+    "end": 44.13,
+    "id": "w128"
+  },
+  {
+    "text": "es",
+    "start": 44.13,
+    "end": 44.21,
+    "id": "w129"
+  },
+  {
+    "text": "un",
+    "start": 44.42,
+    "end": 44.48,
+    "id": "w130"
+  },
+  {
+    "text": "error,",
+    "start": 44.48,
+    "end": 45.08,
+    "id": "w131"
+  },
+  {
+    "text": "es",
+    "start": 45.08,
+    "end": 45.2,
+    "id": "w132"
+  },
+  {
+    "text": "información.",
+    "start": 45.27,
+    "end": 46.54,
+    "id": "w133"
+  },
+  {
+    "text": "Pero",
+    "start": 46.54,
+    "end": 46.84,
+    "id": "w134"
+  },
+  {
+    "text": "al",
+    "start": 46.84,
+    "end": 47.14,
+    "id": "w135"
+  },
+  {
+    "text": "día",
+    "start": 47.14,
+    "end": 47.19,
+    "id": "w136"
+  },
+  {
+    "text": "siguiente,",
+    "start": 47.42,
+    "end": 47.99,
+    "id": "w137"
+  },
+  {
+    "text": "Kai",
+    "start": 47.99,
+    "end": 48.21,
+    "id": "w138"
+  },
+  {
+    "text": "no",
+    "start": 48.21,
+    "end": 48.35,
+    "id": "w139"
+  },
+  {
+    "text": "le",
+    "start": 48.35,
+    "end": 48.49,
+    "id": "w140"
+  },
+  {
+    "text": "habla",
+    "start": 48.49,
+    "end": 48.85,
+    "id": "w141"
+  },
+  {
+    "text": "y",
+    "start": 48.85,
+    "end": 48.92,
+    "id": "w142"
+  },
+  {
+    "text": "Leo",
+    "start": 48.92,
+    "end": 49.14,
+    "id": "w143"
+  },
+  {
+    "text": "no",
+    "start": 49.14,
+    "end": 49.27,
+    "id": "w144"
+  },
+  {
+    "text": "sabe",
+    "start": 49.45,
+    "end": 49.57,
+    "id": "w145"
+  },
+  {
+    "text": "por",
+    "start": 49.57,
+    "end": 49.79,
+    "id": "w146"
+  },
+  {
+    "text": "qué.",
+    "start": 49.79,
+    "end": 50.3,
+    "id": "w147"
+  },
+  {
+    "text": "Comenta",
+    "start": 50.58,
+    "end": 50.76,
+    "id": "w148"
+  },
+  {
+    "text": "qué",
+    "start": 50.86,
+    "end": 50.96,
+    "id": "w149"
+  },
+  {
+    "text": "emoción",
+    "start": 50.96,
+    "end": 51.42,
+    "id": "w150"
+  },
+  {
+    "text": "te",
+    "start": 51.42,
+    "end": 51.49,
+    "id": "w151"
+  },
+  {
+    "text": "cuesta",
+    "start": 51.57,
+    "end": 51.93,
+    "id": "w152"
+  },
+  {
+    "text": "más",
+    "start": 51.93,
+    "end": 52.04,
+    "id": "w153"
+  },
+  {
+    "text": "nombrar.",
+    "start": 52.26,
+    "end": 52.71,
+    "id": "w154"
+  },
+  {
+    "text": "Ysigue",
+    "start": 53.08,
+    "end": 53.24,
+    "id": "w155"
+  },
+  {
+    "text": "la",
+    "start": 53.35,
+    "end": 53.37,
+    "id": "w156"
+  },
+  {
+    "text": "serie",
+    "start": 53.37,
+    "end": 53.59,
+    "id": "w157"
+  },
+  {
+    "text": "para",
+    "start": 53.72,
+    "end": 53.98,
+    "id": "w158"
+  },
+  {
+    "text": "ver",
+    "start": 53.98,
+    "end": 54.17,
+    "id": "w159"
+  },
+  {
+    "text": "qué",
+    "start": 54.18,
+    "end": 54.38,
+    "id": "w160"
+  },
+  {
+    "text": "le",
+    "start": 54.38,
+    "end": 54.5,
+    "id": "w161"
+  },
+  {
+    "text": "pasa",
+    "start": 54.51,
+    "end": 54.77,
+    "id": "w162"
+  },
+  {
+    "text": "a",
+    "start": 54.78,
+    "end": 54.84,
+    "id": "w163"
+  },
+  {
+    "text": "Kai.",
+    "start": 54.84,
+    "end": 55.21,
+    "id": "w164"
+  }
+]
