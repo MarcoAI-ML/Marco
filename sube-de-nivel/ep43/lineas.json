@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y tres. Dani y Bruno no se hablan. Y los dos quieren que Leo elija bando.",
+  "start": 0.25,
+  "end": 4.932
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Si elige mal, el equipo se rompe antes de la final.",
+  "start": 5.072,
+  "end": 7.96
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "En una pelea, el que grita más no es el que tiene razón.",
+  "start": 8.28,
+  "end": 11.776
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: primero, calma.",
+  "start": 12.156,
+  "end": 13.901
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Nadie arregla nada con el corazón a mil.",
+  "start": 14.041,
+  "end": 16.441
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo los separa diez minutos. Agua. Respirar.",
+  "start": 16.581,
+  "end": 19.15
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: habla desde el yo.",
+  "start": 19.53,
+  "end": 21.362
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "No digas: tú siempre me dejas fuera. Di: yo me sentí fuera.",
+  "start": 21.502,
+  "end": 24.947
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Dani lo intenta. Y Bruno, por primera vez, no se defiende.",
+  "start": 25.087,
+  "end": 28.306
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: buscad la solución juntos.",
+  "start": 28.686,
+  "end": 31.1
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "El problema era el balón: siempre lo lanzaba el mismo.",
+  "start": 31.24,
+  "end": 34.091
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Nueva regla: cada partido, un lanzador distinto.",
+  "start": 34.231,
+  "end": 37.025
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Los dos se dan la mano. Y el equipo vuelve a sonreír.",
+  "start": 37.165,
+  "end": 39.983
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Pacto de Paz.",
+  "start": 40.123,
+  "end": 42.154
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.294,
+  "end": 43.756
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y cuatro!",
+  "start": 43.896,
+  "end": 45.446
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Ganar una discusión es fácil. Ganar la paz, no.",
+  "start": 45.766,
+  "end": 48.972
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero esa noche, Leo mira el móvil. Y son las tres de la mañana.",
+  "start": 49.292,
+  "end": 52.711
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta cómo arreglaste tu última pelea.",
+  "start": 52.851,
+  "end": 55.305
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver por qué Leo no puede soltar el móvil.",
+  "start": 55.445,
+  "end": 58.766
+ }
+]
