@@ -31,7 +31,7 @@ export default (T) => {
     [[860, 1000], [845, 900], [860, 800]].map(([x, y], i) => `<path d="M${x} ${y} q ${i % 2 ? -70 : 70} -20 ${i % 2 ? -110 : 110} -70" stroke="#b7791f" stroke-width="22" fill="none" stroke-linecap="round"/>`).join("") +
     `<path d="M${830 - 80} ${sup + 4} Q 830 ${sup - 6} ${830 + 100} ${sup + 6}" stroke="#b7791f" stroke-width="20" fill="none" stroke-linecap="round"/>` +
     nutriaLado(270, sup - 8, 0.95, "b1izq") + nutriaLado(830, sup - 8, 0.95, "b1der") +
-    `<g id="b1corr" opacity=".85">${[760, 860, 960].map((y, i) => flecha(80 + i * 60, y, 320 + i * 60, y, "#e0f2fe", 8)).join("")}${[760, 860, 960].map((y, i) => flecha(620 + i * 40, y, 760 + i * 40, y, "#e0f2fe", 8)).join("")}</g>` +
+    `<g id="b1corr" opacity=".85">${[760, 860, 960].map((y, i) => flecha(320 + i * 60, y, 80 + i * 60, y, "#e0f2fe", 8)).join("")}${[760, 860, 960].map((y, i) => flecha(760 + i * 40, y, 620 + i * 40, y, "#e0f2fe", 8)).join("")}</g>` +
     texto(270, 470, "sin kelp", { size: 46, color: "#0b1220" }) + texto(830, 470, "con kelp", { size: 46, color: "#0b1220" }) + vineta();
 
   const balsa = defsBase() + aguaArriba(51) + kelpArriba(52) +
@@ -60,9 +60,9 @@ export default (T) => {
         { sel: "#b1gira", de: { rotation: 0 }, a: { rotation: 360, svgOrigin: "540 980" }, en: 0.2, dur: 2.2, ease: "power2.inOut" },
         { sel: "#b1w1 path, #b1w2 path", de: { strokeDasharray: 400, strokeDashoffset: 400 }, a: { strokeDashoffset: 0 }, en: "enredan", dur: 1.2 }] },
       { en: "L2", svg: comparacion, cam: { de: [1.0, 0, 0], a: [1.0, 0, 0] }, anim: [
-        { sel: "#b1corr", de: { opacity: 0, x: -40 }, a: { opacity: 0.85, x: 40, repeat: 6, yoyo: false }, en: "L3", dur: 1.2, ease: "none" },
-        { sel: "#b1izq", a: { x: 520, rotation: -8 }, en: "L4", dur: 6, ease: "sine.in" },
-        { sel: "#b1der", a: { x: 14, repeat: 7, yoyo: true }, en: "L4", dur: 0.8, ease: "sine.inOut" }] },
+        { sel: "#b1corr", de: { opacity: 0, x: 40 }, a: { opacity: 0.85, x: -40, repeat: 6, yoyo: false }, en: "L3", dur: 1.2, ease: "none" },
+        { sel: "#b1izq", a: { x: -520, rotation: 8 }, en: "L4", dur: 6, ease: "sine.in" },
+        { sel: "#b1der", a: { x: -14, repeat: 7, yoyo: true }, en: "L4", dur: 0.8, ease: "sine.inOut" }] },
       { en: "L5", svg: comparacion, cam: { de: [1.0, 0, 0], a: [1.55, -380, -260], ease: "power2.inOut" } },
       { en: "L6", svg: balsa, cam: { de: [1.15, 0, 0], a: [1.0, 0, 0] }, anim: [{ sel: "#b1manos", de: { opacity: 0, scale: 0.6, svgOrigin: "572 1030" }, a: { opacity: 1, scale: 1 }, en: "patas", dur: 0.5 }] },
       { en: "L9", svg: cadena, cam: { de: [1.0, 0, 0], a: [1.04, 0, 0] }, anim: [

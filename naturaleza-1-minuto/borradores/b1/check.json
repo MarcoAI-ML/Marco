@@ -1,0 +1,9 @@
+[hyperframes] check: the report is saved to /home/user/Marco/naturaleza-1-minuto/borradores/b1/.hyperframes/artifacts/checks/692cae9b-6143-49d4-a21c-fdc8c6b8ce2f.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
