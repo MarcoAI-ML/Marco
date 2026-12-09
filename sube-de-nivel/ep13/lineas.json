@@ -1,0 +1,156 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel trece. Y Leo se duerme en clase.",
+  "start": 0.25,
+  "end": 2.494
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Anoche estuvo con el móvil hasta las dos.",
+  "start": 2.634,
+  "end": 4.855
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "Un guerrero sin dormir es un guerrero a medias.",
+  "start": 5.175,
+  "end": 7.64
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Armadura del Sueño.",
+  "start": 8.02,
+  "end": 10.099
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Una hora antes de dormir, el móvil sale del cuarto.",
+  "start": 10.239,
+  "end": 13.008
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Al principio, Leo da vueltas en la cama.",
+  "start": 13.148,
+  "end": 15.467
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Pero al tercer día, cae rendido.",
+  "start": 15.607,
+  "end": 17.556
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: siempre a la misma hora.",
+  "start": 17.936,
+  "end": 20.054
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "A dormir a las once. Arriba a las siete.",
+  "start": 20.194,
+  "end": 22.289
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "También el fin de semana.",
+  "start": 22.429,
+  "end": 23.937
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: la cueva.",
+  "start": 24.317,
+  "end": 25.724
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Cuarto a oscuras. Ventana abierta. Fresquito.",
+  "start": 25.864,
+  "end": 28.36
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Ocho horas seguidas. Por primera vez en meses.",
+  "start": 28.5,
+  "end": 31.113
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "En el entreno, Leo vuela.",
+  "start": 31.253,
+  "end": 32.799
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "En clase, no se le escapa nada.",
+  "start": 32.939,
+  "end": 34.709
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Armadura del Sueño.",
+  "start": 34.849,
+  "end": 37.119
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 37.259,
+  "end": 38.72
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel catorce!",
+  "start": 38.86,
+  "end": 39.973
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero Ren tiene una sorpresa: el próximo trabajo lo hará con Kai.",
+  "start": 40.113,
+  "end": 43.763
+ },
+ {
+  "i": 20,
+  "quien": "KAI",
+  "texto": "¿Con este? Ni hablar.",
+  "start": 44.083,
+  "end": 45.24
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Comenta a qué hora te duermes tú.",
+  "start": 45.56,
+  "end": 47.365
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si sobreviven.",
+  "start": 47.505,
+  "end": 49.675
+ }
+]

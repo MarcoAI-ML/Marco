@@ -16,6 +16,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 8 | Ejército de Ecos | 8 → 9 | **Ejército de Ecos**: aprender de los errores pasados (libreta de errores) | Kai: «Nos vemos en el examen, capitán» | ✅ hecho
 | 9 | El examen de rango (jefe arco 1) | 9 → 10 · **rango D** | Usa Esfera Espiral, Ojo Táctico y Disparo Relámpago | Kai: «La próxima, no». Sistema: nuevo maestro desbloqueado | ✅ hecho
 | 10 | Escudo de Calma | 10 → 11 | **Escudo de Calma**: nervios (respirar 4-4-4, nombrar el miedo, el siguiente paso) | Maestro Ren; Leo se queda sin dinero | ✅ hecho
+| 11 | Alquimia del Oro | 11 → 12 | **Alquimia del Oro**: ahorrar (bote primero, regla de 24 h, pequeños trabajos) | Llega algo «de muy lejos» | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
