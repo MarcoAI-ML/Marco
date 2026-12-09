@@ -1,0 +1,912 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.644
+},
+{
+"text": "cuarenta",
+"start": 0.644,
+"end": 1.061
+},
+{
+"text": "y",
+"start": 1.061,
+"end": 1.114
+},
+{
+"text": "nueve.",
+"start": 1.114,
+"end": 1.375
+},
+{
+"text": "Hugo,",
+"start": 1.375,
+"end": 1.634
+},
+{
+"text": "lesionado.",
+"start": 1.922,
+"end": 2.422
+},
+{
+"text": "Y",
+"start": 2.422,
+"end": 2.499
+},
+{
+"text": "el",
+"start": 2.499,
+"end": 2.662
+},
+{
+"text": "entrenador",
+"start": 2.662,
+"end": 3.47
+},
+{
+"text": "le",
+"start": 3.47,
+"end": 3.633
+},
+{
+"text": "da",
+"start": 3.633,
+"end": 3.797
+},
+{
+"text": "a",
+"start": 3.797,
+"end": 3.874
+},
+{
+"text": "Leo",
+"start": 3.874,
+"end": 4.114
+},
+{
+"text": "el",
+"start": 4.114,
+"end": 4.325
+},
+{
+"text": "brazalete",
+"start": 4.364,
+"end": 4.796
+},
+{
+"text": "de",
+"start": 4.796,
+"end": 4.892
+},
+{
+"text": "capitán.",
+"start": 4.892,
+"end": 5.296
+},
+{
+"text": "Pero",
+"start": 5.436,
+"end": 5.549
+},
+{
+"text": "el",
+"start": 5.549,
+"end": 5.641
+},
+{
+"text": "equipo",
+"start": 5.641,
+"end": 5.991
+},
+{
+"text": "no",
+"start": 5.991,
+"end": 6.114
+},
+{
+"text": "le",
+"start": 6.114,
+"end": 6.278
+},
+{
+"text": "escucha.",
+"start": 6.278,
+"end": 6.781
+},
+{
+"text": "Dani",
+"start": 6.987,
+"end": 7.141
+},
+{
+"text": "hace",
+"start": 7.141,
+"end": 7.418
+},
+{
+"text": "lo",
+"start": 7.418,
+"end": 7.552
+},
+{
+"text": "que",
+"start": 7.552,
+"end": 7.757
+},
+{
+"text": "quiere.",
+"start": 7.757,
+"end": 8.147
+},
+{
+"text": "Y",
+"start": 8.147,
+"end": 8.332
+},
+{
+"text": "faltan",
+"start": 8.332,
+"end": 8.64
+},
+{
+"text": "siete",
+"start": 8.64,
+"end": 8.845
+},
+{
+"text": "días",
+"start": 8.845,
+"end": 9.123
+},
+{
+"text": "para",
+"start": 9.123,
+"end": 9.4
+},
+{
+"text": "la",
+"start": 9.4,
+"end": 9.534
+},
+{
+"text": "final.",
+"start": 9.534,
+"end": 10.16
+},
+{
+"text": "Un",
+"start": 10.48,
+"end": 10.545
+},
+{
+"text": "jefe",
+"start": 10.758,
+"end": 10.897
+},
+{
+"text": "empuja",
+"start": 10.897,
+"end": 11.221
+},
+{
+"text": "desde",
+"start": 11.314,
+"end": 11.666
+},
+{
+"text": "atrás.",
+"start": 11.694,
+"end": 12.11
+},
+{
+"text": "Un",
+"start": 12.194,
+"end": 12.314
+},
+{
+"text": "líder",
+"start": 12.314,
+"end": 12.555
+},
+{
+"text": "tira",
+"start": 12.75,
+"end": 12.963
+},
+{
+"text": "desde",
+"start": 12.963,
+"end": 13.324
+},
+{
+"text": "delante.",
+"start": 13.324,
+"end": 14.167
+},
+{
+"text": "Lección",
+"start": 14.547,
+"end": 15.031
+},
+{
+"text": "uno:",
+"start": 15.071,
+"end": 15.239
+},
+{
+"text": "da",
+"start": 15.239,
+"end": 15.377
+},
+{
+"text": "ejemplo.",
+"start": 15.377,
+"end": 16.029
+},
+{
+"text": "Leo",
+"start": 16.169,
+"end": 16.31
+},
+{
+"text": "llega",
+"start": 16.31,
+"end": 16.488
+},
+{
+"text": "el",
+"start": 16.694,
+"end": 16.769
+},
+{
+"text": "primero",
+"start": 16.769,
+"end": 17.228
+},
+{
+"text": "a",
+"start": 17.228,
+"end": 17.246
+},
+{
+"text": "entrenar.",
+"start": 17.34,
+"end": 17.818
+},
+{
+"text": "Y",
+"start": 17.818,
+"end": 17.883
+},
+{
+"text": "se",
+"start": 17.883,
+"end": 18.015
+},
+{
+"text": "va",
+"start": 18.015,
+"end": 18.071
+},
+{
+"text": "el",
+"start": 18.071,
+"end": 18.305
+},
+{
+"text": "último.",
+"start": 18.305,
+"end": 18.839
+},
+{
+"text": "Nadie",
+"start": 18.979,
+"end": 19.193
+},
+{
+"text": "se",
+"start": 19.37,
+"end": 19.379
+},
+{
+"text": "lo",
+"start": 19.379,
+"end": 19.491
+},
+{
+"text": "pide.",
+"start": 19.519,
+"end": 19.844
+},
+{
+"text": "Pero",
+"start": 19.947,
+"end": 20.161
+},
+{
+"text": "al",
+"start": 20.161,
+"end": 20.226
+},
+{
+"text": "tercer",
+"start": 20.431,
+"end": 20.607
+},
+{
+"text": "día,",
+"start": 20.682,
+"end": 20.877
+},
+{
+"text": "Dani",
+"start": 20.877,
+"end": 21.203
+},
+{
+"text": "también",
+"start": 21.203,
+"end": 21.603
+},
+{
+"text": "llega",
+"start": 21.678,
+"end": 21.985
+},
+{
+"text": "antes.",
+"start": 21.985,
+"end": 22.543
+},
+{
+"text": "Lección",
+"start": 22.923,
+"end": 23.269
+},
+{
+"text": "dos:",
+"start": 23.269,
+"end": 23.476
+},
+{
+"text": "escucha",
+"start": 23.476,
+"end": 23.96
+},
+{
+"text": "al",
+"start": 23.96,
+"end": 24.099
+},
+{
+"text": "equipo.",
+"start": 24.099,
+"end": 24.721
+},
+{
+"text": "Leo",
+"start": 24.861,
+"end": 25.069
+},
+{
+"text": "pregunta",
+"start": 25.069,
+"end": 25.553
+},
+{
+"text": "a",
+"start": 25.652,
+"end": 25.662
+},
+{
+"text": "cada",
+"start": 25.79,
+"end": 25.968
+},
+{
+"text": "uno:",
+"start": 25.968,
+"end": 26.176
+},
+{
+"text": "¿qué",
+"start": 26.176,
+"end": 26.383
+},
+{
+"text": "necesitas",
+"start": 26.383,
+"end": 27.006
+},
+{
+"text": "para",
+"start": 27.006,
+"end": 27.283
+},
+{
+"text": "jugar",
+"start": 27.283,
+"end": 27.629
+},
+{
+"text": "mejor?",
+"start": 27.629,
+"end": 28.123
+},
+{
+"text": "Kai",
+"start": 28.263,
+"end": 28.373
+},
+{
+"text": "quiere",
+"start": 28.373,
+"end": 28.762
+},
+{
+"text": "más",
+"start": 28.762,
+"end": 28.942
+},
+{
+"text": "pases.",
+"start": 28.942,
+"end": 29.401
+},
+{
+"text": "Dani,",
+"start": 29.401,
+"end": 29.56
+},
+{
+"text": "jugar",
+"start": 29.79,
+"end": 30.059
+},
+{
+"text": "de",
+"start": 30.059,
+"end": 30.189
+},
+{
+"text": "delantero.",
+"start": 30.189,
+"end": 30.768
+},
+{
+"text": "Y",
+"start": 30.768,
+"end": 30.818
+},
+{
+"text": "tiene",
+"start": 30.818,
+"end": 31.157
+},
+{
+"text": "razón.",
+"start": 31.157,
+"end": 31.756
+},
+{
+"text": "Lección",
+"start": 32.136,
+"end": 32.536
+},
+{
+"text": "tres:",
+"start": 32.536,
+"end": 32.937
+},
+{
+"text": "reparte",
+"start": 32.937,
+"end": 33.307
+},
+{
+"text": "el",
+"start": 33.307,
+"end": 33.447
+},
+{
+"text": "mérito.",
+"start": 33.447,
+"end": 34.018
+},
+{
+"text": "En",
+"start": 34.158,
+"end": 34.249
+},
+{
+"text": "el",
+"start": 34.249,
+"end": 34.5
+},
+{
+"text": "último",
+"start": 34.5,
+"end": 34.842
+},
+{
+"text": "amistoso,",
+"start": 34.852,
+"end": 35.426
+},
+{
+"text": "Leo",
+"start": 35.668,
+"end": 35.738
+},
+{
+"text": "marca.",
+"start": 35.738,
+"end": 36.08
+},
+{
+"text": "Y",
+"start": 36.08,
+"end": 36.151
+},
+{
+"text": "señala",
+"start": 36.151,
+"end": 36.563
+},
+{
+"text": "a",
+"start": 36.563,
+"end": 36.634
+},
+{
+"text": "Kai:",
+"start": 36.634,
+"end": 36.845
+},
+{
+"text": "el",
+"start": 36.845,
+"end": 36.986
+},
+{
+"text": "pase",
+"start": 36.986,
+"end": 37.268
+},
+{
+"text": "fue",
+"start": 37.268,
+"end": 37.429
+},
+{
+"text": "suyo.",
+"start": 37.479,
+"end": 37.952
+},
+{
+"text": "Ahora",
+"start": 38.092,
+"end": 38.368
+},
+{
+"text": "el",
+"start": 38.368,
+"end": 38.481
+},
+{
+"text": "equipo",
+"start": 38.481,
+"end": 38.814
+},
+{
+"text": "corre",
+"start": 38.814,
+"end": 39.025
+},
+{
+"text": "por",
+"start": 39.114,
+"end": 39.26
+},
+{
+"text": "él.",
+"start": 39.26,
+"end": 39.373
+},
+{
+"text": "Y",
+"start": 39.373,
+"end": 39.398
+},
+{
+"text": "él",
+"start": 39.398,
+"end": 39.568
+},
+{
+"text": "corre",
+"start": 39.568,
+"end": 39.819
+},
+{
+"text": "por",
+"start": 39.819,
+"end": 39.99
+},
+{
+"text": "el",
+"start": 39.99,
+"end": 40.046
+},
+{
+"text": "equipo.",
+"start": 40.119,
+"end": 40.687
+},
+{
+"text": "Hugo,",
+"start": 40.827,
+"end": 41.143
+},
+{
+"text": "desde",
+"start": 41.143,
+"end": 41.459
+},
+{
+"text": "el",
+"start": 41.459,
+"end": 41.529
+},
+{
+"text": "banquillo,",
+"start": 41.529,
+"end": 42.041
+},
+{
+"text": "sonríe.",
+"start": 42.041,
+"end": 42.543
+},
+{
+"text": "Habilidad",
+"start": 42.683,
+"end": 43.203
+},
+{
+"text": "aprendida:",
+"start": 43.243,
+"end": 43.833
+},
+{
+"text": "Bastón",
+"start": 43.833,
+"end": 44.173
+},
+{
+"text": "del",
+"start": 44.223,
+"end": 44.343
+},
+{
+"text": "Líder.",
+"start": 44.343,
+"end": 44.803
+},
+{
+"text": "Más",
+"start": 44.943,
+"end": 45.08
+},
+{
+"text": "cien",
+"start": 45.08,
+"end": 45.508
+},
+{
+"text": "de",
+"start": 45.508,
+"end": 45.597
+},
+{
+"text": "experiencia.",
+"start": 45.597,
+"end": 46.404
+},
+{
+"text": "¡Nivel",
+"start": 46.544,
+"end": 46.892
+},
+{
+"text": "cincuenta!",
+"start": 46.892,
+"end": 47.702
+},
+{
+"text": "Un",
+"start": 48.022,
+"end": 48.104
+},
+{
+"text": "líder",
+"start": 48.308,
+"end": 48.462
+},
+{
+"text": "no",
+"start": 48.462,
+"end": 48.534
+},
+{
+"text": "crea",
+"start": 48.677,
+"end": 48.892
+},
+{
+"text": "seguidores.",
+"start": 48.892,
+"end": 49.751
+},
+{
+"text": "Crea",
+"start": 49.802,
+"end": 50.038
+},
+{
+"text": "más",
+"start": 50.038,
+"end": 50.252
+},
+{
+"text": "líderes.",
+"start": 50.252,
+"end": 51.03
+},
+{
+"text": "Y",
+"start": 51.35,
+"end": 51.45
+},
+{
+"text": "el",
+"start": 51.45,
+"end": 51.65
+},
+{
+"text": "Sistema",
+"start": 51.65,
+"end": 51.95
+},
+{
+"text": "habla:",
+"start": 51.95,
+"end": 52.115
+},
+{
+"text": "queda",
+"start": 52.16,
+"end": 52.333
+},
+{
+"text": "el",
+"start": 52.431,
+"end": 52.851
+},
+{
+"text": "último",
+"start": 53.166,
+"end": 53.339
+},
+{
+"text": "jefe.",
+"start": 53.436,
+"end": 53.721
+},
+{
+"text": "Rango",
+"start": 53.721,
+"end": 54.029
+},
+{
+"text": "S.",
+"start": 54.029,
+"end": 54.269
+},
+{
+"text": "Comenta",
+"start": 54.409,
+"end": 54.876
+},
+{
+"text": "qué",
+"start": 54.876,
+"end": 55.063
+},
+{
+"text": "hace",
+"start": 55.073,
+"end": 55.343
+},
+{
+"text": "que",
+"start": 55.343,
+"end": 55.353
+},
+{
+"text": "un",
+"start": 55.602,
+"end": 55.675
+},
+{
+"text": "capitán",
+"start": 55.675,
+"end": 56.152
+},
+{
+"text": "sea",
+"start": 56.152,
+"end": 56.401
+},
+{
+"text": "bueno",
+"start": 56.411,
+"end": 56.65
+},
+{
+"text": "de",
+"start": 56.65,
+"end": 56.733
+},
+{
+"text": "verdad.",
+"start": 56.733,
+"end": 57.2
+},
+{
+"text": "Y",
+"start": 57.34,
+"end": 57.401
+},
+{
+"text": "sigue",
+"start": 57.401,
+"end": 57.705
+},
+{
+"text": "la",
+"start": 57.705,
+"end": 57.801
+},
+{
+"text": "serie",
+"start": 57.869,
+"end": 58.157
+},
+{
+"text": "para",
+"start": 58.32,
+"end": 58.407
+},
+{
+"text": "ver",
+"start": 58.407,
+"end": 58.512
+},
+{
+"text": "la",
+"start": 58.609,
+"end": 58.676
+},
+{
+"text": "gran",
+"start": 58.753,
+"end": 58.964
+},
+{
+"text": "final.",
+"start": 58.964,
+"end": 59.512
+}
+]
