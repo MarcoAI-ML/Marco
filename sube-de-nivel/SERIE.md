@@ -55,6 +55,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 47 | Mano Sanadora | 47 → 48 | **Mano Sanadora**: primeros auxilios con la regla PAS (proteger, avisar al 112, socorrer) | El señor del parque llama a la puerta | ✅ hecho |
 | 48 | Corazón Agradecido | 48 → 49 | **Corazón Agradecido**: la gratitud (tres cosas buenas al día, decirlo en voz alta, fijarse en lo pequeño) | Hugo se rompe la pierna y el equipo necesita capitán | ✅ hecho |
 | 49 | Bastón del Líder | 49 → 50 | **Bastón del Líder**: liderar a otros (dar ejemplo, escuchar al equipo, repartir el mérito) | El Sistema: queda el último jefe, rango S | ✅ hecho |
+| 50 | La gran final | 50 → 51 · **rango S** | Jefe final: Pacto de Paz, Ojo del Alma y Bastón del Líder en la final contra el Norte (3-2, gol de Kai) | Nora, su hermana, también ve el Sistema: nueva temporada | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

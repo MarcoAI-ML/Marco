@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cincuenta. La gran final contra el Norte. Si gana, Leo llega al rango S.",
+  "start": 0.25,
+  "end": 4.889
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Descanso. Pierden dos a cero. Y el equipo se echa la culpa a gritos.",
+  "start": 5.029,
+  "end": 8.694
+ },
+ {
+  "i": 3,
+  "quien": "SISTEMA",
+  "texto": "Último jefe. Usa todo lo que has aprendido.",
+  "start": 9.074,
+  "end": 11.544
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Parte uno: la paz.",
+  "start": 11.864,
+  "end": 13.116
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo para la pelea: dos minutos de agua y silencio. Y luego hablamos.",
+  "start": 13.256,
+  "end": 16.97
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Nadie dice tú tienes la culpa. Cada uno dice qué puede mejorar.",
+  "start": 17.11,
+  "end": 20.729
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Parte dos: la charla.",
+  "start": 20.869,
+  "end": 22.208
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Leo nombra lo que siente: tengo miedo. Como vosotros.",
+  "start": 22.348,
+  "end": 25.191
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Pero no vamos a ganar solos. Vamos a ganar juntos.",
+  "start": 25.331,
+  "end": 28.292
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Parte tres: el último minuto.",
+  "start": 28.432,
+  "end": 30.182
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Dos a dos. Leo tiene el gol en los pies. Y ve a Kai solo.",
+  "start": 30.322,
+  "end": 33.217
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Pase. Gol de Kai. ¡Tres a dos!",
+  "start": 33.357,
+  "end": 35.052
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El Norte se acerca y le da la mano: ha sido la mejor final de mi vida.",
+  "start": 35.192,
+  "end": 39.01
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Último jefe superado. ¡Rango S!",
+  "start": 39.39,
+  "end": 41.459
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 41.599,
+  "end": 43.06
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cincuenta y uno!",
+  "start": 43.2,
+  "end": 44.674
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Ya no necesitas al Sistema, Leo. Ahora el Sistema eres tú.",
+  "start": 44.994,
+  "end": 48.653
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Y esa noche, su hermana Nora entra en su cuarto: yo también veo el Sistema.",
+  "start": 48.973,
+  "end": 53.116
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad de toda la serie te ha cambiado más.",
+  "start": 53.256,
+  "end": 56.375
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: empieza la nueva temporada.",
+  "start": 56.515,
+  "end": 59.06
+ }
+]
