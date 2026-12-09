@@ -86,7 +86,7 @@ export default (T) => ({
     ["L17", "nivel", 15],
     ["L17e+0.3", "aura", "leo", 0],
     ["L18", "cara", "kai4", "smug", 0.5],
-    ["L18", "bocadillo", "kai4", "No ha estado mal. Pero sigo siendo mejor.", "L18e+0.3", -1],
+    ["L18+0.6", "bocadillo", "kai4", "No ha estado mal. Pero sigo siendo mejor.", "L18e+0.3", -1],
     ["L18", "cara", "leo", "smug", 0.5],
     // gancho: sin ganas
     ["L19", "viaje", "cuarto", 600],

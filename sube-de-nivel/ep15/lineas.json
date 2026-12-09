@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel quince. Y Leo no tiene ganas de nada.",
+  "start": 0.25,
+  "end": 2.568
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Ni de entrenar, ni de estudiar. Ni de salir de la cama.",
+  "start": 2.708,
+  "end": 5.502
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "Las ganas son una chispa. Tú necesitas una llama.",
+  "start": 5.822,
+  "end": 8.786
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Llama Interior.",
+  "start": 9.166,
+  "end": 10.96
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "No esperes a tener ganas. Haz solo dos minutos.",
+  "start": 11.1,
+  "end": 13.889
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo se pone las zapatillas. Solo eso.",
+  "start": 14.029,
+  "end": 16.223
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Pero ya que está fuera… corre veinte minutos.",
+  "start": 16.363,
+  "end": 18.809
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: no rompas la cadena.",
+  "start": 19.189,
+  "end": 21.184
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Cada día que cumple, una cruz en el calendario.",
+  "start": 21.324,
+  "end": 23.847
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Al quinto día, ya no quiere perder la racha.",
+  "start": 23.987,
+  "end": 26.506
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: recuerda tu porqué.",
+  "start": 26.886,
+  "end": 28.83
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo escribe una nota: quiero ser capitán.",
+  "start": 28.97,
+  "end": 31.268
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Los días malos, la lee… y sigue.",
+  "start": 31.408,
+  "end": 33.353
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Tres semanas sin fallar ni un solo día.",
+  "start": 33.493,
+  "end": 35.718
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Llama Interior.",
+  "start": 35.858,
+  "end": 37.878
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 38.018,
+  "end": 39.479
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel dieciséis!",
+  "start": 39.619,
+  "end": 40.795
+ },
+ {
+  "i": 18,
+  "quien": "REN",
+  "texto": "Ahora ya no dependes de las ganas.",
+  "start": 41.115,
+  "end": 43.087
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero el lunes, Leo descubre que tiene tres exámenes… y un partido.",
+  "start": 43.407,
+  "end": 46.951
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué haces tú cuando no tienes ganas.",
+  "start": 47.091,
+  "end": 49.5
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver cómo lo organiza.",
+  "start": 49.64,
+  "end": 51.961
+ }
+]
