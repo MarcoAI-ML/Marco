@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y seis. Clases, entreno, robots y doce clientes.",
+  "start": 0.25,
+  "end": 3.988
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo llega tarde a todo. Y se olvida del examen de inglés.",
+  "start": 4.128,
+  "end": 7.321
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "El tiempo es el único dinero que no se puede ahorrar. Solo invertir.",
+  "start": 7.641,
+  "end": 11.461
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: lo importante primero.",
+  "start": 11.841,
+  "end": 13.937
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada noche, Leo apunta las tres tareas clave de mañana.",
+  "start": 14.077,
+  "end": 17.12
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Y hace la más difícil antes que nada.",
+  "start": 17.26,
+  "end": 19.529
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: trabaja en bloques.",
+  "start": 19.909,
+  "end": 21.78
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Un bloque es una tarea y nada más. Cuarenta minutos. Sin móvil.",
+  "start": 21.92,
+  "end": 25.287
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y pone cada bloque en el calendario, como una cita.",
+  "start": 25.427,
+  "end": 28.098
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: aprende a decir que no.",
+  "start": 28.478,
+  "end": 30.615
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "No se puede hacer todo. Leo deja de dar clases los días de examen.",
+  "start": 30.755,
+  "end": 34.562
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y a un cliente le dice: hoy no, el sábado sí.",
+  "start": 34.702,
+  "end": 37.045
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En un mes, Leo llega a tiempo. Y aprueba inglés con un siete.",
+  "start": 37.185,
+  "end": 40.379
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y todavía le sobra una tarde libre a la semana.",
+  "start": 40.519,
+  "end": 43.188
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Reloj Maestro.",
+  "start": 43.328,
+  "end": 45.372
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 45.512,
+  "end": 46.974
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y siete!",
+  "start": 47.114,
+  "end": 48.658
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Quien controla su tiempo, controla su vida.",
+  "start": 48.978,
+  "end": 51.534
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero Mateo le enseña algo que parece magia: cómo cien euros se convierten en mil.",
+  "start": 51.854,
+  "end": 56.325
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué es lo que más tiempo te roba al día.",
+  "start": 56.465,
+  "end": 59.021
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para descubrir el truco.",
+  "start": 59.161,
+  "end": 61.338
+ }
+]
