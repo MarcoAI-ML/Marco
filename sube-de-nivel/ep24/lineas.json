@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veinticuatro. Clase nueva. Y Leo no conoce a nadie.",
+  "start": 0.25,
+  "end": 3.519
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "En el recreo, todos tienen su grupo. Leo come solo.",
+  "start": 3.659,
+  "end": 6.553
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Los puentes no aparecen solos. Alguien pone la primera piedra.",
+  "start": 6.873,
+  "end": 10.53
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Puente de Amistad.",
+  "start": 10.91,
+  "end": 12.903
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Da el primer paso. Sonríe y pregunta algo sobre el otro.",
+  "start": 13.043,
+  "end": 16.361
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Un chico lleva una camiseta de robots. ¿Te gusta la robótica?",
+  "start": 16.501,
+  "end": 19.673
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: recuerda los nombres.",
+  "start": 20.053,
+  "end": 22.021
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Se llama Dani. Y su amiga, Sara. Leo los usa al hablar.",
+  "start": 22.161,
+  "end": 25.199
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y se acuerda de lo que le cuentan: Sara toca la batería.",
+  "start": 25.339,
+  "end": 28.306
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: propón un plan.",
+  "start": 28.686,
+  "end": 30.416
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "No un ya quedaremos. Un plan concreto.",
+  "start": 30.556,
+  "end": 32.801
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo los invita a ver su partido el sábado. Y van.",
+  "start": 32.941,
+  "end": 35.741
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El lunes, Leo ya no come solo.",
+  "start": 35.881,
+  "end": 37.624
+ },
+ {
+  "i": 14,
+  "quien": "DANI",
+  "texto": "Leo, ¿te vienes al club de robótica?",
+  "start": 37.944,
+  "end": 39.851
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Puente de Amistad.",
+  "start": 40.171,
+  "end": 42.313
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.453,
+  "end": 43.914
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veinticinco!",
+  "start": 44.054,
+  "end": 45.403
+ },
+ {
+  "i": 18,
+  "quien": "SARA",
+  "texto": "Y trae a tus amigos del equipo.",
+  "start": 45.723,
+  "end": 47.482
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero el club es el mismo día que el entreno. Y Leo tendrá que elegir.",
+  "start": 47.802,
+  "end": 51.545
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cómo hiciste tu último amigo.",
+  "start": 51.685,
+  "end": 53.871
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué elige Leo.",
+  "start": 54.011,
+  "end": 56.256
+ }
+]

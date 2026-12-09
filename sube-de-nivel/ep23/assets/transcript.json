@@ -1,0 +1,986 @@
+[
+  {
+    "text": "Nivel",
+    "start": 0,
+    "end": 0.37,
+    "id": "w0"
+  },
+  {
+    "text": "23.",
+    "start": 0.37,
+    "end": 1.06,
+    "id": "w1"
+  },
+  {
+    "text": "Ivega",
+    "start": 1.06,
+    "end": 1.27,
+    "id": "w2"
+  },
+  {
+    "text": "le",
+    "start": 1.46,
+    "end": 1.52,
+    "id": "w3"
+  },
+  {
+    "text": "ha",
+    "start": 1.52,
+    "end": 1.65,
+    "id": "w4"
+  },
+  {
+    "text": "dado",
+    "start": 1.65,
+    "end": 1.92,
+    "id": "w5"
+  },
+  {
+    "text": "a",
+    "start": 1.92,
+    "end": 1.96,
+    "id": "w6"
+  },
+  {
+    "text": "Leo",
+    "start": 2,
+    "end": 2.19,
+    "id": "w7"
+  },
+  {
+    "text": "un",
+    "start": 2.19,
+    "end": 2.31,
+    "id": "w8"
+  },
+  {
+    "text": "libro",
+    "start": 2.32,
+    "end": 2.65,
+    "id": "w9"
+  },
+  {
+    "text": "de",
+    "start": 2.66,
+    "end": 2.79,
+    "id": "w10"
+  },
+  {
+    "text": "300",
+    "start": 2.79,
+    "end": 3.41,
+    "id": "w11"
+  },
+  {
+    "text": "páginas.",
+    "start": 3.41,
+    "end": 4.2,
+    "id": "w12"
+  },
+  {
+    "text": "La",
+    "start": 4.2,
+    "end": 4.53,
+    "id": "w13"
+  },
+  {
+    "text": "tercera",
+    "start": 4.53,
+    "end": 4.79,
+    "id": "w14"
+  },
+  {
+    "text": "página,",
+    "start": 4.79,
+    "end": 5.28,
+    "id": "w15"
+  },
+  {
+    "text": "Leo",
+    "start": 5.35,
+    "end": 5.52,
+    "id": "w16"
+  },
+  {
+    "text": "ya",
+    "start": 5.52,
+    "end": 5.64,
+    "id": "w17"
+  },
+  {
+    "text": "está",
+    "start": 5.84,
+    "end": 5.91,
+    "id": "w18"
+  },
+  {
+    "text": "mirando",
+    "start": 5.91,
+    "end": 6.34,
+    "id": "w19"
+  },
+  {
+    "text": "el",
+    "start": 6.38,
+    "end": 6.49,
+    "id": "w20"
+  },
+  {
+    "text": "móvil.",
+    "start": 6.54,
+    "end": 7.1,
+    "id": "w21"
+  },
+  {
+    "text": "Un",
+    "start": 7.1,
+    "end": 7.48,
+    "id": "w22"
+  },
+  {
+    "text": "árbol",
+    "start": 7.48,
+    "end": 7.66,
+    "id": "w23"
+  },
+  {
+    "text": "no",
+    "start": 7.76,
+    "end": 7.82,
+    "id": "w24"
+  },
+  {
+    "text": "crece",
+    "start": 7.82,
+    "end": 8.22,
+    "id": "w25"
+  },
+  {
+    "text": "en",
+    "start": 8.22,
+    "end": 8.37,
+    "id": "w26"
+  },
+  {
+    "text": "un",
+    "start": 8.37,
+    "end": 8.54,
+    "id": "w27"
+  },
+  {
+    "text": "día,",
+    "start": 8.54,
+    "end": 8.94,
+    "id": "w28"
+  },
+  {
+    "text": "crece",
+    "start": 8.95,
+    "end": 9.34,
+    "id": "w29"
+  },
+  {
+    "text": "cada",
+    "start": 9.34,
+    "end": 9.66,
+    "id": "w30"
+  },
+  {
+    "text": "día.",
+    "start": 9.66,
+    "end": 10.22,
+    "id": "w31"
+  },
+  {
+    "text": "Lección",
+    "start": 10.74,
+    "end": 10.75,
+    "id": "w32"
+  },
+  {
+    "text": "1.",
+    "start": 10.98,
+    "end": 11.2,
+    "id": "w33"
+  },
+  {
+    "text": "La",
+    "start": 11.2,
+    "end": 11.35,
+    "id": "w34"
+  },
+  {
+    "text": "raíz",
+    "start": 11.35,
+    "end": 11.63,
+    "id": "w35"
+  },
+  {
+    "text": "profunda.",
+    "start": 11.71,
+    "end": 12.52,
+    "id": "w36"
+  },
+  {
+    "text": "No",
+    "start": 12.52,
+    "end": 12.78,
+    "id": "w37"
+  },
+  {
+    "text": "leas",
+    "start": 12.78,
+    "end": 12.88,
+    "id": "w38"
+  },
+  {
+    "text": "un",
+    "start": 12.88,
+    "end": 13.06,
+    "id": "w39"
+  },
+  {
+    "text": "libro,",
+    "start": 13.06,
+    "end": 13.43,
+    "id": "w40"
+  },
+  {
+    "text": "lee",
+    "start": 13.43,
+    "end": 13.55,
+    "id": "w41"
+  },
+  {
+    "text": "20",
+    "start": 13.61,
+    "end": 13.98,
+    "id": "w42"
+  },
+  {
+    "text": "páginas,",
+    "start": 13.98,
+    "end": 14.52,
+    "id": "w43"
+  },
+  {
+    "text": "solo",
+    "start": 14.52,
+    "end": 14.74,
+    "id": "w44"
+  },
+  {
+    "text": "20.",
+    "start": 14.78,
+    "end": 15.42,
+    "id": "w45"
+  },
+  {
+    "text": "Siempre",
+    "start": 15.72,
+    "end": 15.85,
+    "id": "w46"
+  },
+  {
+    "text": "a",
+    "start": 15.85,
+    "end": 16,
+    "id": "w47"
+  },
+  {
+    "text": "la",
+    "start": 16,
+    "end": 16.03,
+    "id": "w48"
+  },
+  {
+    "text": "misma",
+    "start": 16.03,
+    "end": 16.34,
+    "id": "w49"
+  },
+  {
+    "text": "hora,",
+    "start": 16.34,
+    "end": 16.71,
+    "id": "w50"
+  },
+  {
+    "text": "antes",
+    "start": 16.71,
+    "end": 16.98,
+    "id": "w51"
+  },
+  {
+    "text": "de",
+    "start": 16.98,
+    "end": 17.19,
+    "id": "w52"
+  },
+  {
+    "text": "dormir.",
+    "start": 17.19,
+    "end": 17.74,
+    "id": "w53"
+  },
+  {
+    "text": "Lección",
+    "start": 17.74,
+    "end": 18.26,
+    "id": "w54"
+  },
+  {
+    "text": "2.",
+    "start": 18.26,
+    "end": 18.57,
+    "id": "w55"
+  },
+  {
+    "text": "Quita",
+    "start": 18.57,
+    "end": 18.89,
+    "id": "w56"
+  },
+  {
+    "text": "las",
+    "start": 18.89,
+    "end": 19.03,
+    "id": "w57"
+  },
+  {
+    "text": "distracciones.",
+    "start": 19.08,
+    "end": 20.16,
+    "id": "w58"
+  },
+  {
+    "text": "El",
+    "start": 20.16,
+    "end": 20.42,
+    "id": "w59"
+  },
+  {
+    "text": "móvil",
+    "start": 20.42,
+    "end": 20.62,
+    "id": "w60"
+  },
+  {
+    "text": "se",
+    "start": 20.7,
+    "end": 20.75,
+    "id": "w61"
+  },
+  {
+    "text": "queda",
+    "start": 20.75,
+    "end": 21.09,
+    "id": "w62"
+  },
+  {
+    "text": "en",
+    "start": 21.09,
+    "end": 21.19,
+    "id": "w63"
+  },
+  {
+    "text": "la",
+    "start": 21.24,
+    "end": 21.32,
+    "id": "w64"
+  },
+  {
+    "text": "cocina,",
+    "start": 21.39,
+    "end": 21.88,
+    "id": "w65"
+  },
+  {
+    "text": "en",
+    "start": 21.88,
+    "end": 22,
+    "id": "w66"
+  },
+  {
+    "text": "su",
+    "start": 22.02,
+    "end": 22.1,
+    "id": "w67"
+  },
+  {
+    "text": "lugar",
+    "start": 22.14,
+    "end": 22.48,
+    "id": "w68"
+  },
+  {
+    "text": "un",
+    "start": 22.48,
+    "end": 22.61,
+    "id": "w69"
+  },
+  {
+    "text": "marcapáginas.",
+    "start": 22.61,
+    "end": 23.78,
+    "id": "w70"
+  },
+  {
+    "text": "Si",
+    "start": 23.78,
+    "end": 23.98,
+    "id": "w71"
+  },
+  {
+    "text": "un",
+    "start": 23.98,
+    "end": 24.04,
+    "id": "w72"
+  },
+  {
+    "text": "capítulo",
+    "start": 24.23,
+    "end": 24.53,
+    "id": "w73"
+  },
+  {
+    "text": "le",
+    "start": 24.58,
+    "end": 24.68,
+    "id": "w74"
+  },
+  {
+    "text": "aburre,",
+    "start": 24.68,
+    "end": 25.2,
+    "id": "w75"
+  },
+  {
+    "text": "se",
+    "start": 25.2,
+    "end": 25.25,
+    "id": "w76"
+  },
+  {
+    "text": "lo",
+    "start": 25.44,
+    "end": 25.46,
+    "id": "w77"
+  },
+  {
+    "text": "salta,",
+    "start": 25.46,
+    "end": 25.91,
+    "id": "w78"
+  },
+  {
+    "text": "no",
+    "start": 25.91,
+    "end": 26.04,
+    "id": "w79"
+  },
+  {
+    "text": "pasa",
+    "start": 26.04,
+    "end": 26.29,
+    "id": "w80"
+  },
+  {
+    "text": "nada.",
+    "start": 26.3,
+    "end": 26.78,
+    "id": "w81"
+  },
+  {
+    "text": "Lección",
+    "start": 27.26,
+    "end": 27.3,
+    "id": "w82"
+  },
+  {
+    "text": "3.",
+    "start": 27.52,
+    "end": 27.74,
+    "id": "w83"
+  },
+  {
+    "text": "Cuéntalo.",
+    "start": 27.74,
+    "end": 28.52,
+    "id": "w84"
+  },
+  {
+    "text": "Cada",
+    "start": 28.52,
+    "end": 28.88,
+    "id": "w85"
+  },
+  {
+    "text": "noche,",
+    "start": 28.88,
+    "end": 29.29,
+    "id": "w86"
+  },
+  {
+    "text": "Leo",
+    "start": 29.29,
+    "end": 29.48,
+    "id": "w87"
+  },
+  {
+    "text": "apunta",
+    "start": 29.48,
+    "end": 29.85,
+    "id": "w88"
+  },
+  {
+    "text": "una",
+    "start": 29.85,
+    "end": 29.87,
+    "id": "w89"
+  },
+  {
+    "text": "idea",
+    "start": 30.07,
+    "end": 30.29,
+    "id": "w90"
+  },
+  {
+    "text": "del",
+    "start": 30.32,
+    "end": 30.48,
+    "id": "w91"
+  },
+  {
+    "text": "libro",
+    "start": 30.48,
+    "end": 30.8,
+    "id": "w92"
+  },
+  {
+    "text": "en",
+    "start": 30.8,
+    "end": 30.91,
+    "id": "w93"
+  },
+  {
+    "text": "una",
+    "start": 30.92,
+    "end": 31.11,
+    "id": "w94"
+  },
+  {
+    "text": "libreta.",
+    "start": 31.11,
+    "end": 31.83,
+    "id": "w95"
+  },
+  {
+    "text": "Yen",
+    "start": 32.02,
+    "end": 32.03,
+    "id": "w96"
+  },
+  {
+    "text": "la",
+    "start": 32.03,
+    "end": 32.3,
+    "id": "w97"
+  },
+  {
+    "text": "cena",
+    "start": 32.3,
+    "end": 32.43,
+    "id": "w98"
+  },
+  {
+    "text": "se",
+    "start": 32.43,
+    "end": 32.55,
+    "id": "w99"
+  },
+  {
+    "text": "la",
+    "start": 32.56,
+    "end": 32.69,
+    "id": "w100"
+  },
+  {
+    "text": "cuenta",
+    "start": 32.69,
+    "end": 33.1,
+    "id": "w101"
+  },
+  {
+    "text": "Nora.",
+    "start": 33.1,
+    "end": 33.64,
+    "id": "w102"
+  },
+  {
+    "text": "20",
+    "start": 33.9,
+    "end": 33.98,
+    "id": "w103"
+  },
+  {
+    "text": "páginas",
+    "start": 34.09,
+    "end": 34.37,
+    "id": "w104"
+  },
+  {
+    "text": "al",
+    "start": 34.37,
+    "end": 34.43,
+    "id": "w105"
+  },
+  {
+    "text": "día,",
+    "start": 34.5,
+    "end": 34.76,
+    "id": "w106"
+  },
+  {
+    "text": "15",
+    "start": 34.76,
+    "end": 35.1,
+    "id": "w107"
+  },
+  {
+    "text": "días,",
+    "start": 35.1,
+    "end": 35.44,
+    "id": "w108"
+  },
+  {
+    "text": "300",
+    "start": 35.44,
+    "end": 35.96,
+    "id": "w109"
+  },
+  {
+    "text": "páginas.",
+    "start": 35.96,
+    "end": 36.6,
+    "id": "w110"
+  },
+  {
+    "text": "Leo",
+    "start": 36.6,
+    "end": 36.99,
+    "id": "w111"
+  },
+  {
+    "text": "cierra",
+    "start": 36.99,
+    "end": 37.38,
+    "id": "w112"
+  },
+  {
+    "text": "el",
+    "start": 37.38,
+    "end": 37.43,
+    "id": "w113"
+  },
+  {
+    "text": "libro,",
+    "start": 37.66,
+    "end": 37.91,
+    "id": "w114"
+  },
+  {
+    "text": "lo",
+    "start": 37.98,
+    "end": 38.11,
+    "id": "w115"
+  },
+  {
+    "text": "ha",
+    "start": 38.11,
+    "end": 38.26,
+    "id": "w116"
+  },
+  {
+    "text": "terminado.",
+    "start": 38.26,
+    "end": 39.22,
+    "id": "w117"
+  },
+  {
+    "text": "Habilidad",
+    "start": 39.4,
+    "end": 39.76,
+    "id": "w118"
+  },
+  {
+    "text": "aprendida,",
+    "start": 39.76,
+    "end": 40.42,
+    "id": "w119"
+  },
+  {
+    "text": "raíz",
+    "start": 40.42,
+    "end": 40.66,
+    "id": "w120"
+  },
+  {
+    "text": "profunda.",
+    "start": 40.66,
+    "end": 41.36,
+    "id": "w121"
+  },
+  {
+    "text": "Más",
+    "start": 41.36,
+    "end": 41.92,
+    "id": "w122"
+  },
+  {
+    "text": "100",
+    "start": 41.92,
+    "end": 41.98,
+    "id": "w123"
+  },
+  {
+    "text": "de",
+    "start": 41.98,
+    "end": 42.08,
+    "id": "w124"
+  },
+  {
+    "text": "experiencia.",
+    "start": 42.08,
+    "end": 42.84,
+    "id": "w125"
+  },
+  {
+    "text": "Nivel",
+    "start": 43.24,
+    "end": 43.33,
+    "id": "w126"
+  },
+  {
+    "text": "24.",
+    "start": 43.52,
+    "end": 44.24,
+    "id": "w127"
+  },
+  {
+    "text": "Me",
+    "start": 44.24,
+    "end": 44.37,
+    "id": "w128"
+  },
+  {
+    "text": "lo",
+    "start": 44.37,
+    "end": 44.5,
+    "id": "w129"
+  },
+  {
+    "text": "prestas,",
+    "start": 44.5,
+    "end": 45.1,
+    "id": "w130"
+  },
+  {
+    "text": "quiero",
+    "start": 45.1,
+    "end": 45.51,
+    "id": "w131"
+  },
+  {
+    "text": "saber",
+    "start": 45.51,
+    "end": 45.85,
+    "id": "w132"
+  },
+  {
+    "text": "cómo",
+    "start": 45.85,
+    "end": 46.11,
+    "id": "w133"
+  },
+  {
+    "text": "acaba.",
+    "start": 46.12,
+    "end": 46.71,
+    "id": "w134"
+  },
+  {
+    "text": "Pero",
+    "start": 46.71,
+    "end": 47.14,
+    "id": "w135"
+  },
+  {
+    "text": "el",
+    "start": 47.14,
+    "end": 47.17,
+    "id": "w136"
+  },
+  {
+    "text": "lunes",
+    "start": 47.17,
+    "end": 47.53,
+    "id": "w137"
+  },
+  {
+    "text": "cambian",
+    "start": 47.53,
+    "end": 48.03,
+    "id": "w138"
+  },
+  {
+    "text": "a",
+    "start": 48.03,
+    "end": 48.04,
+    "id": "w139"
+  },
+  {
+    "text": "Leo",
+    "start": 48.11,
+    "end": 48.31,
+    "id": "w140"
+  },
+  {
+    "text": "de",
+    "start": 48.31,
+    "end": 48.4,
+    "id": "w141"
+  },
+  {
+    "text": "clase",
+    "start": 48.6,
+    "end": 48.81,
+    "id": "w142"
+  },
+  {
+    "text": "y",
+    "start": 48.81,
+    "end": 48.88,
+    "id": "w143"
+  },
+  {
+    "text": "no",
+    "start": 48.88,
+    "end": 49.02,
+    "id": "w144"
+  },
+  {
+    "text": "conoce",
+    "start": 49.02,
+    "end": 49.45,
+    "id": "w145"
+  },
+  {
+    "text": "a",
+    "start": 49.45,
+    "end": 49.52,
+    "id": "w146"
+  },
+  {
+    "text": "nadie.",
+    "start": 49.52,
+    "end": 50.18,
+    "id": "w147"
+  },
+  {
+    "text": "Comenta",
+    "start": 50.46,
+    "end": 50.65,
+    "id": "w148"
+  },
+  {
+    "text": "qué",
+    "start": 50.74,
+    "end": 50.85,
+    "id": "w149"
+  },
+  {
+    "text": "libro",
+    "start": 50.85,
+    "end": 51.19,
+    "id": "w150"
+  },
+  {
+    "text": "te",
+    "start": 51.19,
+    "end": 51.32,
+    "id": "w151"
+  },
+  {
+    "text": "ha",
+    "start": 51.32,
+    "end": 51.45,
+    "id": "w152"
+  },
+  {
+    "text": "enganchado",
+    "start": 51.45,
+    "end": 52.11,
+    "id": "w153"
+  },
+  {
+    "text": "más.",
+    "start": 52.11,
+    "end": 52.57,
+    "id": "w154"
+  },
+  {
+    "text": "Ysigue",
+    "start": 52.82,
+    "end": 52.99,
+    "id": "w155"
+  },
+  {
+    "text": "la",
+    "start": 53.1,
+    "end": 53.12,
+    "id": "w156"
+  },
+  {
+    "text": "serie",
+    "start": 53.12,
+    "end": 53.45,
+    "id": "w157"
+  },
+  {
+    "text": "para",
+    "start": 53.45,
+    "end": 53.71,
+    "id": "w158"
+  },
+  {
+    "text": "ver",
+    "start": 53.71,
+    "end": 53.9,
+    "id": "w159"
+  },
+  {
+    "text": "si",
+    "start": 53.9,
+    "end": 54.03,
+    "id": "w160"
+  },
+  {
+    "text": "Leo",
+    "start": 54.03,
+    "end": 54.08,
+    "id": "w161"
+  },
+  {
+    "text": "hace",
+    "start": 54.28,
+    "end": 54.48,
+    "id": "w162"
+  },
+  {
+    "text": "amigos.",
+    "start": 54.48,
+    "end": 55.12,
+    "id": "w163"
+  }
+]

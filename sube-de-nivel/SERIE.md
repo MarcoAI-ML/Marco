@@ -28,6 +28,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 20 | La final del torneo | 20 → 21 · **rango C** | Jefe del arco 2: Voz de Mando, Corazón de Hierro y Pacto de Rivales contra el Norte (2-1) | Nueva zona: el instituto | ✅ hecho
 | 21 | Ojo de Halcón | 21 → 22 | **Ojo de Halcón**: bulos (quién lo dice, segunda fuente, pensar antes de compartir) | «Sé tu contraseña» | ✅ hecho
 | 22 | Escudo Digital | 22 → 23 | **Escudo Digital**: seguridad en internet (frase larga y distinta + verificación, perfil privado, ciberacoso: capturas, bloquear, denunciar, contarlo) | Vega le da un libro de 300 páginas | ✅ hecho
+| 23 | Raíz Profunda | 23 → 24 | **Raíz Profunda**: leer (veinte páginas al día, móvil fuera, contar lo leído) | Cambian a Leo de clase: no conoce a nadie | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -40,6 +41,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **Hugo** (compañero de equipo, camiseta azul, tipo `hugo`).
 - **El Norte** (equipo rival del torneo, camiseta amarilla, tipos `norte` y `norte2`): tres años sin perder.
 - **Maestro Ren** (arco 2, cinta roja, chaqueta celeste, voz `em_santa`) y **Emma** (alumna de Londres, tipo `emma`).
+- **Dani** (gafas, sudadera verde, tipo `dani`, voz `em_alex` rápida) y **Sara** (coletas negras, sudadera naranja, toca la batería, tipo `sara`): amigos de la clase nueva (arco 3).
 - **Maestra Vega** (arco 3, bibliotecaria del instituto, melena azul oscuro y chaqueta blanca, tipo `vega`, voz `ef_dora` a 0,92).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 

@@ -39,10 +39,10 @@ export default (T) => ({
     ["L5", "panel", { tipo: "mision", titulo: "LECTURA", texto: "Veinte páginas al día", contador: [["L5", "Hoy: 0/20"], ["Solo", "Hoy: 20/20"]], hasta: "L7-0.1" }],
     ["veinte", "cara", "leo", "o", 0.4],
     ["Solo", "cara", "leo", "smile", 0.4],
-    ["dormir", "mira", "leo", 1],
-    ["dormir", "mover", "leo", 585, 0.4],
-    ["dormir", "pose", "leo", "cama", 0.5],
-    ["dormir", "prop", "luna", { sala: "cuarto", icono: "moon", color: "#a78bfa", x: 600, y: 300, tam: 90, anim: "late", hasta: "L7" }],
+    ["Siempre", "mira", "leo", 1],
+    ["Siempre", "mover", "leo", 585, 0.4],
+    ["Siempre+0.4", "pose", "leo", "cama", 0.5],
+    ["hora@L6", "prop", "luna", { sala: "cuarto", icono: "moon", color: "#a78bfa", x: 600, y: 300, tam: 90, anim: "late", hasta: "L7" }],
     // LECCIÓN 2: sin distracciones
     ["L7", "pose", "leo", "neutral", 0.3],
     ["L7", "viaje", "cocina", 300],
@@ -85,6 +85,6 @@ export default (T) => ({
     ["nadie", "sfx", "grave", 0.5],
     // llamada a la acción
     ["L20", "final", 1.1],
-    ["L20", "cta", { texto: "El libro que más me enganchó...", boton: "COMENTAR Y SEGUIR", ok: "¡HECHO!", click: "amigos" }],
+    ["L20", "cta", { texto: "Me enganchó...", boton: "COMENTAR Y SEGUIR", ok: "¡HECHO!", click: "amigos" }],
   ],
 });
