@@ -1,0 +1,1357 @@
+[hyperframes] check: the report is saved to /home/user/Marco/naturaleza-1-minuto/borradores/c1/.hyperframes/artifacts/checks/1b3ae5d3-a129-4260-b213-1561b0078500.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 130/520
+[hyperframes] check: craft 260/520
+[hyperframes] check: craft 390/520
+[hyperframes] check: craft 520/520
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 21,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#c1bat .alas\" for scaleY between 11.31s and 12.61s.",
+        "selector": "#c1bat .alas",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/escena.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#c1bat .alas\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#c1bat .alas",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/escena.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 5.232s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 14 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/escena.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s5_0\" for color between 4.12s and 4.15s.",
+        "selector": "#s5_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s12_1\" for color between 13.00s and 13.02s.",
+        "selector": "#s12_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s12_4\" for color between 13.93s and 13.96s.",
+        "selector": "#s12_4",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s13_2\" for color between 14.72s and 14.76s.",
+        "selector": "#s13_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s14_1\" for color between 15.57s and 15.59s.",
+        "selector": "#s14_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s17_1\" for color between 18.79s and 18.81s.",
+        "selector": "#s17_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s19_1\" for color between 21.34s and 21.35s.",
+        "selector": "#s19_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s19_4\" for color between 22.08s and 22.09s.",
+        "selector": "#s19_4",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s23_0\" for color between 25.54s and 25.57s.",
+        "selector": "#s23_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s24_3\" for color between 27.88s and 27.89s.",
+        "selector": "#s24_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s26_0\" for color between 29.28s and 29.31s.",
+        "selector": "#s26_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s27_3\" for color between 32.18s and 32.18s.",
+        "selector": "#s27_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s29_2\" for color between 34.12s and 34.18s.",
+        "selector": "#s29_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s32_0\" for color between 36.74s and 36.77s.",
+        "selector": "#s32_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s37_3\" for color between 44.06s and 44.07s.",
+        "selector": "#s37_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s45_3\" for color between 52.22s and 52.25s.",
+        "selector": "#s45_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s53_0\" for color between 60.43s and 60.45s.",
+        "selector": "#s53_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 55 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 16,
+    "infoCount": 7,
+    "findings": [
+      {
+        "selector": "div.marca",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 44,
+          "y": 96,
+          "width": 459.42,
+          "height": 31
+        },
+        "time": 3.604,
+        "rect": {
+          "left": 44,
+          "top": 96,
+          "right": 503.42,
+          "bottom": 127,
+          "width": 459.42,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "BORRADOR · VOZ PROVISIONAL",
+        "message": "<div> \"BORRADOR · VOZ PROVISIONAL\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.604,
+        "lastSeen": 61.276,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          3.604,
+          10.813,
+          18.022,
+          25.231,
+          32.44,
+          39.649,
+          46.858,
+          54.067,
+          61.276
+        ]
+      },
+      {
+        "selector": "#s3i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 154.45,
+          "y": 1178,
+          "width": 711.08,
+          "height": 75
+        },
+        "time": 3.604,
+        "rect": {
+          "left": 154.45,
+          "top": 1178,
+          "right": 865.53,
+          "bottom": 1253,
+          "width": 711.08,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Los murciélagos tienen",
+        "message": "<div> \"Los murciélagos tienen\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.604,
+        "lastSeen": 3.604,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.604
+        ]
+      },
+      {
+        "selector": "#r0",
+        "dataAttributes": {
+          "data-start": "9.770",
+          "data-duration": "7.245",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 368.64,
+          "y": 244,
+          "width": 342.7,
+          "height": 54
+        },
+        "time": 10.813,
+        "rect": {
+          "left": 368.64,
+          "top": 244,
+          "right": 711.34,
+          "bottom": 298,
+          "width": 342.7,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ecolocalización",
+        "message": "<div> \"Ecolocalización\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.813,
+        "lastSeen": 10.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.813
+        ]
+      },
+      {
+        "selector": "#s10i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 268.83,
+          "y": 1178,
+          "width": 482.33,
+          "height": 75
+        },
+        "time": 10.813,
+        "rect": {
+          "left": 268.83,
+          "top": 1178,
+          "right": 751.16,
+          "bottom": 1253,
+          "width": 482.33,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ecolocalización",
+        "message": "<div> \"ecolocalización\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.813,
+        "lastSeen": 10.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.813
+        ]
+      },
+      {
+        "selector": "#s16i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 286.55,
+          "y": 1178,
+          "width": 446.89,
+          "height": 75
+        },
+        "time": 18.022,
+        "rect": {
+          "left": 286.55,
+          "top": 1178,
+          "right": 733.44,
+          "bottom": 1253,
+          "width": 446.89,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Pero el oído no",
+        "message": "<div> \"Pero el oído no\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.022,
+        "lastSeen": 18.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.022
+        ]
+      },
+      {
+        "selector": "#s22i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 383.88,
+          "y": 1178,
+          "width": 252.25,
+          "height": 75
+        },
+        "time": 25.231,
+        "rect": {
+          "left": 383.88,
+          "top": 1178,
+          "right": 636.13,
+          "bottom": 1253,
+          "width": 252.25,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "la polilla",
+        "message": "<div> \"la polilla\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.231,
+        "lastSeen": 25.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.231
+        ]
+      },
+      {
+        "selector": "#c1lejos > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 747.68,
+          "y": 940.19,
+          "width": 226.04,
+          "height": 51.04
+        },
+        "time": 32.44,
+        "rect": {
+          "left": 747.68,
+          "top": 940.19,
+          "right": 973.72,
+          "bottom": 991.23,
+          "width": 226.04,
+          "height": 51.04
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "vista: lejos",
+        "message": "<text> \"vista: lejos\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.44,
+        "lastSeen": 32.44,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.44
+        ]
+      },
+      {
+        "selector": "#r1",
+        "dataAttributes": {
+          "data-start": "26.992",
+          "data-duration": "6.623",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 276.27,
+          "y": 244,
+          "width": 527.45,
+          "height": 54
+        },
+        "time": 32.44,
+        "rect": {
+          "left": 276.27,
+          "top": 244,
+          "right": 803.72,
+          "bottom": 298,
+          "width": 527.45,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Oído: cerca · Vista: lejos",
+        "message": "<div> \"Oído: cerca · Vista: lejos\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.44,
+        "lastSeen": 32.44,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.44
+        ]
+      },
+      {
+        "selector": "#s28i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 244.94,
+          "y": 1178.02,
+          "width": 530.11,
+          "height": 75
+        },
+        "time": 32.44,
+        "rect": {
+          "left": 244.94,
+          "top": 1178.02,
+          "right": 775.05,
+          "bottom": 1253.02,
+          "width": 530.11,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "borde del bosque",
+        "message": "<div> \"borde del bosque\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.44,
+        "lastSeen": 32.44,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.44
+        ]
+      },
+      {
+        "selector": "#r2",
+        "dataAttributes": {
+          "data-start": "36.957",
+          "data-duration": "8.011",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 284.88,
+          "y": 244,
+          "width": 510.23,
+          "height": 49
+        },
+        "time": 39.649,
+        "rect": {
+          "left": 284.88,
+          "top": 244,
+          "right": 795.11,
+          "bottom": 293,
+          "width": 510.23,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Zorro volador · come fruta",
+        "message": "<div> \"Zorro volador · come fruta\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.649,
+        "lastSeen": 39.649,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.649
+        ]
+      },
+      {
+        "selector": "#s34i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 322.88,
+          "y": 1178,
+          "width": 374.25,
+          "height": 75
+        },
+        "time": 39.649,
+        "rect": {
+          "left": 322.88,
+          "top": 1178,
+          "right": 697.13,
+          "bottom": 1253,
+          "width": 374.25,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "comen fruta",
+        "message": "<div> \"comen fruta\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.649,
+        "lastSeen": 39.649,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.649
+        ]
+      },
+      {
+        "selector": "#r3",
+        "dataAttributes": {
+          "data-start": "46.045",
+          "data-duration": "7.249",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 250.09,
+          "y": 244,
+          "width": 579.8,
+          "height": 49
+        },
+        "time": 46.858,
+        "rect": {
+          "left": 250.09,
+          "top": 244,
+          "right": 829.89,
+          "bottom": 293,
+          "width": 579.8,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Murciélago egipcio de la fruta",
+        "message": "<div> \"Murciélago egipcio de la fruta\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.858,
+        "lastSeen": 46.858,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.858
+        ]
+      },
+      {
+        "selector": "#s40i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 400.55,
+          "y": 1178,
+          "width": 218.89,
+          "height": 75
+        },
+        "time": 46.858,
+        "rect": {
+          "left": 400.55,
+          "top": 1178,
+          "right": 619.44,
+          "bottom": 1253,
+          "width": 218.89,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "la fruta",
+        "message": "<div> \"la fruta\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.858,
+        "lastSeen": 46.858,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.858
+        ]
+      },
+      {
+        "selector": "#s47i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 285.8,
+          "y": 1178,
+          "width": 448.39,
+          "height": 75
+        },
+        "time": 54.067,
+        "rect": {
+          "left": 285.8,
+          "top": 1178,
+          "right": 734.19,
+          "bottom": 1253,
+          "width": 448.39,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Así que ciegos",
+        "message": "<div> \"Así que ciegos\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 54.067,
+        "lastSeen": 54.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          54.067
+        ]
+      },
+      {
+        "selector": "#r4",
+        "dataAttributes": {
+          "data-start": "59.839",
+          "data-duration": "3.541",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 217.39,
+          "y": 244,
+          "width": 645.22,
+          "height": 54
+        },
+        "time": 61.276,
+        "rect": {
+          "left": 217.39,
+          "top": 244,
+          "right": 862.61,
+          "bottom": 298,
+          "width": 645.22,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Algunos: ciertos colores y UV",
+        "message": "<div> \"Algunos: ciertos colores y UV\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 61.276,
+        "lastSeen": 61.276,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          61.276
+        ]
+      },
+      {
+        "selector": "#s54i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 334.47,
+          "y": 1178,
+          "width": 351.06,
+          "height": 75
+        },
+        "time": 61.276,
+        "rect": {
+          "left": 334.47,
+          "top": 1178,
+          "right": 685.53,
+          "bottom": 1253,
+          "width": 351.06,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ultravioleta",
+        "message": "<div> \"ultravioleta\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 61.276,
+        "lastSeen": 61.276,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          61.276
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.813,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1.07,
+          "top": 1033.31,
+          "right": 1127.66,
+          "bottom": 1263.09,
+          "width": 1128.74,
+          "height": 229.78
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -1.07,
+          "top": -6.74,
+          "right": 1087.35,
+          "bottom": 1928.24,
+          "width": 1088.42,
+          "height": 1934.98
+        },
+        "overflow": {
+          "right": 40.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -1.07,
+          "y": 1033.31,
+          "width": 1128.74,
+          "height": 229.78
+        },
+        "firstSeen": 10.813,
+        "lastSeen": 10.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.813
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.813,
+        "selector": "#p1c > svg:nth-of-type(1) > g:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -14.19,
+          "top": 667.73,
+          "right": 614.68,
+          "bottom": 812.86,
+          "width": 628.87,
+          "height": 145.12
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -1.07,
+          "top": -6.74,
+          "right": 1087.35,
+          "bottom": 1928.24,
+          "width": 1088.42,
+          "height": 1934.98
+        },
+        "overflow": {
+          "left": 13.12
+        },
+        "dataAttributes": {
+          "data-svg-origin": "-12.000012397766113 646.6251831054688"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -14.19,
+          "y": 667.73,
+          "width": 628.87,
+          "height": 145.12
+        },
+        "firstSeen": 10.813,
+        "lastSeen": 10.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.813
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 18.022,
+        "selector": "#p3c > svg:nth-of-type(1) > path:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 5,
+          "top": 1113.97,
+          "right": 1404.89,
+          "bottom": 1398.95,
+          "width": 1399.89,
+          "height": 284.98
+        },
+        "containerSelector": "#p3c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 5,
+          "top": -175.93,
+          "right": 1354.89,
+          "bottom": 2223.88,
+          "width": 1349.89,
+          "height": 2399.81
+        },
+        "overflow": {
+          "right": 50
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 5,
+          "y": 1113.97,
+          "width": 1399.89,
+          "height": 284.98
+        },
+        "firstSeen": 18.022,
+        "lastSeen": 32.44,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          18.022,
+          25.231,
+          32.44
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 46.858,
+        "selector": "#p5c > svg:nth-of-type(1) > circle:nth-of-type(43)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -12.46,
+          "top": 233.9,
+          "right": 2.89,
+          "bottom": 249.25,
+          "width": 15.35,
+          "height": 15.35
+        },
+        "containerSelector": "#p5c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -8.82,
+          "top": -8.73,
+          "right": 1082.08,
+          "bottom": 1930.67,
+          "width": 1090.91,
+          "height": 1939.39
+        },
+        "overflow": {
+          "left": 3.64
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -12.46,
+          "y": 233.9,
+          "width": 15.35,
+          "height": 15.35
+        },
+        "firstSeen": 46.858,
+        "lastSeen": 46.858,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.858
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 46.858,
+        "selector": "#p5c > svg:nth-of-type(1) > circle:nth-of-type(50)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1069.15,
+          "top": 145.72,
+          "right": 1088.35,
+          "bottom": 164.91,
+          "width": 19.19,
+          "height": 19.19
+        },
+        "containerSelector": "#p5c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -8.82,
+          "top": -8.73,
+          "right": 1082.08,
+          "bottom": 1930.67,
+          "width": 1090.91,
+          "height": 1939.39
+        },
+        "overflow": {
+          "right": 6.27
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1069.15,
+          "y": 145.72,
+          "width": 19.19,
+          "height": 19.19
+        },
+        "firstSeen": 46.858,
+        "lastSeen": 46.858,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.858
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 46.858,
+        "selector": "#p5c > svg:nth-of-type(1) > circle:nth-of-type(151)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1065.01,
+          "top": 40.97,
+          "right": 1085.01,
+          "bottom": 60.97,
+          "width": 20,
+          "height": 20
+        },
+        "containerSelector": "#p5c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -8.82,
+          "top": -8.73,
+          "right": 1082.08,
+          "bottom": 1930.67,
+          "width": 1090.91,
+          "height": 1939.39
+        },
+        "overflow": {
+          "right": 2.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1065.01,
+          "y": 40.97,
+          "width": 20,
+          "height": 20
+        },
+        "firstSeen": 46.858,
+        "lastSeen": 46.858,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.858
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 61.276,
+        "selector": "#c1uv",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -160.48,
+          "top": 757.42,
+          "right": 761.84,
+          "bottom": 859.9,
+          "width": 922.32,
+          "height": 102.48
+        },
+        "containerSelector": "#p7c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -13.39,
+          "top": -21.43,
+          "right": 1093.39,
+          "bottom": 1946.19,
+          "width": 1106.78,
+          "height": 1967.62
+        },
+        "overflow": {
+          "left": 147.09
+        },
+        "dataAttributes": {
+          "data-svg-origin": "-40 760"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -160.48,
+          "y": 757.42,
+          "width": 922.32,
+          "height": 102.48
+        },
+        "firstSeen": 61.276,
+        "lastSeen": 61.276,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          61.276
+        ]
+      }
+    ],
+    "duration": 64.88,
+    "samples": [
+      3.604,
+      10.813,
+      18.022,
+      25.231,
+      32.44,
+      39.649,
+      46.858,
+      54.067,
+      61.276
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 23,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.604,
+      18.022,
+      32.44,
+      46.858,
+      61.276
+    ],
+    "checked": 24,
+    "passed": 24
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"BORRADOR · VOZ PROVISIONAL\" renders at 26 px for 64.88 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "BORRADOR · VOZ PROVISIONAL",
+        "selector": "div.marca",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 44,
+          "y": 96,
+          "width": 459.42,
+          "height": 31
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 64.88,
+        "elements": [
+          {
+            "selector": "div.marca",
+            "text": "BORRADOR · VOZ PROVISIONAL",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 64.88
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 520
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "1b3ae5d3-a129-4260-b213-1561b0078500",
+    "revision": null,
+    "report": "/home/user/Marco/naturaleza-1-minuto/borradores/c1/.hyperframes/artifacts/checks/1b3ae5d3-a129-4260-b213-1561b0078500.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.10.25",
+    "latestVersion": "0.10.28",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-09T15:08:46.185Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0,
+    "updateNotice": "For the user: HyperFrames CLI 0.10.28 is available (this run is 0.10.25). To update, run: (cd ~ && npx hyperframes@latest update)"
+  }
+}
+[hyperframes] check: report saved to /home/user/Marco/naturaleza-1-minuto/borradores/c1/.hyperframes/artifacts/checks/1b3ae5d3-a129-4260-b213-1561b0078500.json

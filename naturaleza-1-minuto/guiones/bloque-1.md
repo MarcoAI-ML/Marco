@@ -27,7 +27,7 @@ Cuando unos peces damisela lo acosaban, adoptaba esta forma de serpiente marina,
 Y no es su único disfraz. También puede aplanarse como un lenguado, o abrir los brazos como un pez león.
 Un solo animal, varias imitaciones. Y parece elegir cuál usar según quién lo amenaza.
 ```
-**Palabras:** 156 · **Duración estimada con David Martin:** 59–65 s
+**Palabras:** 156 · **Duración estimada con David Martin:** 59–65 s · **Borrador medido (voz provisional Kokoro):** 64.0 s
 
 **Dirección de locución (no pegar en ElevenLabs):** Primera frase lenta, casi en susurro de observador. Sube la energía en «Abramos el plano». Énfasis breve en «pulpo mimético» y en «a la vez». Indo-Pacífico: «índo-pacífico», sin pausa en el guion.
 
@@ -92,7 +92,7 @@ Y el bosque de kelp también las necesita a ellas.
 Las nutrias comen erizos de mar, y los erizos, si nadie los controla, devoran estas algas.
 Su cama depende de su apetito.
 ```
-**Palabras:** 158 · **Duración estimada con David Martin:** 60–66 s
+**Palabras:** 158 · **Duración estimada con David Martin:** 60–66 s · **Borrador medido (voz provisional Kokoro):** 62.4 s
 
 **Dirección de locución (no pegar en ElevenLabs):** Tono tranquilo y cálido. Pequeña pausa antes de «La segunda apenas se mueve». Última frase con sonrisa contenida. «Kelp» se pronuncia «kelp».
 
@@ -155,7 +155,7 @@ El murciélago egipcio de la fruta, en cambio, hace las dos cosas. Mira, y adem�
 Así que ciegos, no.
 Algunas especies incluso tienen células en los ojos para distinguir ciertos colores, y hasta luz ultravioleta.
 ```
-**Palabras:** 156 · **Duración estimada con David Martin:** 59–65 s
+**Palabras:** 156 · **Duración estimada con David Martin:** 59–65 s · **Borrador medido (voz provisional Kokoro):** 64.9 s
 
 **Dirección de locución (no pegar en ElevenLabs):** El «No» inicial, firme y corto. Ritmo vivo en la explicación del eco. Pausa breve antes de «Así que ciegos, no».
 
