@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y dos. Tres paquetes de galletas por el precio de dos.",
+  "start": 0.25,
+  "end": 3.916
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo los mete en el carro. Pero el tío Mateo lo para.",
+  "start": 4.056,
+  "end": 6.752
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "Una oferta solo es buena si ibas a comprarlo igualmente.",
+  "start": 7.072,
+  "end": 10.691
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: mira el precio por kilo.",
+  "start": 11.071,
+  "end": 13.214
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "El paquete grande parece más barato. Pero la etiqueta pequeña dice que el kilo sale más caro.",
+  "start": 13.354,
+  "end": 18.461
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo elige el normal y ahorra un euro.",
+  "start": 18.601,
+  "end": 20.621
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ¿lo necesitas o lo quieres?",
+  "start": 21.001,
+  "end": 23.29
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Necesitar es comida, ropa, el bus.",
+  "start": 23.43,
+  "end": 25.573
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Querer es la tercera sudadera del mismo color.",
+  "start": 25.713,
+  "end": 28.295
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: detecta el truco.",
+  "start": 28.675,
+  "end": 30.559
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Precios que acaban en noventa y nueve. Cuentas atrás. Últimas unidades.",
+  "start": 30.699,
+  "end": 34.509
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Todo está pensado para que compres con prisa.",
+  "start": 34.649,
+  "end": 37.119
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo deja las galletas. Y compra solo lo de la lista.",
+  "start": 37.259,
+  "end": 40.054
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Ahorra seis euros en una sola compra.",
+  "start": 40.194,
+  "end": 42.265
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Ojo del Mercader.",
+  "start": 42.405,
+  "end": 44.524
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 44.664,
+  "end": 46.126
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y tres!",
+  "start": 46.266,
+  "end": 47.698
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Quien compra lo que no necesita, pronto venderá lo que necesita.",
+  "start": 48.018,
+  "end": 51.695
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero Leo quiere una bici nueva. Y cuesta trescientos euros.",
+  "start": 52.015,
+  "end": 55.179
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cuál es la peor compra que has hecho.",
+  "start": 55.319,
+  "end": 57.748
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver cómo consigue el dinero.",
+  "start": 57.888,
+  "end": 60.532
+ }
+]
