@@ -1,0 +1,927 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.742
+},
+{
+"text": "cuarenta",
+"start": 0.858,
+"end": 1.393
+},
+{
+"text": "y",
+"start": 1.393,
+"end": 1.459
+},
+{
+"text": "seis.",
+"start": 1.459,
+"end": 1.727
+},
+{
+"text": "Kai",
+"start": 1.881,
+"end": 1.91
+},
+{
+"text": "lleva",
+"start": 1.91,
+"end": 2.209
+},
+{
+"text": "una",
+"start": 2.209,
+"end": 2.383
+},
+{
+"text": "semana",
+"start": 2.383,
+"end": 2.74
+},
+{
+"text": "sin",
+"start": 2.74,
+"end": 2.885
+},
+{
+"text": "ir",
+"start": 2.914,
+"end": 3.03
+},
+{
+"text": "a",
+"start": 3.03,
+"end": 3.088
+},
+{
+"text": "entrenar.",
+"start": 3.088,
+"end": 3.561
+},
+{
+"text": "Y",
+"start": 3.561,
+"end": 3.599
+},
+{
+"text": "no",
+"start": 3.628,
+"end": 3.638
+},
+{
+"text": "contesta",
+"start": 3.812,
+"end": 4.207
+},
+{
+"text": "a",
+"start": 4.207,
+"end": 4.284
+},
+{
+"text": "nadie.",
+"start": 4.284,
+"end": 4.825
+},
+{
+"text": "Leo",
+"start": 4.965,
+"end": 5.201
+},
+{
+"text": "podría",
+"start": 5.201,
+"end": 5.558
+},
+{
+"text": "esperar.",
+"start": 5.558,
+"end": 6.143
+},
+{
+"text": "Pero",
+"start": 6.143,
+"end": 6.416
+},
+{
+"text": "los",
+"start": 6.416,
+"end": 6.557
+},
+{
+"text": "amigos",
+"start": 6.557,
+"end": 6.896
+},
+{
+"text": "de",
+"start": 6.896,
+"end": 7.019
+},
+{
+"text": "verdad",
+"start": 7.019,
+"end": 7.367
+},
+{
+"text": "no",
+"start": 7.367,
+"end": 7.461
+},
+{
+"text": "esperan.",
+"start": 7.527,
+"end": 8.102
+},
+{
+"text": "Los",
+"start": 8.422,
+"end": 9.035
+},
+{
+"text": "amigos",
+"start": 9.035,
+"end": 9.063
+},
+{
+"text": "se",
+"start": 9.063,
+"end": 9.2
+},
+{
+"text": "conocen",
+"start": 9.2,
+"end": 9.621
+},
+{
+"text": "en",
+"start": 9.685,
+"end": 9.822
+},
+{
+"text": "la",
+"start": 9.822,
+"end": 9.959
+},
+{
+"text": "lluvia,",
+"start": 9.959,
+"end": 10.481
+},
+{
+"text": "no",
+"start": 10.508,
+"end": 10.646
+},
+{
+"text": "en",
+"start": 10.646,
+"end": 10.783
+},
+{
+"text": "el",
+"start": 10.783,
+"end": 10.902
+},
+{
+"text": "sol.",
+"start": 10.92,
+"end": 11.396
+},
+{
+"text": "Lección",
+"start": 11.776,
+"end": 12.132
+},
+{
+"text": "uno:",
+"start": 12.132,
+"end": 12.488
+},
+{
+"text": "aparece",
+"start": 12.488,
+"end": 12.872
+},
+{
+"text": "en",
+"start": 12.872,
+"end": 13.0
+},
+{
+"text": "lo",
+"start": 13.0,
+"end": 13.073
+},
+{
+"text": "malo.",
+"start": 13.137,
+"end": 13.575
+},
+{
+"text": "Leo",
+"start": 13.715,
+"end": 13.761
+},
+{
+"text": "se",
+"start": 13.929,
+"end": 14.04
+},
+{
+"text": "presenta",
+"start": 14.04,
+"end": 14.56
+},
+{
+"text": "en",
+"start": 14.57,
+"end": 14.7
+},
+{
+"text": "casa",
+"start": 14.7,
+"end": 14.96
+},
+{
+"text": "de",
+"start": 14.96,
+"end": 15.09
+},
+{
+"text": "Kai.",
+"start": 15.09,
+"end": 15.257
+},
+{
+"text": "Sin",
+"start": 15.313,
+"end": 15.48
+},
+{
+"text": "avisar.",
+"start": 15.48,
+"end": 15.87
+},
+{
+"text": "Con",
+"start": 15.87,
+"end": 16.065
+},
+{
+"text": "dos",
+"start": 16.065,
+"end": 16.26
+},
+{
+"text": "bocadillos.",
+"start": 16.26,
+"end": 17.152
+},
+{
+"text": "No",
+"start": 17.292,
+"end": 17.397
+},
+{
+"text": "hace",
+"start": 17.397,
+"end": 17.645
+},
+{
+"text": "falta",
+"start": 17.74,
+"end": 17.998
+},
+{
+"text": "decir",
+"start": 17.998,
+"end": 18.332
+},
+{
+"text": "nada",
+"start": 18.332,
+"end": 18.599
+},
+{
+"text": "perfecto.",
+"start": 18.599,
+"end": 19.239
+},
+{
+"text": "Basta",
+"start": 19.239,
+"end": 19.573
+},
+{
+"text": "con",
+"start": 19.573,
+"end": 19.773
+},
+{
+"text": "estar.",
+"start": 19.773,
+"end": 20.336
+},
+{
+"text": "Lección",
+"start": 20.716,
+"end": 20.728
+},
+{
+"text": "dos:",
+"start": 20.728,
+"end": 21.045
+},
+{
+"text": "pide",
+"start": 21.045,
+"end": 21.288
+},
+{
+"text": "perdón",
+"start": 21.288,
+"end": 21.775
+},
+{
+"text": "cuando",
+"start": 21.775,
+"end": 22.274
+},
+{
+"text": "toca.",
+"start": 22.274,
+"end": 22.846
+},
+{
+"text": "Kai",
+"start": 22.986,
+"end": 23.163
+},
+{
+"text": "explota:",
+"start": 23.163,
+"end": 23.696
+},
+{
+"text": "llevas",
+"start": 23.696,
+"end": 24.051
+},
+{
+"text": "un",
+"start": 24.051,
+"end": 24.166
+},
+{
+"text": "mes",
+"start": 24.166,
+"end": 24.343
+},
+{
+"text": "hablando",
+"start": 24.343,
+"end": 24.831
+},
+{
+"text": "solo",
+"start": 24.831,
+"end": 25.071
+},
+{
+"text": "de",
+"start": 25.071,
+"end": 25.186
+},
+{
+"text": "tus",
+"start": 25.186,
+"end": 25.364
+},
+{
+"text": "clases.",
+"start": 25.364,
+"end": 26.02
+},
+{
+"text": "Leo",
+"start": 26.16,
+"end": 26.454
+},
+{
+"text": "no",
+"start": 26.454,
+"end": 26.473
+},
+{
+"text": "se",
+"start": 26.473,
+"end": 26.587
+},
+{
+"text": "defiende.",
+"start": 26.587,
+"end": 27.156
+},
+{
+"text": "Tienes",
+"start": 27.156,
+"end": 27.497
+},
+{
+"text": "razón.",
+"start": 27.497,
+"end": 27.896
+},
+{
+"text": "Lo",
+"start": 27.896,
+"end": 28.009
+},
+{
+"text": "siento.",
+"start": 28.009,
+"end": 28.465
+},
+{
+"text": "No",
+"start": 28.465,
+"end": 28.578
+},
+{
+"text": "me",
+"start": 28.578,
+"end": 28.692
+},
+{
+"text": "di",
+"start": 28.692,
+"end": 28.806
+},
+{
+"text": "cuenta.",
+"start": 28.806,
+"end": 29.356
+},
+{
+"text": "Tres",
+"start": 29.496,
+"end": 29.64
+},
+{
+"text": "frases.",
+"start": 29.857,
+"end": 30.146
+},
+{
+"text": "Y",
+"start": 30.156,
+"end": 30.218
+},
+{
+"text": "el",
+"start": 30.218,
+"end": 30.28
+},
+{
+"text": "muro",
+"start": 30.362,
+"end": 30.62
+},
+{
+"text": "se",
+"start": 30.62,
+"end": 30.754
+},
+{
+"text": "cae.",
+"start": 30.754,
+"end": 31.208
+},
+{
+"text": "Lección",
+"start": 31.588,
+"end": 32.225
+},
+{
+"text": "tres:",
+"start": 32.225,
+"end": 32.253
+},
+{
+"text": "celebra",
+"start": 32.48,
+"end": 32.69
+},
+{
+"text": "lo",
+"start": 32.808,
+"end": 32.845
+},
+{
+"text": "bueno.",
+"start": 32.845,
+"end": 33.382
+},
+{
+"text": "Kai",
+"start": 33.522,
+"end": 33.71
+},
+{
+"text": "confiesa",
+"start": 33.71,
+"end": 34.205
+},
+{
+"text": "que",
+"start": 34.205,
+"end": 34.393
+},
+{
+"text": "ha",
+"start": 34.393,
+"end": 34.512
+},
+{
+"text": "aprobado",
+"start": 34.512,
+"end": 35.008
+},
+{
+"text": "mates.",
+"start": 35.008,
+"end": 35.4
+},
+{
+"text": "Su",
+"start": 35.4,
+"end": 35.597
+},
+{
+"text": "peor",
+"start": 35.597,
+"end": 35.759
+},
+{
+"text": "asignatura.",
+"start": 35.827,
+"end": 36.741
+},
+{
+"text": "Leo",
+"start": 36.881,
+"end": 37.144
+},
+{
+"text": "lo",
+"start": 37.144,
+"end": 37.229
+},
+{
+"text": "celebra",
+"start": 37.408,
+"end": 37.624
+},
+{
+"text": "como",
+"start": 37.747,
+"end": 38.001
+},
+{
+"text": "un",
+"start": 38.001,
+"end": 38.142
+},
+{
+"text": "gol",
+"start": 38.142,
+"end": 38.349
+},
+{
+"text": "en",
+"start": 38.349,
+"end": 38.49
+},
+{
+"text": "la",
+"start": 38.49,
+"end": 38.603
+},
+{
+"text": "final.",
+"start": 38.753,
+"end": 38.979
+},
+{
+"text": "Y",
+"start": 38.979,
+"end": 39.017
+},
+{
+"text": "Kai,",
+"start": 39.045,
+"end": 39.252
+},
+{
+"text": "por",
+"start": 39.252,
+"end": 39.459
+},
+{
+"text": "fin,",
+"start": 39.459,
+"end": 39.666
+},
+{
+"text": "se",
+"start": 39.666,
+"end": 39.807
+},
+{
+"text": "ríe.",
+"start": 39.807,
+"end": 40.306
+},
+{
+"text": "Habilidad",
+"start": 40.446,
+"end": 40.855
+},
+{
+"text": "aprendida:",
+"start": 40.855,
+"end": 41.521
+},
+{
+"text": "Lazo",
+"start": 41.603,
+"end": 41.837
+},
+{
+"text": "de",
+"start": 41.837,
+"end": 41.965
+},
+{
+"text": "Acero.",
+"start": 41.965,
+"end": 42.491
+},
+{
+"text": "Más",
+"start": 42.631,
+"end": 42.769
+},
+{
+"text": "cien",
+"start": 42.769,
+"end": 43.219
+},
+{
+"text": "de",
+"start": 43.219,
+"end": 43.314
+},
+{
+"text": "experiencia.",
+"start": 43.314,
+"end": 44.093
+},
+{
+"text": "¡Nivel",
+"start": 44.233,
+"end": 44.734
+},
+{
+"text": "cuarenta",
+"start": 44.823,
+"end": 45.331
+},
+{
+"text": "y",
+"start": 45.331,
+"end": 45.395
+},
+{
+"text": "siete!",
+"start": 45.395,
+"end": 45.713
+},
+{
+"text": "Un",
+"start": 46.033,
+"end": 46.466
+},
+{
+"text": "amigo",
+"start": 46.466,
+"end": 46.898
+},
+{
+"text": "conoce",
+"start": 46.898,
+"end": 47.032
+},
+{
+"text": "tu",
+"start": 47.041,
+"end": 47.158
+},
+{
+"text": "canción",
+"start": 47.268,
+"end": 47.688
+},
+{
+"text": "y",
+"start": 47.688,
+"end": 47.746
+},
+{
+"text": "te",
+"start": 47.755,
+"end": 47.889
+},
+{
+"text": "la",
+"start": 47.898,
+"end": 48.032
+},
+{
+"text": "canta",
+"start": 48.15,
+"end": 48.393
+},
+{
+"text": "cuando",
+"start": 48.393,
+"end": 48.821
+},
+{
+"text": "la",
+"start": 48.821,
+"end": 48.956
+},
+{
+"text": "olvidas.",
+"start": 48.964,
+"end": 49.653
+},
+{
+"text": "Pero",
+"start": 49.973,
+"end": 50.317
+},
+{
+"text": "el",
+"start": 50.317,
+"end": 50.417
+},
+{
+"text": "domingo,",
+"start": 50.417,
+"end": 50.825
+},
+{
+"text": "en",
+"start": 50.825,
+"end": 50.897
+},
+{
+"text": "el",
+"start": 50.96,
+"end": 51.06
+},
+{
+"text": "parque,",
+"start": 51.06,
+"end": 51.468
+},
+{
+"text": "un",
+"start": 51.595,
+"end": 51.64
+},
+{
+"text": "señor",
+"start": 51.64,
+"end": 51.939
+},
+{
+"text": "se",
+"start": 51.939,
+"end": 52.057
+},
+{
+"text": "desploma",
+"start": 52.057,
+"end": 52.519
+},
+{
+"text": "delante",
+"start": 52.519,
+"end": 52.899
+},
+{
+"text": "de",
+"start": 52.954,
+"end": 53.044
+},
+{
+"text": "Leo.",
+"start": 53.044,
+"end": 53.488
+},
+{
+"text": "Comenta",
+"start": 53.628,
+"end": 53.835
+},
+{
+"text": "el",
+"start": 53.917,
+"end": 53.948
+},
+{
+"text": "nombre",
+"start": 53.948,
+"end": 54.31
+},
+{
+"text": "del",
+"start": 54.31,
+"end": 54.485
+},
+{
+"text": "amigo",
+"start": 54.485,
+"end": 54.899
+},
+{
+"text": "que",
+"start": 54.899,
+"end": 55.054
+},
+{
+"text": "siempre",
+"start": 55.085,
+"end": 55.498
+},
+{
+"text": "está",
+"start": 55.498,
+"end": 55.983
+},
+{
+"text": "ahí.",
+"start": 56.004,
+"end": 56.162
+},
+{
+"text": "Y",
+"start": 56.302,
+"end": 56.35
+},
+{
+"text": "sigue",
+"start": 56.35,
+"end": 56.591
+},
+{
+"text": "la",
+"start": 56.591,
+"end": 56.638
+},
+{
+"text": "serie",
+"start": 56.761,
+"end": 57.099
+},
+{
+"text": "para",
+"start": 57.099,
+"end": 57.391
+},
+{
+"text": "ver",
+"start": 57.391,
+"end": 57.599
+},
+{
+"text": "qué",
+"start": 57.749,
+"end": 57.824
+},
+{
+"text": "hace",
+"start": 57.824,
+"end": 58.116
+},
+{
+"text": "Leo.",
+"start": 58.116,
+"end": 58.38
+}
+]

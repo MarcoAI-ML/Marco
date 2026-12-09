@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y seis. Kai lleva una semana sin ir a entrenar. Y no contesta a nadie.",
+  "start": 0.25,
+  "end": 4.825
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo podría esperar. Pero los amigos de verdad no esperan.",
+  "start": 4.965,
+  "end": 8.102
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "Los amigos se conocen en la lluvia, no en el sol.",
+  "start": 8.422,
+  "end": 11.396
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: aparece en lo malo.",
+  "start": 11.776,
+  "end": 13.575
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo se presenta en casa de Kai. Sin avisar. Con dos bocadillos.",
+  "start": 13.715,
+  "end": 17.152
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "No hace falta decir nada perfecto. Basta con estar.",
+  "start": 17.292,
+  "end": 20.336
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: pide perdón cuando toca.",
+  "start": 20.716,
+  "end": 22.846
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Kai explota: llevas un mes hablando solo de tus clases.",
+  "start": 22.986,
+  "end": 26.02
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Leo no se defiende. Tienes razón. Lo siento. No me di cuenta.",
+  "start": 26.16,
+  "end": 29.356
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Tres frases. Y el muro se cae.",
+  "start": 29.496,
+  "end": 31.208
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: celebra lo bueno.",
+  "start": 31.588,
+  "end": 33.382
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Kai confiesa que ha aprobado mates. Su peor asignatura.",
+  "start": 33.522,
+  "end": 36.741
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo lo celebra como un gol en la final. Y Kai, por fin, se ríe.",
+  "start": 36.881,
+  "end": 40.306
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Lazo de Acero.",
+  "start": 40.446,
+  "end": 42.491
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.631,
+  "end": 44.093
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y siete!",
+  "start": 44.233,
+  "end": 45.713
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Un amigo conoce tu canción y te la canta cuando la olvidas.",
+  "start": 46.033,
+  "end": 49.653
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero el domingo, en el parque, un señor se desploma delante de Leo.",
+  "start": 49.973,
+  "end": 53.488
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta el nombre del amigo que siempre está ahí.",
+  "start": 53.628,
+  "end": 56.162
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué hace Leo.",
+  "start": 56.302,
+  "end": 58.38
+ }
+]

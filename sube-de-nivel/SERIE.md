@@ -51,6 +51,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 43 | Pacto de Paz | 43 → 44 | **Pacto de Paz**: resolver un conflicto (primero calma, hablar desde el yo, la solución juntos) | Las tres de la mañana y Leo sigue con el móvil | ✅ hecho |
 | 44 | Cadena Rota | 44 → 45 | **Cadena Rota**: el móvil que te atrapa (notificaciones fuera, el móvil lejos, cambiarlo por otra cosa) | La foto perfecta de Emma | ✅ hecho |
 | 45 | Espejo Sereno | 45 → 46 | **Espejo Sereno**: compararse en redes (mirar detrás de la foto, tu yo de ayer, apuntar tus logros) | Kai desaparece del entrenamiento | ✅ hecho |
+| 46 | Lazo de Acero | 46 → 47 | **Lazo de Acero**: cuidar una amistad (aparecer en lo malo, pedir perdón, celebrar lo bueno) | Un señor se desploma en el parque | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
