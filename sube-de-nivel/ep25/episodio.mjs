@@ -42,7 +42,7 @@ export default (T) => ({
     ["L4", "pose", "vega", "neutral", 0.3],
     ["L4", "viaje", "cuarto", 300],
     ["L5", "cam", "cuarto", "accion", null, 0.4],
-    ["L5", "panel", { tipo: "mision", titulo: "PROS Y CONTRAS", texto: "Cada opción en papel", contador: [["L5", "Entreno · ?   Club · ?"], ["torneo", "Entreno · 2"], ["amigos@L6", "Entreno · 2   Club · 2"]], hasta: "L7-0.1" }],
+    ["L5", "panel", { tipo: "mision", titulo: "PROS Y CONTRAS", texto: "Entreno vs club", contador: [["L5", "? vs ?"], ["torneo", "2 vs ?"], ["amigos@L6", "2 vs 2"]], hasta: "L7-0.1" }],
     ["boli", "escribir", "leo", "L6e", 0.6],
     ["Pros", "prop", "lista", { sala: "cuarto", icono: "plus-minus", color: "#22d3ee", x: 600, y: 430, tam: 100, anim: "late", hasta: "L7" }],
     ["amigos@L6", "cara", "leo", "flat", 0.4],
