@@ -1,0 +1,68 @@
+[
+ {
+  "i": 0,
+  "texto": "Franjas blancas y negras asoman de un agujero en la arena. ¿Es una serpiente marina?",
+  "start": 0.3,
+  "end": 5.985
+ },
+ {
+  "i": 1,
+  "texto": "Fíjate en cómo se mueve. Ondula, pero no tiene escamas. Y no se le ve la cabeza.",
+  "start": 6.585,
+  "end": 11.754
+ },
+ {
+  "i": 2,
+  "texto": "Abramos el plano. Es un pulpo mimético, del Indo-Pacífico.",
+  "start": 11.974,
+  "end": 16.13
+ },
+ {
+  "i": 3,
+  "texto": "Esconde el cuerpo y seis brazos dentro de la madriguera. Solo deja fuera dos.",
+  "start": 16.35,
+  "end": 21.477
+ },
+ {
+  "i": 4,
+  "texto": "Los estira en direcciones opuestas y los hace ondular.",
+  "start": 21.697,
+  "end": 25.252
+ },
+ {
+  "i": 5,
+  "texto": "Ahí está el truco. No copia solo el color: copia a la vez las bandas, la forma alargada y el movimiento.",
+  "start": 25.472,
+  "end": 32.047
+ },
+ {
+  "i": 6,
+  "texto": "Desde fuera, parece un animal largo y venenoso que nadie quiere molestar.",
+  "start": 32.267,
+  "end": 37.147
+ },
+ {
+  "i": 7,
+  "texto": "Los investigadores que lo describieron vieron algo más.",
+  "start": 37.367,
+  "end": 40.975
+ },
+ {
+  "i": 8,
+  "texto": "Cuando unos peces damisela lo acosaban, adoptaba esta forma de serpiente marina, un depredador de esos peces.",
+  "start": 41.195,
+  "end": 48.463
+ },
+ {
+  "i": 9,
+  "texto": "Y no es su único disfraz. También puede aplanarse como un lenguado, o abrir los brazos como un pez león.",
+  "start": 48.683,
+  "end": 55.34
+ },
+ {
+  "i": 10,
+  "texto": "Un solo animal, varias imitaciones. Y parece elegir cuál usar según quién lo amenaza.",
+  "start": 55.56,
+  "end": 61.48
+ }
+]

@@ -1,0 +1,782 @@
+[
+{
+"text": "Franjas",
+"start": 0.3,
+"end": 0.752
+},
+{
+"text": "blancas",
+"start": 0.782,
+"end": 1.421
+},
+{
+"text": "y",
+"start": 1.431,
+"end": 1.51
+},
+{
+"text": "negras",
+"start": 1.579,
+"end": 2.12
+},
+{
+"text": "asoman",
+"start": 2.12,
+"end": 2.543
+},
+{
+"text": "de",
+"start": 2.543,
+"end": 2.68
+},
+{
+"text": "un",
+"start": 2.68,
+"end": 2.818
+},
+{
+"text": "agujero",
+"start": 2.818,
+"end": 3.3
+},
+{
+"text": "en",
+"start": 3.3,
+"end": 3.438
+},
+{
+"text": "la",
+"start": 3.438,
+"end": 3.575
+},
+{
+"text": "arena.",
+"start": 3.575,
+"end": 4.097
+},
+{
+"text": "¿Es",
+"start": 4.097,
+"end": 4.569
+},
+{
+"text": "una",
+"start": 4.569,
+"end": 4.628
+},
+{
+"text": "serpiente",
+"start": 4.628,
+"end": 5.483
+},
+{
+"text": "marina?",
+"start": 5.483,
+"end": 5.985
+},
+{
+"text": "Fíjate",
+"start": 6.585,
+"end": 7.353
+},
+{
+"text": "en",
+"start": 7.353,
+"end": 7.473
+},
+{
+"text": "cómo",
+"start": 7.533,
+"end": 7.713
+},
+{
+"text": "se",
+"start": 7.713,
+"end": 7.872
+},
+{
+"text": "mueve.",
+"start": 8.112,
+"end": 8.411
+},
+{
+"text": "Ondula,",
+"start": 8.411,
+"end": 8.84
+},
+{
+"text": "pero",
+"start": 8.91,
+"end": 9.13
+},
+{
+"text": "no",
+"start": 9.199,
+"end": 9.349
+},
+{
+"text": "tiene",
+"start": 9.349,
+"end": 9.738
+},
+{
+"text": "escamas.",
+"start": 9.738,
+"end": 10.287
+},
+{
+"text": "Y",
+"start": 10.287,
+"end": 10.367
+},
+{
+"text": "no",
+"start": 10.367,
+"end": 10.527
+},
+{
+"text": "se",
+"start": 10.527,
+"end": 10.676
+},
+{
+"text": "le",
+"start": 10.686,
+"end": 10.846
+},
+{
+"text": "ve",
+"start": 10.846,
+"end": 11.006
+},
+{
+"text": "la",
+"start": 11.006,
+"end": 11.165
+},
+{
+"text": "cabeza.",
+"start": 11.165,
+"end": 11.754
+},
+{
+"text": "Abramos",
+"start": 11.974,
+"end": 12.472
+},
+{
+"text": "el",
+"start": 12.472,
+"end": 12.619
+},
+{
+"text": "plano.",
+"start": 12.619,
+"end": 13.218
+},
+{
+"text": "Es",
+"start": 13.218,
+"end": 13.439
+},
+{
+"text": "un",
+"start": 13.439,
+"end": 13.577
+},
+{
+"text": "pulpo",
+"start": 13.992,
+"end": 14.232
+},
+{
+"text": "mimético,",
+"start": 14.269,
+"end": 14.812
+},
+{
+"text": "del",
+"start": 14.812,
+"end": 15.19
+},
+{
+"text": "Indo-Pacífico.",
+"start": 15.19,
+"end": 16.13
+},
+{
+"text": "Esconde",
+"start": 16.35,
+"end": 16.842
+},
+{
+"text": "el",
+"start": 16.842,
+"end": 16.891
+},
+{
+"text": "cuerpo",
+"start": 16.999,
+"end": 17.442
+},
+{
+"text": "y",
+"start": 17.442,
+"end": 17.511
+},
+{
+"text": "seis",
+"start": 17.511,
+"end": 17.787
+},
+{
+"text": "brazos",
+"start": 17.816,
+"end": 18.269
+},
+{
+"text": "dentro",
+"start": 18.269,
+"end": 18.712
+},
+{
+"text": "de",
+"start": 18.712,
+"end": 18.859
+},
+{
+"text": "la",
+"start": 18.859,
+"end": 18.889
+},
+{
+"text": "madriguera.",
+"start": 19.105,
+"end": 19.863
+},
+{
+"text": "Solo",
+"start": 19.971,
+"end": 20.217
+},
+{
+"text": "deja",
+"start": 20.217,
+"end": 20.522
+},
+{
+"text": "fuera",
+"start": 20.522,
+"end": 20.739
+},
+{
+"text": "dos.",
+"start": 21.261,
+"end": 21.477
+},
+{
+"text": "Los",
+"start": 21.697,
+"end": 22.138
+},
+{
+"text": "estira",
+"start": 22.377,
+"end": 22.579
+},
+{
+"text": "en",
+"start": 22.579,
+"end": 22.717
+},
+{
+"text": "direcciones",
+"start": 22.717,
+"end": 23.47
+},
+{
+"text": "opuestas",
+"start": 23.479,
+"end": 24.03
+},
+{
+"text": "y",
+"start": 24.03,
+"end": 24.049
+},
+{
+"text": "los",
+"start": 24.15,
+"end": 24.297
+},
+{
+"text": "hace",
+"start": 24.297,
+"end": 24.572
+},
+{
+"text": "ondular.",
+"start": 24.572,
+"end": 25.252
+},
+{
+"text": "Ahí",
+"start": 25.472,
+"end": 25.677
+},
+{
+"text": "está",
+"start": 25.677,
+"end": 25.946
+},
+{
+"text": "el",
+"start": 25.946,
+"end": 26.095
+},
+{
+"text": "truco.",
+"start": 26.095,
+"end": 26.579
+},
+{
+"text": "No",
+"start": 26.579,
+"end": 26.709
+},
+{
+"text": "copia",
+"start": 26.727,
+"end": 27.053
+},
+{
+"text": "solo",
+"start": 27.062,
+"end": 27.313
+},
+{
+"text": "el",
+"start": 27.378,
+"end": 27.481
+},
+{
+"text": "color:",
+"start": 27.481,
+"end": 27.909
+},
+{
+"text": "copia",
+"start": 28.467,
+"end": 28.69
+},
+{
+"text": "a",
+"start": 28.708,
+"end": 28.801
+},
+{
+"text": "la",
+"start": 28.801,
+"end": 28.801
+},
+{
+"text": "vez",
+"start": 28.801,
+"end": 29.22
+},
+{
+"text": "las",
+"start": 29.22,
+"end": 29.276
+},
+{
+"text": "bandas,",
+"start": 29.276,
+"end": 29.843
+},
+{
+"text": "la",
+"start": 29.843,
+"end": 29.899
+},
+{
+"text": "forma",
+"start": 29.982,
+"end": 30.345
+},
+{
+"text": "alargada",
+"start": 30.345,
+"end": 30.903
+},
+{
+"text": "y",
+"start": 30.922,
+"end": 30.978
+},
+{
+"text": "el",
+"start": 30.978,
+"end": 31.117
+},
+{
+"text": "movimiento.",
+"start": 31.117,
+"end": 32.047
+},
+{
+"text": "Desde",
+"start": 32.267,
+"end": 32.646
+},
+{
+"text": "fuera,",
+"start": 32.646,
+"end": 32.86
+},
+{
+"text": "parece",
+"start": 33.327,
+"end": 33.472
+},
+{
+"text": "un",
+"start": 33.472,
+"end": 33.618
+},
+{
+"text": "animal",
+"start": 33.618,
+"end": 34.065
+},
+{
+"text": "largo",
+"start": 34.065,
+"end": 34.445
+},
+{
+"text": "y",
+"start": 34.445,
+"end": 34.513
+},
+{
+"text": "venenoso",
+"start": 34.513,
+"end": 35.222
+},
+{
+"text": "que",
+"start": 35.397,
+"end": 35.592
+},
+{
+"text": "nadie",
+"start": 35.592,
+"end": 35.98
+},
+{
+"text": "quiere",
+"start": 35.98,
+"end": 36.369
+},
+{
+"text": "molestar.",
+"start": 36.369,
+"end": 37.147
+},
+{
+"text": "Los",
+"start": 37.367,
+"end": 37.585
+},
+{
+"text": "investigadores",
+"start": 37.585,
+"end": 38.606
+},
+{
+"text": "que",
+"start": 38.606,
+"end": 38.814
+},
+{
+"text": "lo",
+"start": 38.864,
+"end": 38.963
+},
+{
+"text": "describieron",
+"start": 38.963,
+"end": 39.786
+},
+{
+"text": "vieron",
+"start": 39.895,
+"end": 40.251
+},
+{
+"text": "algo",
+"start": 40.271,
+"end": 40.539
+},
+{
+"text": "más.",
+"start": 40.539,
+"end": 40.975
+},
+{
+"text": "Cuando",
+"start": 41.195,
+"end": 41.616
+},
+{
+"text": "unos",
+"start": 41.616,
+"end": 41.837
+},
+{
+"text": "peces",
+"start": 42.114,
+"end": 42.325
+},
+{
+"text": "damisela",
+"start": 42.325,
+"end": 43.024
+},
+{
+"text": "lo",
+"start": 43.024,
+"end": 43.101
+},
+{
+"text": "acosaban,",
+"start": 43.177,
+"end": 43.953
+},
+{
+"text": "adoptaba",
+"start": 43.953,
+"end": 44.594
+},
+{
+"text": "esta",
+"start": 44.594,
+"end": 44.91
+},
+{
+"text": "forma",
+"start": 44.91,
+"end": 45.303
+},
+{
+"text": "de",
+"start": 45.332,
+"end": 45.466
+},
+{
+"text": "serpiente",
+"start": 45.466,
+"end": 46.165
+},
+{
+"text": "marina,",
+"start": 46.165,
+"end": 46.653
+},
+{
+"text": "un",
+"start": 46.663,
+"end": 46.806
+},
+{
+"text": "depredador",
+"start": 46.806,
+"end": 47.601
+},
+{
+"text": "de",
+"start": 47.601,
+"end": 47.754
+},
+{
+"text": "esos",
+"start": 47.754,
+"end": 47.984
+},
+{
+"text": "peces.",
+"start": 48.224,
+"end": 48.463
+},
+{
+"text": "Y",
+"start": 48.683,
+"end": 48.944
+},
+{
+"text": "no",
+"start": 48.944,
+"end": 49.08
+},
+{
+"text": "es",
+"start": 49.091,
+"end": 49.237
+},
+{
+"text": "su",
+"start": 49.237,
+"end": 49.509
+},
+{
+"text": "único",
+"start": 49.509,
+"end": 49.77
+},
+{
+"text": "disfraz.",
+"start": 49.77,
+"end": 50.533
+},
+{
+"text": "También",
+"start": 50.533,
+"end": 51.066
+},
+{
+"text": "puede",
+"start": 51.066,
+"end": 51.452
+},
+{
+"text": "aplanarse",
+"start": 51.452,
+"end": 52.132
+},
+{
+"text": "como",
+"start": 52.132,
+"end": 52.372
+},
+{
+"text": "un",
+"start": 52.435,
+"end": 52.581
+},
+{
+"text": "lenguado,",
+"start": 52.581,
+"end": 53.187
+},
+{
+"text": "o",
+"start": 53.187,
+"end": 53.26
+},
+{
+"text": "abrir",
+"start": 53.26,
+"end": 53.344
+},
+{
+"text": "los",
+"start": 53.825,
+"end": 53.877
+},
+{
+"text": "brazos",
+"start": 53.877,
+"end": 54.337
+},
+{
+"text": "como",
+"start": 54.337,
+"end": 54.64
+},
+{
+"text": "un",
+"start": 54.64,
+"end": 54.786
+},
+{
+"text": "pez",
+"start": 54.786,
+"end": 55.006
+},
+{
+"text": "león.",
+"start": 55.006,
+"end": 55.34
+},
+{
+"text": "Un",
+"start": 55.56,
+"end": 55.713
+},
+{
+"text": "solo",
+"start": 55.942,
+"end": 56.018
+},
+{
+"text": "animal,",
+"start": 56.018,
+"end": 56.62
+},
+{
+"text": "varias",
+"start": 56.62,
+"end": 57.078
+},
+{
+"text": "imitaciones.",
+"start": 57.078,
+"end": 58.081
+},
+{
+"text": "Y",
+"start": 58.081,
+"end": 58.701
+},
+{
+"text": "parece",
+"start": 58.701,
+"end": 59.322
+},
+{
+"text": "elegir",
+"start": 59.322,
+"end": 59.465
+},
+{
+"text": "cuál",
+"start": 59.465,
+"end": 59.761
+},
+{
+"text": "usar",
+"start": 59.771,
+"end": 60.076
+},
+{
+"text": "según",
+"start": 60.076,
+"end": 60.468
+},
+{
+"text": "quién",
+"start": 60.468,
+"end": 60.793
+},
+{
+"text": "lo",
+"start": 60.793,
+"end": 60.926
+},
+{
+"text": "amenaza.",
+"start": 60.926,
+"end": 61.48
+}
+]

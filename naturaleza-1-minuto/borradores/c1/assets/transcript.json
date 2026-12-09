@@ -1,0 +1,932 @@
+[
+  {
+    "text": "¿Los",
+    "start": 0,
+    "end": 0.25,
+    "id": "w0"
+  },
+  {
+    "text": "murciélagos",
+    "start": 0.33,
+    "end": 0.97,
+    "id": "w1"
+  },
+  {
+    "text": "son",
+    "start": 0.97,
+    "end": 1.17,
+    "id": "w2"
+  },
+  {
+    "text": "ciegos?",
+    "start": 1.17,
+    "end": 1.79,
+    "id": "w3"
+  },
+  {
+    "text": "No,",
+    "start": 1.81,
+    "end": 2.12,
+    "id": "w4"
+  },
+  {
+    "text": "los",
+    "start": 2.15,
+    "end": 2.35,
+    "id": "w5"
+  },
+  {
+    "text": "murciélagos",
+    "start": 2.35,
+    "end": 3.18,
+    "id": "w6"
+  },
+  {
+    "text": "tienen",
+    "start": 3.18,
+    "end": 3.63,
+    "id": "w7"
+  },
+  {
+    "text": "ojos",
+    "start": 3.63,
+    "end": 3.86,
+    "id": "w8"
+  },
+  {
+    "text": "y",
+    "start": 3.94,
+    "end": 4,
+    "id": "w9"
+  },
+  {
+    "text": "pueden",
+    "start": 4,
+    "end": 4.45,
+    "id": "w10"
+  },
+  {
+    "text": "ver.",
+    "start": 4.45,
+    "end": 4.93,
+    "id": "w11"
+  },
+  {
+    "text": "La",
+    "start": 4.93,
+    "end": 5.24,
+    "id": "w12"
+  },
+  {
+    "text": "confusión",
+    "start": 5.24,
+    "end": 5.75,
+    "id": "w13"
+  },
+  {
+    "text": "viene",
+    "start": 5.75,
+    "end": 6.12,
+    "id": "w14"
+  },
+  {
+    "text": "de",
+    "start": 6.12,
+    "end": 6.26,
+    "id": "w15"
+  },
+  {
+    "text": "otra",
+    "start": 6.26,
+    "end": 6.55,
+    "id": "w16"
+  },
+  {
+    "text": "habilidad.",
+    "start": 6.55,
+    "end": 7.5,
+    "id": "w17"
+  },
+  {
+    "text": "Muchos",
+    "start": 7.5,
+    "end": 7.95,
+    "id": "w18"
+  },
+  {
+    "text": "cazan",
+    "start": 7.95,
+    "end": 8.32,
+    "id": "w19"
+  },
+  {
+    "text": "de",
+    "start": 8.32,
+    "end": 8.45,
+    "id": "w20"
+  },
+  {
+    "text": "noche",
+    "start": 8.48,
+    "end": 8.84,
+    "id": "w21"
+  },
+  {
+    "text": "usando",
+    "start": 8.84,
+    "end": 9.29,
+    "id": "w22"
+  },
+  {
+    "text": "la",
+    "start": 9.29,
+    "end": 9.42,
+    "id": "w23"
+  },
+  {
+    "text": "ecolocalización.",
+    "start": 9.47,
+    "end": 10.79,
+    "id": "w24"
+  },
+  {
+    "text": "Emiten",
+    "start": 10.79,
+    "end": 11.38,
+    "id": "w25"
+  },
+  {
+    "text": "sonidos",
+    "start": 11.38,
+    "end": 11.83,
+    "id": "w26"
+  },
+  {
+    "text": "muy",
+    "start": 11.83,
+    "end": 12.04,
+    "id": "w27"
+  },
+  {
+    "text": "agudos",
+    "start": 12.14,
+    "end": 12.52,
+    "id": "w28"
+  },
+  {
+    "text": "y",
+    "start": 12.52,
+    "end": 12.59,
+    "id": "w29"
+  },
+  {
+    "text": "escuchan",
+    "start": 12.59,
+    "end": 13.18,
+    "id": "w30"
+  },
+  {
+    "text": "el",
+    "start": 13.19,
+    "end": 13.3,
+    "id": "w31"
+  },
+  {
+    "text": "eco",
+    "start": 13.53,
+    "end": 13.58,
+    "id": "w32"
+  },
+  {
+    "text": "que",
+    "start": 13.58,
+    "end": 13.79,
+    "id": "w33"
+  },
+  {
+    "text": "rebota",
+    "start": 13.96,
+    "end": 14.26,
+    "id": "w34"
+  },
+  {
+    "text": "en",
+    "start": 14.38,
+    "end": 14.42,
+    "id": "w35"
+  },
+  {
+    "text": "los",
+    "start": 14.42,
+    "end": 14.65,
+    "id": "w36"
+  },
+  {
+    "text": "insectos",
+    "start": 14.65,
+    "end": 15.24,
+    "id": "w37"
+  },
+  {
+    "text": "y",
+    "start": 15.26,
+    "end": 15.32,
+    "id": "w38"
+  },
+  {
+    "text": "en",
+    "start": 15.33,
+    "end": 15.48,
+    "id": "w39"
+  },
+  {
+    "text": "los",
+    "start": 15.48,
+    "end": 15.68,
+    "id": "w40"
+  },
+  {
+    "text": "obstáculos.",
+    "start": 15.78,
+    "end": 16.86,
+    "id": "w41"
+  },
+  {
+    "text": "Pero",
+    "start": 16.86,
+    "end": 17.22,
+    "id": "w42"
+  },
+  {
+    "text": "el",
+    "start": 17.22,
+    "end": 17.32,
+    "id": "w43"
+  },
+  {
+    "text": "oído",
+    "start": 17.32,
+    "end": 17.62,
+    "id": "w44"
+  },
+  {
+    "text": "no",
+    "start": 17.62,
+    "end": 17.77,
+    "id": "w45"
+  },
+  {
+    "text": "sustituye",
+    "start": 17.77,
+    "end": 18.46,
+    "id": "w46"
+  },
+  {
+    "text": "a",
+    "start": 18.46,
+    "end": 18.53,
+    "id": "w47"
+  },
+  {
+    "text": "la",
+    "start": 18.53,
+    "end": 18.64,
+    "id": "w48"
+  },
+  {
+    "text": "vista,",
+    "start": 18.68,
+    "end": 19.14,
+    "id": "w49"
+  },
+  {
+    "text": "se",
+    "start": 19.14,
+    "end": 19.37,
+    "id": "w50"
+  },
+  {
+    "text": "complementan.",
+    "start": 19.37,
+    "end": 20.58,
+    "id": "w51"
+  },
+  {
+    "text": "El",
+    "start": 20.58,
+    "end": 20.94,
+    "id": "w52"
+  },
+  {
+    "text": "eco",
+    "start": 20.94,
+    "end": 21.02,
+    "id": "w53"
+  },
+  {
+    "text": "da",
+    "start": 21.02,
+    "end": 21.27,
+    "id": "w54"
+  },
+  {
+    "text": "detalle",
+    "start": 21.27,
+    "end": 21.71,
+    "id": "w55"
+  },
+  {
+    "text": "a",
+    "start": 21.71,
+    "end": 21.79,
+    "id": "w56"
+  },
+  {
+    "text": "corta",
+    "start": 21.79,
+    "end": 22.17,
+    "id": "w57"
+  },
+  {
+    "text": "distancia,",
+    "start": 22.17,
+    "end": 23.02,
+    "id": "w58"
+  },
+  {
+    "text": "dónde",
+    "start": 23.09,
+    "end": 23.35,
+    "id": "w59"
+  },
+  {
+    "text": "está",
+    "start": 23.52,
+    "end": 23.72,
+    "id": "w60"
+  },
+  {
+    "text": "exactamente",
+    "start": 23.72,
+    "end": 24.59,
+    "id": "w61"
+  },
+  {
+    "text": "la",
+    "start": 24.59,
+    "end": 24.74,
+    "id": "w62"
+  },
+  {
+    "text": "polilla",
+    "start": 24.74,
+    "end": 25.24,
+    "id": "w63"
+  },
+  {
+    "text": "y",
+    "start": 25.34,
+    "end": 25.35,
+    "id": "w64"
+  },
+  {
+    "text": "hacia",
+    "start": 25.36,
+    "end": 25.75,
+    "id": "w65"
+  },
+  {
+    "text": "dónde",
+    "start": 25.75,
+    "end": 25.87,
+    "id": "w66"
+  },
+  {
+    "text": "va.",
+    "start": 26.2,
+    "end": 26.68,
+    "id": "w67"
+  },
+  {
+    "text": "La",
+    "start": 26.68,
+    "end": 26.82,
+    "id": "w68"
+  },
+  {
+    "text": "vista",
+    "start": 27.01,
+    "end": 27.18,
+    "id": "w69"
+  },
+  {
+    "text": "ayuda",
+    "start": 27.18,
+    "end": 27.54,
+    "id": "w70"
+  },
+  {
+    "text": "a",
+    "start": 27.54,
+    "end": 27.61,
+    "id": "w71"
+  },
+  {
+    "text": "orientarse",
+    "start": 27.61,
+    "end": 28.3,
+    "id": "w72"
+  },
+  {
+    "text": "más",
+    "start": 28.32,
+    "end": 28.53,
+    "id": "w73"
+  },
+  {
+    "text": "lejos,",
+    "start": 28.53,
+    "end": 29.02,
+    "id": "w74"
+  },
+  {
+    "text": "con",
+    "start": 29.02,
+    "end": 29.08,
+    "id": "w75"
+  },
+  {
+    "text": "referencias",
+    "start": 29.26,
+    "end": 30.02,
+    "id": "w76"
+  },
+  {
+    "text": "grandes,",
+    "start": 30.02,
+    "end": 30.72,
+    "id": "w77"
+  },
+  {
+    "text": "como",
+    "start": 30.72,
+    "end": 30.98,
+    "id": "w78"
+  },
+  {
+    "text": "el",
+    "start": 31.08,
+    "end": 31.24,
+    "id": "w79"
+  },
+  {
+    "text": "horizonte",
+    "start": 31.24,
+    "end": 32.03,
+    "id": "w80"
+  },
+  {
+    "text": "o",
+    "start": 32.03,
+    "end": 32.11,
+    "id": "w81"
+  },
+  {
+    "text": "el",
+    "start": 32.11,
+    "end": 32.32,
+    "id": "w82"
+  },
+  {
+    "text": "borde",
+    "start": 32.32,
+    "end": 32.6,
+    "id": "w83"
+  },
+  {
+    "text": "del",
+    "start": 32.6,
+    "end": 32.76,
+    "id": "w84"
+  },
+  {
+    "text": "bosque.",
+    "start": 32.77,
+    "end": 33.3,
+    "id": "w85"
+  },
+  {
+    "text": "Yno",
+    "start": 33.3,
+    "end": 33.89,
+    "id": "w86"
+  },
+  {
+    "text": "todos",
+    "start": 33.89,
+    "end": 33.91,
+    "id": "w87"
+  },
+  {
+    "text": "los",
+    "start": 33.91,
+    "end": 34.14,
+    "id": "w88"
+  },
+  {
+    "text": "murciélagos",
+    "start": 34.14,
+    "end": 34.97,
+    "id": "w89"
+  },
+  {
+    "text": "funcionan",
+    "start": 34.97,
+    "end": 35.67,
+    "id": "w90"
+  },
+  {
+    "text": "igual.",
+    "start": 35.71,
+    "end": 36.38,
+    "id": "w91"
+  },
+  {
+    "text": "Muchos",
+    "start": 36.76,
+    "end": 36.81,
+    "id": "w92"
+  },
+  {
+    "text": "zorros",
+    "start": 37.02,
+    "end": 37.22,
+    "id": "w93"
+  },
+  {
+    "text": "voladores,",
+    "start": 37.25,
+    "end": 38.01,
+    "id": "w94"
+  },
+  {
+    "text": "grandes",
+    "start": 38.01,
+    "end": 38.51,
+    "id": "w95"
+  },
+  {
+    "text": "murciélagos",
+    "start": 38.51,
+    "end": 39.17,
+    "id": "w96"
+  },
+  {
+    "text": "que",
+    "start": 39.34,
+    "end": 39.48,
+    "id": "w97"
+  },
+  {
+    "text": "comen",
+    "start": 39.52,
+    "end": 39.85,
+    "id": "w98"
+  },
+  {
+    "text": "fruta,",
+    "start": 39.85,
+    "end": 40.34,
+    "id": "w99"
+  },
+  {
+    "text": "no",
+    "start": 40.34,
+    "end": 40.48,
+    "id": "w100"
+  },
+  {
+    "text": "ecolocalizan.",
+    "start": 40.48,
+    "end": 41.68,
+    "id": "w101"
+  },
+  {
+    "text": "Se",
+    "start": 41.68,
+    "end": 42.16,
+    "id": "w102"
+  },
+  {
+    "text": "orientan",
+    "start": 42.16,
+    "end": 42.45,
+    "id": "w103"
+  },
+  {
+    "text": "sobre",
+    "start": 42.49,
+    "end": 42.82,
+    "id": "w104"
+  },
+  {
+    "text": "todo",
+    "start": 42.92,
+    "end": 43.13,
+    "id": "w105"
+  },
+  {
+    "text": "con",
+    "start": 43.17,
+    "end": 43.38,
+    "id": "w106"
+  },
+  {
+    "text": "la",
+    "start": 43.38,
+    "end": 43.53,
+    "id": "w107"
+  },
+  {
+    "text": "vista",
+    "start": 43.53,
+    "end": 43.92,
+    "id": "w108"
+  },
+  {
+    "text": "y",
+    "start": 43.92,
+    "end": 43.99,
+    "id": "w109"
+  },
+  {
+    "text": "el",
+    "start": 43.99,
+    "end": 44.08,
+    "id": "w110"
+  },
+  {
+    "text": "olfato.",
+    "start": 44.29,
+    "end": 44.88,
+    "id": "w111"
+  },
+  {
+    "text": "El",
+    "start": 44.88,
+    "end": 45.22,
+    "id": "w112"
+  },
+  {
+    "text": "murciélago",
+    "start": 45.22,
+    "end": 45.76,
+    "id": "w113"
+  },
+  {
+    "text": "egipcio",
+    "start": 45.76,
+    "end": 46.25,
+    "id": "w114"
+  },
+  {
+    "text": "de",
+    "start": 46.25,
+    "end": 46.39,
+    "id": "w115"
+  },
+  {
+    "text": "la",
+    "start": 46.39,
+    "end": 46.53,
+    "id": "w116"
+  },
+  {
+    "text": "fruta,",
+    "start": 46.53,
+    "end": 47.01,
+    "id": "w117"
+  },
+  {
+    "text": "en",
+    "start": 47.01,
+    "end": 47.14,
+    "id": "w118"
+  },
+  {
+    "text": "cambio,",
+    "start": 47.37,
+    "end": 47.63,
+    "id": "w119"
+  },
+  {
+    "text": "hace",
+    "start": 47.8,
+    "end": 48.01,
+    "id": "w120"
+  },
+  {
+    "text": "las",
+    "start": 48.01,
+    "end": 48.12,
+    "id": "w121"
+  },
+  {
+    "text": "dos",
+    "start": 48.22,
+    "end": 48.42,
+    "id": "w122"
+  },
+  {
+    "text": "cosas.",
+    "start": 48.43,
+    "end": 49.08,
+    "id": "w123"
+  },
+  {
+    "text": "Mira",
+    "start": 49.08,
+    "end": 49.397,
+    "id": "w124"
+  },
+  {
+    "text": "y",
+    "start": 49.397,
+    "end": 49.713,
+    "id": "w125"
+  },
+  {
+    "text": "además",
+    "start": 49.713,
+    "end": 50.03,
+    "id": "w126"
+  },
+  {
+    "text": "chasquea",
+    "start": 50.03,
+    "end": 50.52,
+    "id": "w127"
+  },
+  {
+    "text": "la",
+    "start": 50.52,
+    "end": 50.67,
+    "id": "w128"
+  },
+  {
+    "text": "lengua",
+    "start": 50.67,
+    "end": 51.12,
+    "id": "w129"
+  },
+  {
+    "text": "para",
+    "start": 51.12,
+    "end": 51.44,
+    "id": "w130"
+  },
+  {
+    "text": "producir",
+    "start": 51.44,
+    "end": 52.05,
+    "id": "w131"
+  },
+  {
+    "text": "su",
+    "start": 52.05,
+    "end": 52.1,
+    "id": "w132"
+  },
+  {
+    "text": "propio",
+    "start": 52.28,
+    "end": 52.61,
+    "id": "w133"
+  },
+  {
+    "text": "eco.",
+    "start": 52.7,
+    "end": 53.2,
+    "id": "w134"
+  },
+  {
+    "text": "Así",
+    "start": 53.2,
+    "end": 53.53,
+    "id": "w135"
+  },
+  {
+    "text": "que",
+    "start": 53.53,
+    "end": 53.78,
+    "id": "w136"
+  },
+  {
+    "text": "ciegos",
+    "start": 53.78,
+    "end": 54.36,
+    "id": "w137"
+  },
+  {
+    "text": "no.",
+    "start": 54.36,
+    "end": 54.87,
+    "id": "w138"
+  },
+  {
+    "text": "Algunas",
+    "start": 55.63,
+    "end": 55.82,
+    "id": "w139"
+  },
+  {
+    "text": "especies",
+    "start": 55.82,
+    "end": 56.42,
+    "id": "w140"
+  },
+  {
+    "text": "incluso",
+    "start": 56.42,
+    "end": 56.95,
+    "id": "w141"
+  },
+  {
+    "text": "tienen",
+    "start": 56.95,
+    "end": 57.21,
+    "id": "w142"
+  },
+  {
+    "text": "células",
+    "start": 57.45,
+    "end": 57.93,
+    "id": "w143"
+  },
+  {
+    "text": "en",
+    "start": 57.93,
+    "end": 58.08,
+    "id": "w144"
+  },
+  {
+    "text": "los",
+    "start": 58.08,
+    "end": 58.2,
+    "id": "w145"
+  },
+  {
+    "text": "ojos",
+    "start": 58.3,
+    "end": 58.64,
+    "id": "w146"
+  },
+  {
+    "text": "para",
+    "start": 58.64,
+    "end": 58.91,
+    "id": "w147"
+  },
+  {
+    "text": "distinguir",
+    "start": 58.91,
+    "end": 59.58,
+    "id": "w148"
+  },
+  {
+    "text": "ciertos",
+    "start": 59.58,
+    "end": 60.03,
+    "id": "w149"
+  },
+  {
+    "text": "colores",
+    "start": 60.05,
+    "end": 60.54,
+    "id": "w150"
+  },
+  {
+    "text": "y",
+    "start": 60.56,
+    "end": 60.62,
+    "id": "w151"
+  },
+  {
+    "text": "hasta",
+    "start": 60.62,
+    "end": 61.03,
+    "id": "w152"
+  },
+  {
+    "text": "luz",
+    "start": 61.03,
+    "end": 61.28,
+    "id": "w153"
+  },
+  {
+    "text": "ultravioleta.",
+    "start": 61.28,
+    "end": 62.51,
+    "id": "w154"
+  }
+]

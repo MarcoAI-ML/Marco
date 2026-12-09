@@ -1,0 +1,782 @@
+[
+{
+"text": "¿Los",
+"start": 0.3,
+"end": 0.539
+},
+{
+"text": "murciélagos",
+"start": 0.615,
+"end": 1.227
+},
+{
+"text": "son",
+"start": 1.227,
+"end": 1.418
+},
+{
+"text": "ciegos?",
+"start": 1.418,
+"end": 2.011
+},
+{
+"text": "No.",
+"start": 2.03,
+"end": 2.326
+},
+{
+"text": "Los",
+"start": 2.355,
+"end": 2.546
+},
+{
+"text": "murciélagos",
+"start": 2.546,
+"end": 3.339
+},
+{
+"text": "tienen",
+"start": 3.339,
+"end": 3.769
+},
+{
+"text": "ojos,",
+"start": 3.769,
+"end": 3.989
+},
+{
+"text": "y",
+"start": 4.066,
+"end": 4.123
+},
+{
+"text": "pueden",
+"start": 4.123,
+"end": 4.553
+},
+{
+"text": "ver.",
+"start": 4.553,
+"end": 5.012
+},
+{
+"text": "La",
+"start": 5.232,
+"end": 5.542
+},
+{
+"text": "confusión",
+"start": 5.542,
+"end": 6.052
+},
+{
+"text": "viene",
+"start": 6.052,
+"end": 6.421
+},
+{
+"text": "de",
+"start": 6.421,
+"end": 6.561
+},
+{
+"text": "otra",
+"start": 6.561,
+"end": 6.851
+},
+{
+"text": "habilidad.",
+"start": 6.851,
+"end": 7.801
+},
+{
+"text": "Muchos",
+"start": 7.801,
+"end": 8.25
+},
+{
+"text": "cazan",
+"start": 8.25,
+"end": 8.62
+},
+{
+"text": "de",
+"start": 8.62,
+"end": 8.75
+},
+{
+"text": "noche",
+"start": 8.78,
+"end": 9.14
+},
+{
+"text": "usando",
+"start": 9.14,
+"end": 9.59
+},
+{
+"text": "la",
+"start": 9.59,
+"end": 9.72
+},
+{
+"text": "ecolocalización.",
+"start": 9.77,
+"end": 11.089
+},
+{
+"text": "Emiten",
+"start": 11.309,
+"end": 11.864
+},
+{
+"text": "sonidos",
+"start": 11.864,
+"end": 12.287
+},
+{
+"text": "muy",
+"start": 12.287,
+"end": 12.484
+},
+{
+"text": "agudos",
+"start": 12.578,
+"end": 12.935
+},
+{
+"text": "y",
+"start": 12.935,
+"end": 13.001
+},
+{
+"text": "escuchan",
+"start": 13.001,
+"end": 13.556
+},
+{
+"text": "el",
+"start": 13.565,
+"end": 13.668
+},
+{
+"text": "eco",
+"start": 13.885,
+"end": 13.932
+},
+{
+"text": "que",
+"start": 13.932,
+"end": 14.129
+},
+{
+"text": "rebota",
+"start": 14.289,
+"end": 14.571
+},
+{
+"text": "en",
+"start": 14.684,
+"end": 14.721
+},
+{
+"text": "los",
+"start": 14.721,
+"end": 14.938
+},
+{
+"text": "insectos",
+"start": 14.938,
+"end": 15.492
+},
+{
+"text": "y",
+"start": 15.511,
+"end": 15.567
+},
+{
+"text": "en",
+"start": 15.577,
+"end": 15.718
+},
+{
+"text": "los",
+"start": 15.718,
+"end": 15.906
+},
+{
+"text": "obstáculos.",
+"start": 16.0,
+"end": 17.015
+},
+{
+"text": "Pero",
+"start": 17.235,
+"end": 17.571
+},
+{
+"text": "el",
+"start": 17.571,
+"end": 17.664
+},
+{
+"text": "oído",
+"start": 17.664,
+"end": 17.943
+},
+{
+"text": "no",
+"start": 17.943,
+"end": 18.083
+},
+{
+"text": "sustituye",
+"start": 18.083,
+"end": 18.726
+},
+{
+"text": "a",
+"start": 18.726,
+"end": 18.791
+},
+{
+"text": "la",
+"start": 18.791,
+"end": 18.894
+},
+{
+"text": "vista.",
+"start": 18.931,
+"end": 19.36
+},
+{
+"text": "Se",
+"start": 19.36,
+"end": 19.574
+},
+{
+"text": "complementan.",
+"start": 19.574,
+"end": 20.702
+},
+{
+"text": "El",
+"start": 20.922,
+"end": 21.267
+},
+{
+"text": "eco",
+"start": 21.267,
+"end": 21.344
+},
+{
+"text": "da",
+"start": 21.344,
+"end": 21.584
+},
+{
+"text": "detalle",
+"start": 21.584,
+"end": 22.006
+},
+{
+"text": "a",
+"start": 22.006,
+"end": 22.082
+},
+{
+"text": "corta",
+"start": 22.082,
+"end": 22.447
+},
+{
+"text": "distancia:",
+"start": 22.447,
+"end": 23.262
+},
+{
+"text": "dónde",
+"start": 23.329,
+"end": 23.578
+},
+{
+"text": "está",
+"start": 23.742,
+"end": 23.933
+},
+{
+"text": "exactamente",
+"start": 23.933,
+"end": 24.768
+},
+{
+"text": "la",
+"start": 24.768,
+"end": 24.912
+},
+{
+"text": "polilla,",
+"start": 24.912,
+"end": 25.391
+},
+{
+"text": "y",
+"start": 25.487,
+"end": 25.497
+},
+{
+"text": "hacia",
+"start": 25.506,
+"end": 25.88
+},
+{
+"text": "dónde",
+"start": 25.88,
+"end": 25.995
+},
+{
+"text": "va.",
+"start": 26.312,
+"end": 26.772
+},
+{
+"text": "La",
+"start": 26.992,
+"end": 27.126
+},
+{
+"text": "vista",
+"start": 27.307,
+"end": 27.47
+},
+{
+"text": "ayuda",
+"start": 27.47,
+"end": 27.813
+},
+{
+"text": "a",
+"start": 27.813,
+"end": 27.88
+},
+{
+"text": "orientarse",
+"start": 27.88,
+"end": 28.539
+},
+{
+"text": "más",
+"start": 28.558,
+"end": 28.759
+},
+{
+"text": "lejos,",
+"start": 28.759,
+"end": 29.227
+},
+{
+"text": "con",
+"start": 29.227,
+"end": 29.284
+},
+{
+"text": "referencias",
+"start": 29.456,
+"end": 30.182
+},
+{
+"text": "grandes,",
+"start": 30.182,
+"end": 30.851
+},
+{
+"text": "como",
+"start": 30.851,
+"end": 31.099
+},
+{
+"text": "el",
+"start": 31.195,
+"end": 31.347
+},
+{
+"text": "horizonte",
+"start": 31.347,
+"end": 32.102
+},
+{
+"text": "o",
+"start": 32.102,
+"end": 32.178
+},
+{
+"text": "el",
+"start": 32.178,
+"end": 32.379
+},
+{
+"text": "borde",
+"start": 32.379,
+"end": 32.646
+},
+{
+"text": "del",
+"start": 32.646,
+"end": 32.799
+},
+{
+"text": "bosque.",
+"start": 32.809,
+"end": 33.315
+},
+{
+"text": "Y",
+"start": 33.535,
+"end": 33.723
+},
+{
+"text": "no",
+"start": 33.723,
+"end": 34.098
+},
+{
+"text": "todos",
+"start": 34.098,
+"end": 34.117
+},
+{
+"text": "los",
+"start": 34.117,
+"end": 34.336
+},
+{
+"text": "murciélagos",
+"start": 34.336,
+"end": 35.127
+},
+{
+"text": "funcionan",
+"start": 35.127,
+"end": 35.795
+},
+{
+"text": "igual.",
+"start": 35.833,
+"end": 36.472
+},
+{
+"text": "Muchos",
+"start": 36.692,
+"end": 36.743
+},
+{
+"text": "zorros",
+"start": 36.957,
+"end": 37.161
+},
+{
+"text": "voladores,",
+"start": 37.191,
+"end": 37.966
+},
+{
+"text": "grandes",
+"start": 37.966,
+"end": 38.476
+},
+{
+"text": "murciélagos",
+"start": 38.476,
+"end": 39.148
+},
+{
+"text": "que",
+"start": 39.322,
+"end": 39.464
+},
+{
+"text": "comen",
+"start": 39.505,
+"end": 39.841
+},
+{
+"text": "fruta,",
+"start": 39.841,
+"end": 40.341
+},
+{
+"text": "no",
+"start": 40.341,
+"end": 40.483
+},
+{
+"text": "ecolocalizan.",
+"start": 40.483,
+"end": 41.707
+},
+{
+"text": "Se",
+"start": 41.707,
+"end": 42.196
+},
+{
+"text": "orientan",
+"start": 42.196,
+"end": 42.491
+},
+{
+"text": "sobre",
+"start": 42.532,
+"end": 42.868
+},
+{
+"text": "todo",
+"start": 42.97,
+"end": 43.184
+},
+{
+"text": "con",
+"start": 43.225,
+"end": 43.439
+},
+{
+"text": "la",
+"start": 43.439,
+"end": 43.592
+},
+{
+"text": "vista",
+"start": 43.592,
+"end": 43.99
+},
+{
+"text": "y",
+"start": 43.99,
+"end": 44.061
+},
+{
+"text": "el",
+"start": 44.061,
+"end": 44.153
+},
+{
+"text": "olfato.",
+"start": 44.367,
+"end": 44.968
+},
+{
+"text": "El",
+"start": 45.188,
+"end": 45.519
+},
+{
+"text": "murciélago",
+"start": 45.519,
+"end": 46.045
+},
+{
+"text": "egipcio",
+"start": 46.045,
+"end": 46.523
+},
+{
+"text": "de",
+"start": 46.523,
+"end": 46.659
+},
+{
+"text": "la",
+"start": 46.659,
+"end": 46.796
+},
+{
+"text": "fruta,",
+"start": 46.796,
+"end": 47.263
+},
+{
+"text": "en",
+"start": 47.263,
+"end": 47.39
+},
+{
+"text": "cambio,",
+"start": 47.614,
+"end": 47.867
+},
+{
+"text": "hace",
+"start": 48.033,
+"end": 48.237
+},
+{
+"text": "las",
+"start": 48.237,
+"end": 48.345
+},
+{
+"text": "dos",
+"start": 48.442,
+"end": 48.637
+},
+{
+"text": "cosas.",
+"start": 48.647,
+"end": 49.28
+},
+{
+"text": "Mira,",
+"start": 49.28,
+"end": 49.589
+},
+{
+"text": "y",
+"start": 49.589,
+"end": 49.897
+},
+{
+"text": "además",
+"start": 49.897,
+"end": 50.206
+},
+{
+"text": "chasquea",
+"start": 50.206,
+"end": 50.683
+},
+{
+"text": "la",
+"start": 50.683,
+"end": 50.829
+},
+{
+"text": "lengua",
+"start": 50.829,
+"end": 51.267
+},
+{
+"text": "para",
+"start": 51.267,
+"end": 51.579
+},
+{
+"text": "producir",
+"start": 51.579,
+"end": 52.174
+},
+{
+"text": "su",
+"start": 52.174,
+"end": 52.222
+},
+{
+"text": "propio",
+"start": 52.398,
+"end": 52.719
+},
+{
+"text": "eco.",
+"start": 52.807,
+"end": 53.294
+},
+{
+"text": "Así",
+"start": 53.514,
+"end": 53.818
+},
+{
+"text": "que",
+"start": 53.818,
+"end": 54.049
+},
+{
+"text": "ciegos,",
+"start": 54.049,
+"end": 54.583
+},
+{
+"text": "no.",
+"start": 54.583,
+"end": 55.053
+},
+{
+"text": "Algunas",
+"start": 55.273,
+"end": 55.469
+},
+{
+"text": "especies",
+"start": 55.469,
+"end": 56.089
+},
+{
+"text": "incluso",
+"start": 56.089,
+"end": 56.637
+},
+{
+"text": "tienen",
+"start": 56.637,
+"end": 56.905
+},
+{
+"text": "células",
+"start": 57.153,
+"end": 57.649
+},
+{
+"text": "en",
+"start": 57.649,
+"end": 57.804
+},
+{
+"text": "los",
+"start": 57.804,
+"end": 57.928
+},
+{
+"text": "ojos",
+"start": 58.031,
+"end": 58.382
+},
+{
+"text": "para",
+"start": 58.382,
+"end": 58.661
+},
+{
+"text": "distinguir",
+"start": 58.661,
+"end": 59.353
+},
+{
+"text": "ciertos",
+"start": 59.353,
+"end": 59.818
+},
+{
+"text": "colores,",
+"start": 59.839,
+"end": 60.345
+},
+{
+"text": "y",
+"start": 60.366,
+"end": 60.428
+},
+{
+"text": "hasta",
+"start": 60.428,
+"end": 60.851
+},
+{
+"text": "luz",
+"start": 60.851,
+"end": 61.109
+},
+{
+"text": "ultravioleta.",
+"start": 61.109,
+"end": 62.38
+}
+]

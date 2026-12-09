@@ -1,0 +1,68 @@
+[
+ {
+  "i": 0,
+  "texto": "¿Los murciélagos son ciegos? No. Los murciélagos tienen ojos, y pueden ver.",
+  "start": 0.3,
+  "end": 5.012
+ },
+ {
+  "i": 1,
+  "texto": "La confusión viene de otra habilidad. Muchos cazan de noche usando la ecolocalización.",
+  "start": 5.232,
+  "end": 11.089
+ },
+ {
+  "i": 2,
+  "texto": "Emiten sonidos muy agudos y escuchan el eco que rebota en los insectos y en los obstáculos.",
+  "start": 11.309,
+  "end": 17.015
+ },
+ {
+  "i": 3,
+  "texto": "Pero el oído no sustituye a la vista. Se complementan.",
+  "start": 17.235,
+  "end": 20.702
+ },
+ {
+  "i": 4,
+  "texto": "El eco da detalle a corta distancia: dónde está exactamente la polilla, y hacia dónde va.",
+  "start": 20.922,
+  "end": 26.772
+ },
+ {
+  "i": 5,
+  "texto": "La vista ayuda a orientarse más lejos, con referencias grandes, como el horizonte o el borde del bosque.",
+  "start": 26.992,
+  "end": 33.315
+ },
+ {
+  "i": 6,
+  "texto": "Y no todos los murciélagos funcionan igual.",
+  "start": 33.535,
+  "end": 36.472
+ },
+ {
+  "i": 7,
+  "texto": "Muchos zorros voladores, grandes murciélagos que comen fruta, no ecolocalizan. Se orientan sobre todo con la vista y el olfato.",
+  "start": 36.692,
+  "end": 44.968
+ },
+ {
+  "i": 8,
+  "texto": "El murciélago egipcio de la fruta, en cambio, hace las dos cosas. Mira, y además chasquea la lengua para producir su propio eco.",
+  "start": 45.188,
+  "end": 53.294
+ },
+ {
+  "i": 9,
+  "texto": "Así que ciegos, no.",
+  "start": 53.514,
+  "end": 55.053
+ },
+ {
+  "i": 10,
+  "texto": "Algunas especies incluso tienen células en los ojos para distinguir ciertos colores, y hasta luz ultravioleta.",
+  "start": 55.273,
+  "end": 62.38
+ }
+]

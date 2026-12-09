@@ -1,0 +1,3810 @@
+[hyperframes] check: the report is saved to /home/user/Marco/naturaleza-1-minuto/borradores/a1/.hyperframes/artifacts/checks/5c320fce-65f1-45bc-80c7-933773a96482.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 128/512
+[hyperframes] check: craft 256/512
+[hyperframes] check: still running the overlap pass (0 s in this step)
+[hyperframes] check: craft 384/512
+[hyperframes] check: craft 512/512
+[hyperframes] check: overlap 6/22
+[hyperframes] check: overlap 12/22
+[hyperframes] check: overlap 18/22
+[hyperframes] check: overlap 22/22
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 17,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 15 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/escena.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s0_2\" for color between 1.51s and 1.51s.",
+        "selector": "#s0_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s3_1\" for color between 4.63s and 4.65s.",
+        "selector": "#s3_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s12_1\" for color between 16.89s and 16.92s.",
+        "selector": "#s12_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s12_3\" for color between 17.51s and 17.52s.",
+        "selector": "#s12_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s13_3\" for color between 18.89s and 18.94s.",
+        "selector": "#s13_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s17_2\" for color between 24.05s and 24.11s.",
+        "selector": "#s17_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s21_2\" for color between 28.80s and 28.88s.",
+        "selector": "#s21_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s21_4\" for color between 29.28s and 29.30s.",
+        "selector": "#s21_4",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s23_0\" for color between 29.90s and 29.92s.",
+        "selector": "#s23_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s23_3\" for color between 30.98s and 31.00s.",
+        "selector": "#s23_3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s26_4\" for color between 34.51s and 34.52s.",
+        "selector": "#s26_4",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s33_1\" for color between 43.10s and 43.10s.",
+        "selector": "#s33_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s42_0\" for color between 53.26s and 53.27s.",
+        "selector": "#s42_0",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s42_2\" for color between 53.88s and 53.91s.",
+        "selector": "#s42_2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s44_1\" for color between 56.02s and 56.02s.",
+        "selector": "#s44_1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 49 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/compositions/subs.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 66,
+    "findings": [
+      {
+        "selector": "#titi",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 215.41,
+          "y": 241,
+          "width": 649.18,
+          "height": 204.83
+        },
+        "time": 3.554,
+        "rect": {
+          "left": 215.41,
+          "top": 241,
+          "right": 864.59,
+          "bottom": 445.83,
+          "width": 649.18,
+          "height": 204.83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "¿SERPIENTE…O NO?",
+        "message": "<div> \"¿SERPIENTE…O NO?\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "selector": "div.marca",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 44,
+          "y": 96,
+          "width": 459.42,
+          "height": 31
+        },
+        "time": 3.554,
+        "rect": {
+          "left": 44,
+          "top": 96,
+          "right": 503.42,
+          "bottom": 127,
+          "width": 459.42,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "BORRADOR · VOZ PROVISIONAL",
+        "message": "<div> \"BORRADOR · VOZ PROVISIONAL\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.554,
+        "lastSeen": 60.426,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          3.554,
+          10.663,
+          17.772,
+          24.881,
+          31.99,
+          39.099,
+          46.208,
+          53.317,
+          60.426
+        ]
+      },
+      {
+        "selector": "#s2i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 389.23,
+          "y": 1178,
+          "width": 241.52,
+          "height": 75
+        },
+        "time": 3.554,
+        "rect": {
+          "left": 389.23,
+          "top": 1178,
+          "right": 630.75,
+          "bottom": 1253,
+          "width": 241.52,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "la arena",
+        "message": "<div> \"la arena\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "selector": "#r0",
+        "dataAttributes": {
+          "data-start": "9.738",
+          "data-duration": "2.236",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 268.67,
+          "y": 244,
+          "width": 542.66,
+          "height": 54
+        },
+        "time": 10.663,
+        "rect": {
+          "left": 268.67,
+          "top": 244,
+          "right": 811.33,
+          "bottom": 298,
+          "width": 542.66,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Sin escamas · sin cabeza",
+        "message": "<div> \"Sin escamas · sin cabeza\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "selector": "#s8i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 168.19,
+          "y": 1178,
+          "width": 683.62,
+          "height": 75
+        },
+        "time": 10.663,
+        "rect": {
+          "left": 168.19,
+          "top": 1178,
+          "right": 851.81,
+          "bottom": 1253,
+          "width": 683.62,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Y no se le ve la cabeza",
+        "message": "<div> \"Y no se le ve la cabeza\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "selector": "#s18i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 257.28,
+          "y": 1178,
+          "width": 505.42,
+          "height": 75
+        },
+        "time": 24.881,
+        "rect": {
+          "left": 257.28,
+          "top": 1178,
+          "right": 762.7,
+          "bottom": 1253,
+          "width": 505.42,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "los hace ondular",
+        "message": "<div> \"los hace ondular\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.881,
+        "lastSeen": 24.881,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.881
+        ]
+      },
+      {
+        "selector": "#r4",
+        "dataAttributes": {
+          "data-start": "31.117",
+          "data-duration": "6.030",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 153.45,
+          "y": 244,
+          "width": 773.1,
+          "height": 54
+        },
+        "time": 31.99,
+        "rect": {
+          "left": 153.45,
+          "top": 244,
+          "right": 926.55,
+          "bottom": 298,
+          "width": 773.1,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Bandas ✓ · Forma ✓ · Movimiento ✓",
+        "message": "<div> \"Bandas ✓ · Forma ✓ · Movimiento ✓\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.99,
+        "lastSeen": 31.99,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.99
+        ]
+      },
+      {
+        "selector": "#s24i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 328.17,
+          "y": 1178,
+          "width": 363.64,
+          "height": 75
+        },
+        "time": 31.99,
+        "rect": {
+          "left": 328.17,
+          "top": 1178,
+          "right": 691.81,
+          "bottom": 1253,
+          "width": 363.64,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "movimiento",
+        "message": "<div> \"movimiento\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.99,
+        "lastSeen": 31.99,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.99
+        ]
+      },
+      {
+        "selector": "#r5",
+        "dataAttributes": {
+          "data-start": "37.367",
+          "data-duration": "11.096",
+          "data-track-index": "6"
+        },
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 227.64,
+          "y": 244,
+          "width": 624.72,
+          "height": 49
+        },
+        "time": 39.099,
+        "rect": {
+          "left": 227.64,
+          "top": 244,
+          "right": 852.36,
+          "bottom": 293,
+          "width": 624.72,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Norman, Finn y Tregenza (2001)",
+        "message": "<div> \"Norman, Finn y Tregenza (2001)\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.099,
+        "lastSeen": 46.208,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          39.099,
+          46.208
+        ]
+      },
+      {
+        "selector": "#s30i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 176.25,
+          "y": 1178,
+          "width": 667.5,
+          "height": 75
+        },
+        "time": 39.099,
+        "rect": {
+          "left": 176.25,
+          "top": 1178,
+          "right": 843.75,
+          "bottom": 1253,
+          "width": 667.5,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "lo describieron vieron",
+        "message": "<div> \"lo describieron vieron\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.099,
+        "lastSeen": 39.099,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.099
+        ]
+      },
+      {
+        "selector": "#s35i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 249.89,
+          "y": 1178,
+          "width": 520.22,
+          "height": 75
+        },
+        "time": 46.208,
+        "rect": {
+          "left": 249.89,
+          "top": 1178,
+          "right": 770.11,
+          "bottom": 1253,
+          "width": 520.22,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "serpiente marina",
+        "message": "<div> \"serpiente marina\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.208,
+        "lastSeen": 46.208,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.208
+        ]
+      },
+      {
+        "selector": "#p6c > svg:nth-of-type(1) > text:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 748.63,
+          "y": 1125.11,
+          "width": 96.74,
+          "height": 42.15
+        },
+        "time": 53.317,
+        "rect": {
+          "left": 748.63,
+          "top": 1125.11,
+          "right": 845.37,
+          "bottom": 1167.26,
+          "width": 96.74,
+          "height": 42.15
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "pulpo",
+        "message": "<text> \"pulpo\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 53.317,
+        "lastSeen": 53.317,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.317
+        ]
+      },
+      {
+        "selector": "#s42i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 154.72,
+          "y": 1178,
+          "width": 710.56,
+          "height": 75
+        },
+        "time": 53.317,
+        "rect": {
+          "left": 154.72,
+          "top": 1178,
+          "right": 865.28,
+          "bottom": 1253,
+          "width": 710.56,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "o abrir los brazos como",
+        "message": "<div> \"o abrir los brazos como\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 53.317,
+        "lastSeen": 53.317,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.317
+        ]
+      },
+      {
+        "selector": "#s47i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/subs.html",
+        "bbox": {
+          "x": 210.8,
+          "y": 1178,
+          "width": 598.39,
+          "height": 75
+        },
+        "time": 60.426,
+        "rect": {
+          "left": 210.8,
+          "top": 1178,
+          "right": 809.19,
+          "bottom": 1253,
+          "width": 598.39,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "usar según quién lo",
+        "message": "<div> \"usar según quién lo\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 60.426,
+        "lastSeen": 60.426,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          60.426
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -707.2,
+          "right": 2422.83,
+          "bottom": -654.28,
+          "width": 2570.53,
+          "height": 52.92
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31,
+          "top": 3.33
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -707.2,
+          "width": 2570.53,
+          "height": 52.92
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -509.82,
+          "right": 2422.83,
+          "bottom": -456.5,
+          "width": 2570.53,
+          "height": 53.32
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -509.82,
+          "width": 2570.53,
+          "height": 53.32
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(3)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -401.91,
+          "right": 2422.83,
+          "bottom": -350.7,
+          "width": 2570.53,
+          "height": 51.21
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -401.91,
+          "width": 2570.53,
+          "height": 51.21
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(4)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -198.46,
+          "right": 2422.83,
+          "bottom": -171,
+          "width": 2570.53,
+          "height": 27.46
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -198.46,
+          "width": 2570.53,
+          "height": 27.46
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(5)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -79.13,
+          "right": 2422.83,
+          "bottom": -24.13,
+          "width": 2570.53,
+          "height": 55
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -79.13,
+          "width": 2570.53,
+          "height": 55
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(6)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 176.5,
+          "right": 2422.83,
+          "bottom": 218.11,
+          "width": 2570.53,
+          "height": 41.61
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 176.5,
+          "width": 2570.53,
+          "height": 41.61
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(7)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 287.2,
+          "right": 2422.83,
+          "bottom": 329.3,
+          "width": 2570.53,
+          "height": 42.1
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 287.2,
+          "width": 2570.53,
+          "height": 42.1
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(8)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 460.03,
+          "right": 2422.83,
+          "bottom": 508.92,
+          "width": 2570.53,
+          "height": 48.89
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 460.03,
+          "width": 2570.53,
+          "height": 48.89
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(9)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 643.67,
+          "right": 2422.83,
+          "bottom": 681.93,
+          "width": 2570.53,
+          "height": 38.26
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 643.67,
+          "width": 2570.53,
+          "height": 38.26
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(10)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 769.03,
+          "right": 2422.83,
+          "bottom": 820.14,
+          "width": 2570.53,
+          "height": 51.1
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 769.03,
+          "width": 2570.53,
+          "height": 51.1
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(11)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 925.1,
+          "right": 2422.83,
+          "bottom": 965.24,
+          "width": 2570.53,
+          "height": 40.14
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 925.1,
+          "width": 2570.53,
+          "height": 40.14
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(12)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1056.34,
+          "right": 2422.83,
+          "bottom": 1104.39,
+          "width": 2570.53,
+          "height": 48.06
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1056.34,
+          "width": 2570.53,
+          "height": 48.06
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(13)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1295.39,
+          "right": 2422.83,
+          "bottom": 1331.88,
+          "width": 2570.53,
+          "height": 36.49
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1295.39,
+          "width": 2570.53,
+          "height": 36.49
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(14)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1384.1,
+          "right": 2422.83,
+          "bottom": 1439.04,
+          "width": 2570.53,
+          "height": 54.94
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1384.1,
+          "width": 2570.53,
+          "height": 54.94
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(15)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1547.79,
+          "right": 2422.83,
+          "bottom": 1587.14,
+          "width": 2570.53,
+          "height": 39.35
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1547.79,
+          "width": 2570.53,
+          "height": 39.35
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(16)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1746.68,
+          "right": 2422.83,
+          "bottom": 1775.77,
+          "width": 2570.53,
+          "height": 29.09
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1746.68,
+          "width": 2570.53,
+          "height": 29.09
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(17)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1867.33,
+          "right": 2422.83,
+          "bottom": 1911.61,
+          "width": 2570.53,
+          "height": 44.28
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1867.33,
+          "width": 2570.53,
+          "height": 44.28
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(18)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2100.46,
+          "right": 2422.83,
+          "bottom": 2128.86,
+          "width": 2570.53,
+          "height": 28.39
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2100.46,
+          "width": 2570.53,
+          "height": 28.39
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(19)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2233.21,
+          "right": 2422.83,
+          "bottom": 2286.51,
+          "width": 2570.53,
+          "height": 53.3
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2233.21,
+          "width": 2570.53,
+          "height": 53.3
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(20)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2366.66,
+          "right": 2422.83,
+          "bottom": 2410.02,
+          "width": 2570.53,
+          "height": 43.36
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2366.66,
+          "width": 2570.53,
+          "height": 43.36
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(21)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2540.59,
+          "right": 2422.83,
+          "bottom": 2575.73,
+          "width": 2570.53,
+          "height": 35.14
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2540.59,
+          "width": 2570.53,
+          "height": 35.14
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(22)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2711.55,
+          "right": 2422.83,
+          "bottom": 2758.5,
+          "width": 2570.53,
+          "height": 46.95
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2711.55,
+          "width": 2570.53,
+          "height": 46.95
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(23)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -656.73,
+          "right": 2422.83,
+          "bottom": -630.71,
+          "width": 2570.53,
+          "height": 26.01
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -656.73,
+          "width": 2570.53,
+          "height": 26.01
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(24)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -503.91,
+          "right": 2422.83,
+          "bottom": -449.5,
+          "width": 2570.53,
+          "height": 54.41
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -503.91,
+          "width": 2570.53,
+          "height": 54.41
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(25)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -296.65,
+          "right": 2422.83,
+          "bottom": -252.9,
+          "width": 2570.53,
+          "height": 43.75
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -296.65,
+          "width": 2570.53,
+          "height": 43.75
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(26)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": -133.29,
+          "right": 2422.83,
+          "bottom": -78.72,
+          "width": 2570.53,
+          "height": 54.57
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": -133.29,
+          "width": 2570.53,
+          "height": 54.57
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(27)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 21.06,
+          "right": 2422.83,
+          "bottom": 48.17,
+          "width": 2570.53,
+          "height": 27.11
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 21.06,
+          "width": 2570.53,
+          "height": 27.11
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(28)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 165.25,
+          "right": 2422.83,
+          "bottom": 197.53,
+          "width": 2570.53,
+          "height": 32.28
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 165.25,
+          "width": 2570.53,
+          "height": 32.28
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(29)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 322.66,
+          "right": 2422.83,
+          "bottom": 363.33,
+          "width": 2570.53,
+          "height": 40.67
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 322.66,
+          "width": 2570.53,
+          "height": 40.67
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(30)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 527.03,
+          "right": 2422.83,
+          "bottom": 560.12,
+          "width": 2570.53,
+          "height": 33.1
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 527.03,
+          "width": 2570.53,
+          "height": 33.1
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(31)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 695.26,
+          "right": 2422.83,
+          "bottom": 733.97,
+          "width": 2570.53,
+          "height": 38.71
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 695.26,
+          "width": 2570.53,
+          "height": 38.71
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(32)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 836.61,
+          "right": 2422.83,
+          "bottom": 884.36,
+          "width": 2570.53,
+          "height": 47.75
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 836.61,
+          "width": 2570.53,
+          "height": 47.75
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(33)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 938.64,
+          "right": 2422.83,
+          "bottom": 965.84,
+          "width": 2570.53,
+          "height": 27.2
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 938.64,
+          "width": 2570.53,
+          "height": 27.2
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(34)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1157.17,
+          "right": 2422.83,
+          "bottom": 1207.34,
+          "width": 2570.53,
+          "height": 50.18
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1157.17,
+          "width": 2570.53,
+          "height": 50.18
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(35)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1337.21,
+          "right": 2422.83,
+          "bottom": 1386.77,
+          "width": 2570.53,
+          "height": 49.56
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1337.21,
+          "width": 2570.53,
+          "height": 49.56
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(36)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1482.57,
+          "right": 2422.83,
+          "bottom": 1530.61,
+          "width": 2570.53,
+          "height": 48.05
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1482.57,
+          "width": 2570.53,
+          "height": 48.05
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(37)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1668.86,
+          "right": 2422.83,
+          "bottom": 1696.88,
+          "width": 2570.53,
+          "height": 28.02
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1668.86,
+          "width": 2570.53,
+          "height": 28.02
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(38)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1741.44,
+          "right": 2422.83,
+          "bottom": 1775.11,
+          "width": 2570.53,
+          "height": 33.68
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1741.44,
+          "width": 2570.53,
+          "height": 33.68
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(39)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 1906.59,
+          "right": 2422.83,
+          "bottom": 1939.22,
+          "width": 2570.53,
+          "height": 32.64
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 1906.59,
+          "width": 2570.53,
+          "height": 32.64
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(40)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2080.24,
+          "right": 2422.83,
+          "bottom": 2106.34,
+          "width": 2570.53,
+          "height": 26.11
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2080.24,
+          "width": 2570.53,
+          "height": 26.11
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(41)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2258.94,
+          "right": 2422.83,
+          "bottom": 2306.97,
+          "width": 2570.53,
+          "height": 48.03
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2258.94,
+          "width": 2570.53,
+          "height": 48.03
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(42)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2391.65,
+          "right": 2422.83,
+          "bottom": 2439.34,
+          "width": 2570.53,
+          "height": 47.7
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2391.65,
+          "width": 2570.53,
+          "height": 47.7
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(43)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2553.3,
+          "right": 2422.83,
+          "bottom": 2585.18,
+          "width": 2570.53,
+          "height": 31.88
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2553.3,
+          "width": 2570.53,
+          "height": 31.88
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > path:nth-of-type(44)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -147.7,
+          "top": 2712.45,
+          "right": 2422.83,
+          "bottom": 2746.27,
+          "width": 2570.53,
+          "height": 33.83
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 73.97,
+          "right": 499.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -147.7,
+          "y": 2712.45,
+          "width": 2570.53,
+          "height": 33.83
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(49)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1864.89,
+          "top": -709.23,
+          "right": 1881.17,
+          "bottom": -692.95,
+          "width": 16.27,
+          "height": 16.27
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "top": 5.36
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1864.89,
+          "y": -709.23,
+          "width": 16.27,
+          "height": 16.27
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(135)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1916.3,
+          "top": 1404.15,
+          "right": 1927.4,
+          "bottom": 1415.25,
+          "width": 11.1,
+          "height": 11.1
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "right": 3.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1916.3,
+          "y": 1404.15,
+          "width": 11.1,
+          "height": 11.1
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(397)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1914.45,
+          "top": 1736.66,
+          "right": 1925.55,
+          "bottom": 1747.75,
+          "width": 11.1,
+          "height": 11.1
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "right": 2.03
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1914.45,
+          "y": 1736.66,
+          "width": 11.1,
+          "height": 11.1
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(505)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 68.85,
+          "top": 2835.32,
+          "right": 84.39,
+          "bottom": 2850.86,
+          "width": 15.53,
+          "height": 15.53
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "bottom": 4.07
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 68.85,
+          "y": 2835.32,
+          "width": 15.53,
+          "height": 15.53
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(563)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1917.04,
+          "top": 2686.64,
+          "right": 1927.77,
+          "bottom": 2697.37,
+          "width": 10.73,
+          "height": 10.73
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "right": 4.25
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1917.04,
+          "y": 2686.64,
+          "width": 10.73,
+          "height": 10.73
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(1184)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 191.83,
+          "top": 2837.36,
+          "right": 208.48,
+          "bottom": 2854,
+          "width": 16.64,
+          "height": 16.64
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "bottom": 7.21
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 191.83,
+          "y": 2837.36,
+          "width": 16.64,
+          "height": 16.64
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(1369)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1914.08,
+          "top": -589.95,
+          "right": 1929.62,
+          "bottom": -574.41,
+          "width": 15.53,
+          "height": 15.53
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "right": 6.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 1914.08,
+          "y": -589.95,
+          "width": 15.53,
+          "height": 15.53
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c > svg:nth-of-type(1) > circle:nth-of-type(1380)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -77.24,
+          "top": 875.99,
+          "right": -69.1,
+          "bottom": 884.13,
+          "width": 8.14,
+          "height": 8.14
+        },
+        "containerSelector": "#p0c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "overflow": {
+          "left": 3.51
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -77.24,
+          "y": 875.99,
+          "width": 8.14,
+          "height": 8.14
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 3.554,
+        "selector": "#p0c",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -73.73,
+          "top": -703.87,
+          "right": 1923.52,
+          "bottom": 2846.79,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "containerSelector": "#p0f",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -73.73,
+          "y": -703.87,
+          "width": 1997.24,
+          "height": 3550.66
+        },
+        "firstSeen": 3.554,
+        "lastSeen": 3.554,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.554
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -1333.71,
+          "right": 3145.17,
+          "bottom": -1262.07,
+          "width": 3480.14,
+          "height": 71.65
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676,
+          "top": 4.51
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -1333.71,
+          "width": 3480.14,
+          "height": 71.65
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -1066.49,
+          "right": 3145.17,
+          "bottom": -994.3,
+          "width": 3480.14,
+          "height": 72.19
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -1066.49,
+          "width": 3480.14,
+          "height": 72.19
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(3)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -920.39,
+          "right": 3145.17,
+          "bottom": -851.05,
+          "width": 3480.14,
+          "height": 69.33
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -920.39,
+          "width": 3480.14,
+          "height": 69.33
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(4)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -644.95,
+          "right": 3145.17,
+          "bottom": -607.77,
+          "width": 3480.14,
+          "height": 37.18
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -644.95,
+          "width": 3480.14,
+          "height": 37.18
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(5)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -483.39,
+          "right": 3145.17,
+          "bottom": -408.93,
+          "width": 3480.14,
+          "height": 74.47
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -483.39,
+          "width": 3480.14,
+          "height": 74.47
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(6)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": -137.3,
+          "right": 3145.17,
+          "bottom": -80.97,
+          "width": 3480.14,
+          "height": 56.33
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": -137.3,
+          "width": 3480.14,
+          "height": 56.33
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(7)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 12.57,
+          "right": 3145.17,
+          "bottom": 69.57,
+          "width": 3480.14,
+          "height": 57
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 12.57,
+          "width": 3480.14,
+          "height": 57
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(8)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 246.56,
+          "right": 3145.17,
+          "bottom": 312.76,
+          "width": 3480.14,
+          "height": 66.19
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 246.56,
+          "width": 3480.14,
+          "height": 66.19
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(9)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 495.18,
+          "right": 3145.17,
+          "bottom": 546.98,
+          "width": 3480.14,
+          "height": 51.8
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 495.18,
+          "width": 3480.14,
+          "height": 51.8
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(10)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 664.91,
+          "right": 3145.17,
+          "bottom": 734.1,
+          "width": 3480.14,
+          "height": 69.19
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 664.91,
+          "width": 3480.14,
+          "height": 69.19
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(11)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 876.2,
+          "right": 3145.17,
+          "bottom": 930.54,
+          "width": 3480.14,
+          "height": 54.34
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 876.2,
+          "width": 3480.14,
+          "height": 54.34
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(12)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 1053.88,
+          "right": 3145.17,
+          "bottom": 1118.94,
+          "width": 3480.14,
+          "height": 65.06
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 1053.88,
+          "width": 3480.14,
+          "height": 65.06
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.663,
+        "selector": "#p1c > svg:nth-of-type(1) > path:nth-of-type(13)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -334.97,
+          "top": 1377.53,
+          "right": 3145.17,
+          "bottom": 1426.93,
+          "width": 3480.14,
+          "height": 49.4
+        },
+        "containerSelector": "#p1c > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -234.83,
+          "top": -1329.2,
+          "right": 2469.17,
+          "bottom": 3477.91,
+          "width": 2704,
+          "height": 4807.1
+        },
+        "overflow": {
+          "left": 100.14,
+          "right": 676
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": -334.97,
+          "y": 1377.53,
+          "width": 3480.14,
+          "height": 49.4
+        },
+        "firstSeen": 10.663,
+        "lastSeen": 10.663,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.663
+        ]
+      }
+    ],
+    "duration": 63.98,
+    "samples": [
+      3.554,
+      10.663,
+      17.772,
+      24.881,
+      31.99,
+      39.099,
+      46.208,
+      53.317,
+      60.426
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 187,
+    "truncated": true,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.554,
+      17.772,
+      31.99,
+      46.208,
+      60.426
+    ],
+    "checked": 25,
+    "passed": 25
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"BORRADOR · VOZ PROVISIONAL\" renders at 26 px for 63.98 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "BORRADOR · VOZ PROVISIONAL",
+        "selector": "div.marca",
+        "dataAttributes": {},
+        "sourceFile": "compositions/escena.html",
+        "bbox": {
+          "x": 44,
+          "y": 96,
+          "width": 459.42,
+          "height": 31
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 63.98,
+        "elements": [
+          {
+            "selector": "div.marca",
+            "text": "BORRADOR · VOZ PROVISIONAL",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 63.98
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 511
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "5c320fce-65f1-45bc-80c7-933773a96482",
+    "revision": null,
+    "report": "/home/user/Marco/naturaleza-1-minuto/borradores/a1/.hyperframes/artifacts/checks/5c320fce-65f1-45bc-80c7-933773a96482.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.10.25",
+    "latestVersion": "0.10.28",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-09T15:08:46.185Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}
+[hyperframes] check: report saved to /home/user/Marco/naturaleza-1-minuto/borradores/a1/.hyperframes/artifacts/checks/5c320fce-65f1-45bc-80c7-933773a96482.json

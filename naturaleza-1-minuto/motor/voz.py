@@ -20,7 +20,7 @@ for i, l in enumerate(lineas):
     if i > 0 and (lineas[i-1].endswith("?") or re.search(r"segundo\.$", lineas[i-1])): pausa = 0.6
     a, sr = k.create(l, voice="em_alex", speed=vel, lang="es"); a = recorta(a)
     partes += [np.zeros(int(pausa*SR), np.float32), a.astype(np.float32)]
-    t += pausa; info.append({"i": i, "texto": l, "inicio": round(t, 3), "fin": round(t + len(a)/SR, 3)}); t += len(a)/SR
+    t += pausa; info.append({"i": i, "texto": l, "start": round(t, 3), "end": round(t + len(a)/SR, 3)}); t += len(a)/SR
 partes.append(np.zeros(int(0.9*SR), np.float32))
 os.makedirs(f"{out}/assets", exist_ok=True)
 sf.write(f"{out}/assets/voz.wav", np.concatenate(partes), SR)
