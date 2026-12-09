@@ -198,7 +198,7 @@ for (const { t, c } of cmds) {
       const n = a[0], id = `lv${nL++}`; LEVEL.push([t, LEVEL[LEVEL.length - 1][1]], [t + 0.6, n]);
       if (expCur >= 100) { EXP.push([t + 0.3, expCur], [t + 0.31, 0], [t + 0.9, expCur - 100]); expCur -= 100; }
       OV.push(`<div class="lvl" id="${id}"><div class="lvl-r" id="${id}-r"></div><div class="lvl-t">¡NIVEL ${n}!</div></div>`);
-      g.push(`tl.fromTo("#flash", {opacity:.85}, {opacity:0, duration:.6, ease:"power2.out"}, ${at(t)});`);
+      g.push(`tl.fromTo("#flash", {opacity:.85}, {opacity:0, duration:.6, ease:"power2.out", immediateRender:false}, ${at(t)});`);
       g.push(`tl.fromTo("#${id}", {opacity:0, scale:.3}, {opacity:1, scale:1, duration:.5, ease:"back.out(1.8)"}, ${at(t)});`); LVLS.push({ id, t });
       g.push(`tl.fromTo("#${id}-r", {rotation:0}, {rotation:60, duration:2, ease:"none"}, ${at(t)});`);
       CH.leo.hops.push([t, 0.5, 110]); CH.leo.aura.push([t, 1], [t + 1.6, 0]);
@@ -216,7 +216,7 @@ for (const { t, c } of cmds) {
     }
     case "quitar": g.push(`tl.to("#${a[0]}", {scale:0, opacity:0, duration:.3, ease:"power2.in"}, ${at(t)});`); break;
     case "sacudir": SHAKES.push([t, a[0] || 10, a[1] || 0.35]); sx(t, "golpe", 0.5); break;
-    case "flash": g.push(`tl.fromTo("#flash", {opacity:.7}, {opacity:0, duration:.5}, ${at(t)});`); break;
+    case "flash": g.push(`tl.fromTo("#flash", {opacity:.7}, {opacity:0, duration:.5, immediateRender:false}, ${at(t)});`); break;
     case "sfx": sx(t, a[0], a[1] ?? 0.6); break;
     case "cta": {
       const o = a[0]; const tc = T(o.click);

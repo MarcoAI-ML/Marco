@@ -1,0 +1,767 @@
+[
+{
+"text": "Nivel",
+"start": 0,
+"end": 0.41
+},
+{
+"text": "cinco.",
+"start": 0.41,
+"end": 0.92
+},
+{
+"text": "Y",
+"start": 0.92,
+"end": 0.98
+},
+{
+"text": "Leo",
+"start": 0.98,
+"end": 1.17
+},
+{
+"text": "se",
+"start": 1.17,
+"end": 1.3
+},
+{
+"text": "ha",
+"start": 1.3,
+"end": 1.43
+},
+{
+"text": "comido",
+"start": 1.43,
+"end": 1.81
+},
+{
+"text": "la",
+"start": 1.81,
+"end": 1.94
+},
+{
+"text": "fruta.",
+"start": 1.94,
+"end": 2.5
+},
+{
+"text": "Ahora",
+"start": 2.5,
+"end": 2.82
+},
+{
+"text": "es",
+"start": 2.82,
+"end": 2.94
+},
+{
+"text": "más",
+"start": 2.94,
+"end": 3.1
+},
+{
+"text": "fuerte…",
+"start": 3.13,
+"end": 3.61
+},
+{
+"text": "pero",
+"start": 3.71,
+"end": 3.82
+},
+{
+"text": "no",
+"start": 3.92,
+"end": 4
+},
+{
+"text": "puede",
+"start": 4,
+"end": 4.32
+},
+{
+"text": "mentir.",
+"start": 4.32,
+"end": 4.91
+},
+{
+"text": "Esa",
+"start": 4.91,
+"end": 5.32
+},
+{
+"text": "fruta",
+"start": 5.32,
+"end": 5.52
+},
+{
+"text": "castiga",
+"start": 5.6,
+"end": 6.01
+},
+{
+"text": "cada",
+"start": 6.01,
+"end": 6.29
+},
+{
+"text": "mentira.",
+"start": 6.29,
+"end": 6.96
+},
+{
+"text": "Úsala",
+"start": 7.06,
+"end": 7.41
+},
+{
+"text": "bien.",
+"start": 7.41,
+"end": 7.86
+},
+{
+"text": "Lección",
+"start": 8.46,
+"end": 8.47
+},
+{
+"text": "uno:",
+"start": 8.67,
+"end": 8.87
+},
+{
+"text": "decir",
+"start": 8.87,
+"end": 9.2
+},
+{
+"text": "la",
+"start": 9.2,
+"end": 9.31
+},
+{
+"text": "verdad.",
+"start": 9.35,
+"end": 10.063
+},
+{
+"text": "¿Has",
+"start": 10.063,
+"end": 10.42
+},
+{
+"text": "hecho",
+"start": 10.42,
+"end": 10.7
+},
+{
+"text": "los",
+"start": 10.7,
+"end": 10.87
+},
+{
+"text": "deberes?",
+"start": 10.87,
+"end": 11.66
+},
+{
+"text": "Leo",
+"start": 11.66,
+"end": 12.28
+},
+{
+"text": "quiere",
+"start": 12.28,
+"end": 12.32
+},
+{
+"text": "decir",
+"start": 12.32,
+"end": 12.69
+},
+{
+"text": "que",
+"start": 12.69,
+"end": 12.91
+},
+{
+"text": "sí…",
+"start": 12.91,
+"end": 12.99
+},
+{
+"text": "y",
+"start": 13.1,
+"end": 13.12
+},
+{
+"text": "le",
+"start": 13.12,
+"end": 13.26
+},
+{
+"text": "sale",
+"start": 13.26,
+"end": 13.53
+},
+{
+"text": "un",
+"start": 13.55,
+"end": 13.65
+},
+{
+"text": "no.",
+"start": 13.74,
+"end": 14.05
+},
+{
+"text": "Así",
+"start": 14.05,
+"end": 14.26
+},
+{
+"text": "que",
+"start": 14.26,
+"end": 14.49
+},
+{
+"text": "los",
+"start": 14.49,
+"end": 14.53
+},
+{
+"text": "hace.",
+"start": 14.74,
+"end": 15
+},
+{
+"text": "Esa",
+"start": 15,
+"end": 15.22
+},
+{
+"text": "misma",
+"start": 15.22,
+"end": 15.59
+},
+{
+"text": "tarde.",
+"start": 15.59,
+"end": 16.21
+},
+{
+"text": "Lección",
+"start": 16.56,
+"end": 16.72
+},
+{
+"text": "dos:",
+"start": 16.84,
+"end": 17.07
+},
+{
+"text": "la",
+"start": 17.11,
+"end": 17.24
+},
+{
+"text": "verdad,",
+"start": 17.24,
+"end": 17.55
+},
+{
+"text": "con",
+"start": 17.66,
+"end": 17.83
+},
+{
+"text": "cariño.",
+"start": 17.83,
+"end": 18.73
+},
+{
+"text": "¿A",
+"start": 18.73,
+"end": 18.88
+},
+{
+"text": "que",
+"start": 18.88,
+"end": 18.88
+},
+{
+"text": "mi",
+"start": 18.88,
+"end": 18.95
+},
+{
+"text": "dibujo",
+"start": 19.16,
+"end": 19.38
+},
+{
+"text": "es",
+"start": 19.38,
+"end": 19.51
+},
+{
+"text": "precioso?",
+"start": 19.51,
+"end": 20.36
+},
+{
+"text": "El",
+"start": 20.36,
+"end": 20.78
+},
+{
+"text": "dibujo",
+"start": 20.78,
+"end": 20.95
+},
+{
+"text": "es…",
+"start": 21.06,
+"end": 21.1
+},
+{
+"text": "raro.",
+"start": 21.1,
+"end": 21.58
+},
+{
+"text": "Leo",
+"start": 21.63,
+"end": 21.77
+},
+{
+"text": "le",
+"start": 21.88,
+"end": 21.98
+},
+{
+"text": "dice",
+"start": 21.98,
+"end": 22.27
+},
+{
+"text": "lo",
+"start": 22.27,
+"end": 22.42
+},
+{
+"text": "que",
+"start": 22.52,
+"end": 22.64
+},
+{
+"text": "le",
+"start": 22.65,
+"end": 22.8
+},
+{
+"text": "gusta…",
+"start": 22.8,
+"end": 23.13
+},
+{
+"text": "y",
+"start": 23.22,
+"end": 23.24
+},
+{
+"text": "lo",
+"start": 23.24,
+"end": 23.32
+},
+{
+"text": "que",
+"start": 23.52,
+"end": 23.61
+},
+{
+"text": "puede",
+"start": 23.61,
+"end": 23.98
+},
+{
+"text": "mejorar.",
+"start": 23.98,
+"end": 24.8
+},
+{
+"text": "Nora",
+"start": 24.8,
+"end": 25.14
+},
+{
+"text": "no",
+"start": 25.14,
+"end": 25.23
+},
+{
+"text": "se",
+"start": 25.23,
+"end": 25.42
+},
+{
+"text": "enfada.",
+"start": 25.42,
+"end": 25.94
+},
+{
+"text": "Lo",
+"start": 25.94,
+"end": 26.08
+},
+{
+"text": "mejora.",
+"start": 26.08,
+"end": 26.77
+},
+{
+"text": "Lección",
+"start": 26.98,
+"end": 27.21
+},
+{
+"text": "tres:",
+"start": 27.26,
+"end": 27.57
+},
+{
+"text": "admitir",
+"start": 27.57,
+"end": 27.97
+},
+{
+"text": "el",
+"start": 28.08,
+"end": 28.11
+},
+{
+"text": "error.",
+"start": 28.11,
+"end": 28.62
+},
+{
+"text": "En",
+"start": 28.62,
+"end": 28.78
+},
+{
+"text": "el",
+"start": 28.78,
+"end": 28.94
+},
+{
+"text": "gimnasio,",
+"start": 28.94,
+"end": 29.58
+},
+{
+"text": "un",
+"start": 29.58,
+"end": 29.65
+},
+{
+"text": "balonazo",
+"start": 29.76,
+"end": 30.24
+},
+{
+"text": "rompe",
+"start": 30.24,
+"end": 30.57
+},
+{
+"text": "un",
+"start": 30.57,
+"end": 30.7
+},
+{
+"text": "cristal.",
+"start": 30.7,
+"end": 31.46
+},
+{
+"text": "Fue",
+"start": 31.46,
+"end": 31.627
+},
+{
+"text": "Leo.",
+"start": 31.627,
+"end": 31.793
+},
+{
+"text": "Y",
+"start": 31.793,
+"end": 31.96
+},
+{
+"text": "nadie",
+"start": 31.96,
+"end": 32.18
+},
+{
+"text": "le",
+"start": 32.18,
+"end": 32.3
+},
+{
+"text": "ha",
+"start": 32.3,
+"end": 32.42
+},
+{
+"text": "visto.",
+"start": 32.42,
+"end": 32.9
+},
+{
+"text": "Podría",
+"start": 32.9,
+"end": 33.26
+},
+{
+"text": "callarse.",
+"start": 33.26,
+"end": 34
+},
+{
+"text": "Pero",
+"start": 34.22,
+"end": 34.28
+},
+{
+"text": "levanta",
+"start": 34.5,
+"end": 34.73
+},
+{
+"text": "la",
+"start": 34.77,
+"end": 34.91
+},
+{
+"text": "mano.",
+"start": 34.91,
+"end": 35.42
+},
+{
+"text": "Gracias",
+"start": 35.88,
+"end": 35.96
+},
+{
+"text": "por",
+"start": 36.16,
+"end": 36.19
+},
+{
+"text": "decirlo.",
+"start": 36.19,
+"end": 36.87
+},
+{
+"text": "Eso",
+"start": 36.98,
+"end": 37.1
+},
+{
+"text": "es",
+"start": 37.1,
+"end": 37.25
+},
+{
+"text": "de",
+"start": 37.25,
+"end": 37.4
+},
+{
+"text": "capitán.",
+"start": 37.4,
+"end": 38.22
+},
+{
+"text": "Habilidad",
+"start": 38.62,
+"end": 38.82
+},
+{
+"text": "aprendida:",
+"start": 38.9,
+"end": 39.55
+},
+{
+"text": "Fruta",
+"start": 39.55,
+"end": 39.88
+},
+{
+"text": "Maldita.",
+"start": 39.88,
+"end": 40.6
+},
+{
+"text": "Más",
+"start": 40.6,
+"end": 41.12
+},
+{
+"text": "cien",
+"start": 41.12,
+"end": 41.21
+},
+{
+"text": "de",
+"start": 41.21,
+"end": 41.31
+},
+{
+"text": "experiencia.",
+"start": 41.31,
+"end": 42.06
+},
+{
+"text": "¡Nivel",
+"start": 42.06,
+"end": 42.65
+},
+{
+"text": "seis!",
+"start": 42.65,
+"end": 42.87
+},
+{
+"text": "Bruno",
+"start": 42.87,
+"end": 43.25
+},
+{
+"text": "le",
+"start": 43.25,
+"end": 43.4
+},
+{
+"text": "apunta",
+"start": 43.4,
+"end": 43.85
+},
+{
+"text": "a",
+"start": 43.85,
+"end": 43.91
+},
+{
+"text": "la",
+"start": 43.92,
+"end": 44.07
+},
+{
+"text": "prueba",
+"start": 44.07,
+"end": 44.52
+},
+{
+"text": "de",
+"start": 44.52,
+"end": 44.6
+},
+{
+"text": "fútbol.",
+"start": 44.71,
+"end": 45.42
+},
+{
+"text": "Pero",
+"start": 45.62,
+"end": 45.71
+},
+{
+"text": "Kai",
+"start": 45.9,
+"end": 45.92
+},
+{
+"text": "también",
+"start": 45.92,
+"end": 46.42
+},
+{
+"text": "juega.",
+"start": 46.42,
+"end": 47.02
+},
+{
+"text": "Comenta:",
+"start": 47.3,
+"end": 47.56
+},
+{
+"text": "¿tú",
+"start": 47.58,
+"end": 47.68
+},
+{
+"text": "habrías",
+"start": 47.68,
+"end": 48.1
+},
+{
+"text": "levantado",
+"start": 48.1,
+"end": 48.64
+},
+{
+"text": "la",
+"start": 48.64,
+"end": 48.75
+},
+{
+"text": "mano?",
+"start": 48.76,
+"end": 49.2
+},
+{
+"text": "Y",
+"start": 49.44,
+"end": 49.463
+},
+{
+"text": "sigue",
+"start": 49.463,
+"end": 49.58
+},
+{
+"text": "la",
+"start": 49.58,
+"end": 49.72
+},
+{
+"text": "serie",
+"start": 49.72,
+"end": 50.02
+},
+{
+"text": "para",
+"start": 50.02,
+"end": 50.24
+},
+{
+"text": "ver",
+"start": 50.29,
+"end": 50.43
+},
+{
+"text": "el",
+"start": 50.54,
+"end": 50.58
+},
+{
+"text": "partido.",
+"start": 50.58,
+"end": 51.26
+}
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel seis. Y hoy es la prueba de fútbol.",
+  "start": 0.25,
+  "end": 2.519
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Kai lleva tres goles. Leo, ninguno.",
+  "start": 2.659,
+  "end": 4.784
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Y solo queda un partido.",
+  "start": 4.924,
+  "end": 6.404
+ },
+ {
+  "i": 4,
+  "quien": "BRUNO",
+  "texto": "Miras el balón. Mira el campo.",
+  "start": 6.724,
+  "end": 8.688
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: levantar la cabeza.",
+  "start": 9.008,
+  "end": 11.025
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Antes de recibir, Leo mira a los lados.",
+  "start": 11.165,
+  "end": 13.36
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Uno. Dos. Ya sabe dónde está cada uno.",
+  "start": 13.5,
+  "end": 15.642
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Tres. Hay un hueco a la izquierda.",
+  "start": 15.782,
+  "end": 17.434
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: el espacio vacío.",
+  "start": 17.574,
+  "end": 19.418
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Todos corren hacia el balón.",
+  "start": 19.558,
+  "end": 21.21
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo corre hacia donde no hay nadie.",
+  "start": 21.35,
+  "end": 23.27
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y el balón le llega solo.",
+  "start": 23.41,
+  "end": 24.983
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: el pase.",
+  "start": 25.123,
+  "end": 26.599
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Kai pide el balón para lucirse.",
+  "start": 26.739,
+  "end": 28.603
+ },
+ {
+  "i": 15,
+  "quien": "KAI",
+  "texto": "¡Dámela! ¡Es mía!",
+  "start": 28.923,
+  "end": 29.981
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Pero Hugo está solo delante de la portería.",
+  "start": 30.301,
+  "end": 32.769
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Leo se la pasa. ¡Gol!",
+  "start": 32.909,
+  "end": 34.285
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Y el equipo entero lo celebra.",
+  "start": 34.425,
+  "end": 36.155
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Ojo Táctico.",
+  "start": 36.295,
+  "end": 38.325
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 38.465,
+  "end": 39.927
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel siete!",
+  "start": 40.067,
+  "end": 41.034
+ },
+ {
+  "i": 22,
+  "quien": "BRUNO",
+  "texto": "Kai, delantero. Leo, capitán.",
+  "start": 41.354,
+  "end": 43.353
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Kai aprieta los puños.",
+  "start": 43.673,
+  "end": 45.015
+ },
+ {
+  "i": 24,
+  "quien": "NARRADOR",
+  "texto": "Comenta: ¿tú pasas o chutas?",
+  "start": 45.155,
+  "end": 46.828
+ },
+ {
+  "i": 25,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: Kai no se va a quedar atrás.",
+  "start": 46.968,
+  "end": 49.41
+ }
+]

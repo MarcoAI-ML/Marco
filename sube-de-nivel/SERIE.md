@@ -10,6 +10,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 2 | La Esfera Espiral | 2 → 3 | **Esfera Espiral**: concentración, una tarea cada vez | Aparece Kai, nivel 9 | ✅ hecho
 | 3 | Paso Fantasma | 3 → 4 | **Paso Fantasma**: puntualidad (noche antes, cuenta atrás, margen) | Kai llega tarde; se acerca el primer examen | ✅ hecho
 | 4 | Copias de Estudio | 4 → 5 | **Copias de Estudio**: repartir temas, bloques cortos, autoexamen | Un desconocido le ofrece una fruta que brilla | ✅ hecho
+| 5 | Fruta Maldita | 5 → 6 | **Fruta Maldita**: no puede mentir (verdad, con cariño, admitir errores) | Bruno le apunta a la prueba de fútbol; Kai también juega | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -19,6 +20,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **Kai:** el rival, pelo de pincho y chaqueta roja. Empieza en el nivel 9 y siempre va por delante. Voz `em_alex`.
 - **El desconocido** (encapuchado morado, tipo `extrano`, voz `em_santa`): reparte frutas con precio.
 - **Copias de Leo** (tipo `copia`, sudadera turquesa).
+- **Hugo** (compañero de equipo, camiseta azul, tipo `hugo`).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 
 ## Reglas de la serie
@@ -35,7 +37,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 3. **Paso Fantasma:** Kai le reta a llegar antes que él a clase; Leo aprende a organizarse (puntualidad). Nivel 4.
 4. **Copias de Estudio:** el primer examen; Leo estudia en bloques con copias de sí mismo. Nivel 5.
 5. **Fruta Maldita:** una «fruta» que da fuerza pero le prohíbe mentir; la ventaja tiene un precio. Nivel 6.
-6. **Ojo del Egoísta:** prueba de fútbol con el Maestro Bruno; ve la jugada antes que nadie. Nivel 7.
+6. **Ojo Táctico** (antes «Ojo del Egoísta», renombrado para no recordar a un anime concreto): prueba de fútbol con el Maestro Bruno; ve la jugada antes que nadie. Nivel 7.
 7. **Ritmo del Trueno:** mil repeticiones de un solo golpe (práctica deliberada). Nivel 8.
 8. **Ejército de Ecos:** invoca a sus versiones pasadas y aprende de sus errores. Nivel 9.
 9. **Jefe del arco 1:** el examen final contra Kai. Nivel 10 → rango D.
