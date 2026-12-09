@@ -54,7 +54,7 @@ detalle = []; k = 0; sin_video = []
 for carpeta, nombre, v, tit, desc, *_ in items:
     if not v: sin_video.append(nombre); continue
     k += 1; os.makedirs(f"{O}/{carpeta}", exist_ok=True)
-    base = f"{k:02d} - {nombre}".replace("/", "-").replace("?", "").replace("¿", "").replace(":", "")
+    base = re.sub(r"\s+", " ", re.sub(r"[^\w\s\-()·]", "", f"{k:02d} - {nombre}")).strip()
     enlaza(v, f"{O}/{carpeta}/{base}.mp4")
     open(f"{O}/{carpeta}/{base}.txt", "w", encoding="utf-8").write(f"TÍTULO\n{tit}\n\nDESCRIPCIÓN\n{desc}\n")
     pub.append(f"| {k} | `{carpeta}/{base}.mp4` | {tit} |")

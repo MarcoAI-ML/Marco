@@ -59,9 +59,9 @@ En TikTok, pega el título como primera línea de la descripción (o en el campo
 | 50 | `3-sube-de-nivel/50 - Sube de nivel 48 - Corazón Agradecido.mp4` | Sube de nivel #48 · Corazón Agradecido |
 | 51 | `3-sube-de-nivel/51 - Sube de nivel 49 - Bastón del Líder.mp4` | Sube de nivel #49 · Bastón del Líder |
 | 52 | `3-sube-de-nivel/52 - Sube de nivel 50 - La gran final.mp4` | Sube de nivel #50 · La gran final |
-| 53 | `4-naturaleza-en-un-minuto/53 - A1 - Serpiente o pulpo 🐍🐙.mp4` | ¿Serpiente o pulpo? 🐍🐙 |
-| 54 | `4-naturaleza-en-un-minuto/54 - B1 - Por qué esta nutria se envuelve en algas antes de dormir 🦦.mp4` | ¿Por qué esta nutria se envuelve en algas antes de dormir? 🦦 |
-| 55 | `4-naturaleza-en-un-minuto/55 - C1 - Los murciélagos son ciegos 🦇.mp4` | ¿Los murciélagos son ciegos? 🦇 |
+| 53 | `4-naturaleza-en-un-minuto/53 - A1 - Serpiente o pulpo.mp4` | ¿Serpiente o pulpo? 🐍🐙 |
+| 54 | `4-naturaleza-en-un-minuto/54 - B1 - Por qué esta nutria se envuelve en algas antes de dormir.mp4` | ¿Por qué esta nutria se envuelve en algas antes de dormir? 🦦 |
+| 55 | `4-naturaleza-en-un-minuto/55 - C1 - Los murciélagos son ciegos.mp4` | ¿Los murciélagos son ciegos? 🦇 |
 
 ---
 # Títulos y descripciones
@@ -640,7 +640,7 @@ Episodio 50 de Sube de nivel · Nivel 50 → 51 · rango S. Nueva habilidad: Jef
 
 ## 53. ¿Serpiente o pulpo? 🐍🐙
 
-Archivo: `4-naturaleza-en-un-minuto/53 - A1 - Serpiente o pulpo 🐍🐙.mp4`
+Archivo: `4-naturaleza-en-un-minuto/53 - A1 - Serpiente o pulpo.mp4`
 
 ```text
 ¿Serpiente o pulpo? 🐍🐙
@@ -650,7 +650,7 @@ No es una serpiente. Es un pulpo que esconde seis brazos y convierte los otros d
 
 ## 54. ¿Por qué esta nutria se envuelve en algas antes de dormir? 🦦
 
-Archivo: `4-naturaleza-en-un-minuto/54 - B1 - Por qué esta nutria se envuelve en algas antes de dormir 🦦.mp4`
+Archivo: `4-naturaleza-en-un-minuto/54 - B1 - Por qué esta nutria se envuelve en algas antes de dormir.mp4`
 
 ```text
 ¿Por qué esta nutria se envuelve en algas antes de dormir? 🦦
@@ -660,7 +660,7 @@ Duerme en mar abierto sin despertarse lejos: su truco es un amarre vegetal. #nut
 
 ## 55. ¿Los murciélagos son ciegos? 🦇
 
-Archivo: `4-naturaleza-en-un-minuto/55 - C1 - Los murciélagos son ciegos 🦇.mp4`
+Archivo: `4-naturaleza-en-un-minuto/55 - C1 - Los murciélagos son ciegos.mp4`
 
 ```text
 ¿Los murciélagos son ciegos? 🦇
