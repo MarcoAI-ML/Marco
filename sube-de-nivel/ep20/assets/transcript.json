@@ -1,0 +1,884 @@
+[
+  {
+    "text": "Nivel",
+    "start": 0,
+    "end": 0.3,
+    "id": "w0"
+  },
+  {
+    "text": "20,",
+    "start": 0.3,
+    "end": 0.78,
+    "id": "w1"
+  },
+  {
+    "text": "final",
+    "start": 0.84,
+    "end": 0.98,
+    "id": "w2"
+  },
+  {
+    "text": "del",
+    "start": 1.11,
+    "end": 1.28,
+    "id": "w3"
+  },
+  {
+    "text": "torneo",
+    "start": 1.28,
+    "end": 1.63,
+    "id": "w4"
+  },
+  {
+    "text": "regional,",
+    "start": 1.66,
+    "end": 2.25,
+    "id": "w5"
+  },
+  {
+    "text": "contra",
+    "start": 2.25,
+    "end": 2.61,
+    "id": "w6"
+  },
+  {
+    "text": "el",
+    "start": 2.62,
+    "end": 2.74,
+    "id": "w7"
+  },
+  {
+    "text": "Norte.",
+    "start": 2.74,
+    "end": 3.3,
+    "id": "w8"
+  },
+  {
+    "text": "Tres",
+    "start": 3.52,
+    "end": 3.58,
+    "id": "w9"
+  },
+  {
+    "text": "años",
+    "start": 3.8,
+    "end": 3.87,
+    "id": "w10"
+  },
+  {
+    "text": "sin",
+    "start": 3.87,
+    "end": 4.04,
+    "id": "w11"
+  },
+  {
+    "text": "perder",
+    "start": 4.09,
+    "end": 4.5,
+    "id": "w12"
+  },
+  {
+    "text": "y",
+    "start": 4.5,
+    "end": 4.63,
+    "id": "w13"
+  },
+  {
+    "text": "un",
+    "start": 4.63,
+    "end": 4.72,
+    "id": "w14"
+  },
+  {
+    "text": "campo",
+    "start": 4.72,
+    "end": 5.07,
+    "id": "w15"
+  },
+  {
+    "text": "lleno.",
+    "start": 5.08,
+    "end": 5.7,
+    "id": "w16"
+  },
+  {
+    "text": "Si",
+    "start": 5.7,
+    "end": 6.05,
+    "id": "w17"
+  },
+  {
+    "text": "ganan,",
+    "start": 6.05,
+    "end": 6.33,
+    "id": "w18"
+  },
+  {
+    "text": "Leo",
+    "start": 6.33,
+    "end": 6.54,
+    "id": "w19"
+  },
+  {
+    "text": "sube",
+    "start": 6.54,
+    "end": 6.82,
+    "id": "w20"
+  },
+  {
+    "text": "al",
+    "start": 6.82,
+    "end": 6.91,
+    "id": "w21"
+  },
+  {
+    "text": "rango",
+    "start": 7.03,
+    "end": 7.3,
+    "id": "w22"
+  },
+  {
+    "text": "C.",
+    "start": 7.31,
+    "end": 7.64,
+    "id": "w23"
+  },
+  {
+    "text": "Todo",
+    "start": 7.64,
+    "end": 8.04,
+    "id": "w24"
+  },
+  {
+    "text": "lo",
+    "start": 8.04,
+    "end": 8.06,
+    "id": "w25"
+  },
+  {
+    "text": "que",
+    "start": 8.06,
+    "end": 8.32,
+    "id": "w26"
+  },
+  {
+    "text": "has",
+    "start": 8.32,
+    "end": 8.48,
+    "id": "w27"
+  },
+  {
+    "text": "aprendido,",
+    "start": 8.48,
+    "end": 9.25,
+    "id": "w28"
+  },
+  {
+    "text": "capitán,",
+    "start": 9.25,
+    "end": 9.88,
+    "id": "w29"
+  },
+  {
+    "text": "hoy.",
+    "start": 9.88,
+    "end": 10.34,
+    "id": "w30"
+  },
+  {
+    "text": "Parte",
+    "start": 10.34,
+    "end": 10.95,
+    "id": "w31"
+  },
+  {
+    "text": "1,",
+    "start": 10.95,
+    "end": 11.1,
+    "id": "w32"
+  },
+  {
+    "text": "el",
+    "start": 11.1,
+    "end": 11.25,
+    "id": "w33"
+  },
+  {
+    "text": "vestuario.",
+    "start": 11.25,
+    "end": 12.2,
+    "id": "w34"
+  },
+  {
+    "text": "El",
+    "start": 12.2,
+    "end": 12.71,
+    "id": "w35"
+  },
+  {
+    "text": "equipo",
+    "start": 12.71,
+    "end": 12.72,
+    "id": "w36"
+  },
+  {
+    "text": "tiembla,",
+    "start": 12.72,
+    "end": 13.3,
+    "id": "w37"
+  },
+  {
+    "text": "Leo",
+    "start": 13.3,
+    "end": 13.43,
+    "id": "w38"
+  },
+  {
+    "text": "usa",
+    "start": 13.55,
+    "end": 13.68,
+    "id": "w39"
+  },
+  {
+    "text": "la",
+    "start": 13.68,
+    "end": 13.79,
+    "id": "w40"
+  },
+  {
+    "text": "voz",
+    "start": 13.82,
+    "end": 13.99,
+    "id": "w41"
+  },
+  {
+    "text": "de",
+    "start": 14,
+    "end": 14.13,
+    "id": "w42"
+  },
+  {
+    "text": "mando.",
+    "start": 14.13,
+    "end": 14.72,
+    "id": "w43"
+  },
+  {
+    "text": "Tres",
+    "start": 14.9,
+    "end": 14.96,
+    "id": "w44"
+  },
+  {
+    "text": "ideas,",
+    "start": 15.18,
+    "end": 15.39,
+    "id": "w45"
+  },
+  {
+    "text": "calma,",
+    "start": 15.39,
+    "end": 15.81,
+    "id": "w46"
+  },
+  {
+    "text": "pase",
+    "start": 15.81,
+    "end": 16.05,
+    "id": "w47"
+  },
+  {
+    "text": "y",
+    "start": 16.05,
+    "end": 16.11,
+    "id": "w48"
+  },
+  {
+    "text": "corazón.",
+    "start": 16.11,
+    "end": 16.78,
+    "id": "w49"
+  },
+  {
+    "text": "Parte",
+    "start": 17.14,
+    "end": 17.16,
+    "id": "w50"
+  },
+  {
+    "text": "2,",
+    "start": 17.38,
+    "end": 17.53,
+    "id": "w51"
+  },
+  {
+    "text": "el",
+    "start": 17.53,
+    "end": 17.66,
+    "id": "w52"
+  },
+  {
+    "text": "golpe.",
+    "start": 17.68,
+    "end": 18.3,
+    "id": "w53"
+  },
+  {
+    "text": "Minuto",
+    "start": 18.66,
+    "end": 18.72,
+    "id": "w54"
+  },
+  {
+    "text": "10,",
+    "start": 18.94,
+    "end": 19.28,
+    "id": "w55"
+  },
+  {
+    "text": "el",
+    "start": 19.28,
+    "end": 19.42,
+    "id": "w56"
+  },
+  {
+    "text": "Norte",
+    "start": 19.42,
+    "end": 19.64,
+    "id": "w57"
+  },
+  {
+    "text": "marca",
+    "start": 19.77,
+    "end": 20.12,
+    "id": "w58"
+  },
+  {
+    "text": "0",
+    "start": 20.12,
+    "end": 20.32,
+    "id": "w59"
+  },
+  {
+    "text": "a",
+    "start": 20.34,
+    "end": 20.4,
+    "id": "w60"
+  },
+  {
+    "text": "1.",
+    "start": 20.4,
+    "end": 20.88,
+    "id": "w61"
+  },
+  {
+    "text": "Leo",
+    "start": 20.88,
+    "end": 21.39,
+    "id": "w62"
+  },
+  {
+    "text": "activa",
+    "start": 21.39,
+    "end": 21.45,
+    "id": "w63"
+  },
+  {
+    "text": "el",
+    "start": 21.46,
+    "end": 21.57,
+    "id": "w64"
+  },
+  {
+    "text": "corazón",
+    "start": 21.57,
+    "end": 21.96,
+    "id": "w65"
+  },
+  {
+    "text": "de",
+    "start": 22.02,
+    "end": 22.14,
+    "id": "w66"
+  },
+  {
+    "text": "hierro,",
+    "start": 22.14,
+    "end": 22.63,
+    "id": "w67"
+  },
+  {
+    "text": "nadie",
+    "start": 22.63,
+    "end": 22.95,
+    "id": "w68"
+  },
+  {
+    "text": "baja",
+    "start": 22.95,
+    "end": 23.18,
+    "id": "w69"
+  },
+  {
+    "text": "la",
+    "start": 23.2,
+    "end": 23.32,
+    "id": "w70"
+  },
+  {
+    "text": "cabeza.",
+    "start": 23.32,
+    "end": 23.97,
+    "id": "w71"
+  },
+  {
+    "text": "Parte",
+    "start": 24.3,
+    "end": 24.4,
+    "id": "w72"
+  },
+  {
+    "text": "3,",
+    "start": 24.58,
+    "end": 24.81,
+    "id": "w73"
+  },
+  {
+    "text": "el",
+    "start": 24.81,
+    "end": 24.97,
+    "id": "w74"
+  },
+  {
+    "text": "pacto.",
+    "start": 24.97,
+    "end": 25.66,
+    "id": "w75"
+  },
+  {
+    "text": "Último",
+    "start": 26.08,
+    "end": 26.1,
+    "id": "w76"
+  },
+  {
+    "text": "minuto,",
+    "start": 26.29,
+    "end": 26.6,
+    "id": "w77"
+  },
+  {
+    "text": "Leo",
+    "start": 26.66,
+    "end": 26.8,
+    "id": "w78"
+  },
+  {
+    "text": "tiene",
+    "start": 26.8,
+    "end": 27.06,
+    "id": "w79"
+  },
+  {
+    "text": "el",
+    "start": 27.19,
+    "end": 27.26,
+    "id": "w80"
+  },
+  {
+    "text": "balón,",
+    "start": 27.26,
+    "end": 27.71,
+    "id": "w81"
+  },
+  {
+    "text": "Kai",
+    "start": 27.71,
+    "end": 27.9,
+    "id": "w82"
+  },
+  {
+    "text": "está",
+    "start": 27.9,
+    "end": 28.08,
+    "id": "w83"
+  },
+  {
+    "text": "solo.",
+    "start": 28.18,
+    "end": 28.69,
+    "id": "w84"
+  },
+  {
+    "text": "El",
+    "start": 28.69,
+    "end": 28.98,
+    "id": "w85"
+  },
+  {
+    "text": "viejo",
+    "start": 28.98,
+    "end": 29.19,
+    "id": "w86"
+  },
+  {
+    "text": "Leo",
+    "start": 29.19,
+    "end": 29.4,
+    "id": "w87"
+  },
+  {
+    "text": "tiraría,",
+    "start": 29.4,
+    "end": 30.04,
+    "id": "w88"
+  },
+  {
+    "text": "el",
+    "start": 30.04,
+    "end": 30.17,
+    "id": "w89"
+  },
+  {
+    "text": "nuevo",
+    "start": 30.24,
+    "end": 30.54,
+    "id": "w90"
+  },
+  {
+    "text": "Leo",
+    "start": 30.54,
+    "end": 30.7,
+    "id": "w91"
+  },
+  {
+    "text": "pasa.",
+    "start": 30.8,
+    "end": 31.31,
+    "id": "w92"
+  },
+  {
+    "text": "Kai",
+    "start": 31.31,
+    "end": 31.72,
+    "id": "w93"
+  },
+  {
+    "text": "empata",
+    "start": 31.72,
+    "end": 31.92,
+    "id": "w94"
+  },
+  {
+    "text": "y",
+    "start": 31.92,
+    "end": 31.98,
+    "id": "w95"
+  },
+  {
+    "text": "en",
+    "start": 31.98,
+    "end": 32.1,
+    "id": "w96"
+  },
+  {
+    "text": "el",
+    "start": 32.16,
+    "end": 32.24,
+    "id": "w97"
+  },
+  {
+    "text": "descuento",
+    "start": 32.24,
+    "end": 32.82,
+    "id": "w98"
+  },
+  {
+    "text": "Leo",
+    "start": 32.82,
+    "end": 33.02,
+    "id": "w99"
+  },
+  {
+    "text": "marca.",
+    "start": 33.02,
+    "end": 33.58,
+    "id": "w100"
+  },
+  {
+    "text": "2",
+    "start": 33.58,
+    "end": 33.86,
+    "id": "w101"
+  },
+  {
+    "text": "a",
+    "start": 33.86,
+    "end": 33.89,
+    "id": "w102"
+  },
+  {
+    "text": "1,",
+    "start": 34.11,
+    "end": 34.25,
+    "id": "w103"
+  },
+  {
+    "text": "campeones.",
+    "start": 34.25,
+    "end": 35.16,
+    "id": "w104"
+  },
+  {
+    "text": "Torneo",
+    "start": 35.44,
+    "end": 35.6,
+    "id": "w105"
+  },
+  {
+    "text": "superado,",
+    "start": 35.72,
+    "end": 36.33,
+    "id": "w106"
+  },
+  {
+    "text": "rango",
+    "start": 36.33,
+    "end": 36.69,
+    "id": "w107"
+  },
+  {
+    "text": "C.",
+    "start": 36.69,
+    "end": 37.02,
+    "id": "w108"
+  },
+  {
+    "text": "Más",
+    "start": 37.02,
+    "end": 37.56,
+    "id": "w109"
+  },
+  {
+    "text": "100",
+    "start": 37.56,
+    "end": 37.64,
+    "id": "w110"
+  },
+  {
+    "text": "de",
+    "start": 37.64,
+    "end": 37.74,
+    "id": "w111"
+  },
+  {
+    "text": "experiencia.",
+    "start": 37.74,
+    "end": 38.5,
+    "id": "w112"
+  },
+  {
+    "text": "Nivel",
+    "start": 38.9,
+    "end": 38.91,
+    "id": "w113"
+  },
+  {
+    "text": "21,",
+    "start": 39.18,
+    "end": 39.56,
+    "id": "w114"
+  },
+  {
+    "text": "buen",
+    "start": 39.56,
+    "end": 39.88,
+    "id": "w115"
+  },
+  {
+    "text": "pase,",
+    "start": 40.01,
+    "end": 40.37,
+    "id": "w116"
+  },
+  {
+    "text": "capitán,",
+    "start": 40.44,
+    "end": 41.11,
+    "id": "w117"
+  },
+  {
+    "text": "te",
+    "start": 41.11,
+    "end": 41.27,
+    "id": "w118"
+  },
+  {
+    "text": "debo",
+    "start": 41.27,
+    "end": 41.59,
+    "id": "w119"
+  },
+  {
+    "text": "una.",
+    "start": 41.59,
+    "end": 42.08,
+    "id": "w120"
+  },
+  {
+    "text": "Fin",
+    "start": 42.08,
+    "end": 42.58,
+    "id": "w121"
+  },
+  {
+    "text": "del",
+    "start": 42.58,
+    "end": 42.6,
+    "id": "w122"
+  },
+  {
+    "text": "arco",
+    "start": 42.75,
+    "end": 42.9,
+    "id": "w123"
+  },
+  {
+    "text": "2,",
+    "start": 42.9,
+    "end": 43.28,
+    "id": "w124"
+  },
+  {
+    "text": "nueva",
+    "start": 43.28,
+    "end": 43.56,
+    "id": "w125"
+  },
+  {
+    "text": "zona",
+    "start": 43.69,
+    "end": 43.98,
+    "id": "w126"
+  },
+  {
+    "text": "desbloqueada,",
+    "start": 43.98,
+    "end": 44.99,
+    "id": "w127"
+  },
+  {
+    "text": "el",
+    "start": 45.18,
+    "end": 45.2,
+    "id": "w128"
+  },
+  {
+    "text": "instituto.",
+    "start": 45.2,
+    "end": 46.2,
+    "id": "w129"
+  },
+  {
+    "text": "Comenta",
+    "start": 46.62,
+    "end": 46.67,
+    "id": "w130"
+  },
+  {
+    "text": "qué",
+    "start": 46.67,
+    "end": 46.9,
+    "id": "w131"
+  },
+  {
+    "text": "habilidad",
+    "start": 46.9,
+    "end": 47.48,
+    "id": "w132"
+  },
+  {
+    "text": "del",
+    "start": 47.48,
+    "end": 47.6,
+    "id": "w133"
+  },
+  {
+    "text": "arco",
+    "start": 47.73,
+    "end": 47.94,
+    "id": "w134"
+  },
+  {
+    "text": "2",
+    "start": 47.94,
+    "end": 48.09,
+    "id": "w135"
+  },
+  {
+    "text": "te",
+    "start": 48.16,
+    "end": 48.25,
+    "id": "w136"
+  },
+  {
+    "text": "ha",
+    "start": 48.3,
+    "end": 48.4,
+    "id": "w137"
+  },
+  {
+    "text": "gustado",
+    "start": 48.4,
+    "end": 48.88,
+    "id": "w138"
+  },
+  {
+    "text": "más.",
+    "start": 48.88,
+    "end": 49.4,
+    "id": "w139"
+  },
+  {
+    "text": "Ysigue",
+    "start": 49.66,
+    "end": 49.81,
+    "id": "w140"
+  },
+  {
+    "text": "la",
+    "start": 49.93,
+    "end": 49.94,
+    "id": "w141"
+  },
+  {
+    "text": "serie,",
+    "start": 49.94,
+    "end": 50.41,
+    "id": "w142"
+  },
+  {
+    "text": "empieza",
+    "start": 50.41,
+    "end": 50.89,
+    "id": "w143"
+  },
+  {
+    "text": "el",
+    "start": 50.89,
+    "end": 51.01,
+    "id": "w144"
+  },
+  {
+    "text": "rango",
+    "start": 51.02,
+    "end": 51.35,
+    "id": "w145"
+  },
+  {
+    "text": "C.",
+    "start": 51.36,
+    "end": 51.66,
+    "id": "w146"
+  }
+]

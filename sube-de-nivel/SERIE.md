@@ -25,6 +25,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 17 | Voz de Mando | 17 → 18 | **Voz de Mando**: hablar en público (tres ideas, ensayar en voz alta, caras amigas y respirar) | Mamá enferma: Leo tiene que hacer la cena | ✅ hecho
 | 18 | Fuego de Cocina | 18 → 19 | **Fuego de Cocina**: cocinar (preparar antes de encender, seguridad, probar y ajustar) | Leo se tuerce el tobillo antes del torneo | ✅ hecho
 | 19 | Corazón de Hierro | 19 → 20 | **Corazón de Hierro**: resiliencia (lo que sí puedes hacer, pequeñas victorias, no alejarse del equipo) | La final: el Norte, tres años sin perder | ✅ hecho
+| 20 | La final del torneo | 20 → 21 · **rango C** | Jefe del arco 2: Voz de Mando, Corazón de Hierro y Pacto de Rivales contra el Norte (2-1) | Nueva zona: el instituto | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -37,6 +38,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **Hugo** (compañero de equipo, camiseta azul, tipo `hugo`).
 - **El Norte** (equipo rival del torneo, camiseta amarilla, tipos `norte` y `norte2`): tres años sin perder.
 - **Maestro Ren** (arco 2, cinta roja, chaqueta celeste, voz `em_santa`) y **Emma** (alumna de Londres, tipo `emma`).
+- **Maestra Vega** (arco 3, bibliotecaria del instituto, melena azul oscuro y chaqueta blanca, tipo `vega`, voz `ef_dora` a 0,92).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 
 ## Reglas de la serie
@@ -71,3 +73,16 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 18. **Fuego de Cocina:** comer bien. Nivel 19.
 19. **Corazón de Hierro:** perder y levantarse. Nivel 20.
 20. **Jefe del arco 2:** el torneo regional → rango C.
+
+## Plan del arco 3 (rango C, niveles 21–30, el instituto). Maestra nueva: **Vega** (bibliotecaria, melena azul oscuro, chaqueta blanca, tipo `vega`, voz `ef_dora` lenta)
+
+21. **Ojo de Halcón:** un bulo sobre Leo corre por el instituto; comprobar la fuente, buscar una segunda, pensar antes de compartir. Nivel 22.
+22. **Escudo Digital:** contraseñas, privacidad y qué hacer ante el ciberacoso. Nivel 23.
+23. **Raíz Profunda:** leer veinte páginas al día. Nivel 24.
+24. **Puente de Amistad:** hacer amigos nuevos (preguntar, recordar nombres, proponer planes). Nivel 25.
+25. **Brújula Interior:** decidir bien (pros y contras, valores, dormirlo). Nivel 26.
+26. **Corriente Serena:** gestionar el enfado (pausa, nombrarlo, hablar en «yo»). Nivel 27.
+27. **Mente de Estratega:** aprender a aprender (recordar sin mirar, repasar espaciado). Nivel 28.
+28. **Mano Abierta:** ayudar a otros y dar las gracias. Nivel 29.
+29. **Forja del Cuerpo:** postura, agua y moverse cada día. Nivel 30.
+30. **Jefe del arco 3:** la olimpiada del instituto → rango B.

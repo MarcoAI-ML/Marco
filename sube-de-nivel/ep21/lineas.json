@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintiuno. Primer día en el instituto. Y ya hay un bulo sobre Leo.",
+  "start": 0.25,
+  "end": 4.194
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Dicen que el gol de la final fue en fuera de juego. Que hizo trampa.",
+  "start": 4.334,
+  "end": 7.729
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Una mentira corre más que la verdad. Aprende a frenarla.",
+  "start": 8.049,
+  "end": 11.28
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Ojo de Halcón.",
+  "start": 11.66,
+  "end": 13.404
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Antes de creer algo, pregunta: ¿quién lo dice?",
+  "start": 13.544,
+  "end": 16.038
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El mensaje viene de una cuenta sin nombre. Creada ayer.",
+  "start": 16.178,
+  "end": 19.073
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: busca una segunda fuente.",
+  "start": 19.453,
+  "end": 21.745
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Leo encuentra el vídeo completo del partido.",
+  "start": 21.885,
+  "end": 24.303
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Se ve claro: no había fuera de juego.",
+  "start": 24.443,
+  "end": 26.413
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: piensa antes de compartir.",
+  "start": 26.793,
+  "end": 29.137
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo podría responder con insultos. Pero no lo hace.",
+  "start": 29.277,
+  "end": 32.146
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Publica el vídeo. Sin enfado. Solo los hechos.",
+  "start": 32.286,
+  "end": 34.725
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En una hora, todo el instituto lo ha visto.",
+  "start": 34.865,
+  "end": 37.041
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y el bulo se apaga.",
+  "start": 37.181,
+  "end": 38.413
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Ojo de Halcón.",
+  "start": 38.553,
+  "end": 40.527
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 40.667,
+  "end": 42.129
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintidós!",
+  "start": 42.269,
+  "end": 43.476
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Bien visto. Pero alguien quería hacerte daño.",
+  "start": 43.796,
+  "end": 46.502
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Esa noche, Leo recibe un mensaje: sé tu contraseña.",
+  "start": 46.822,
+  "end": 49.866
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta si alguna vez te has creído un bulo.",
+  "start": 50.006,
+  "end": 52.474
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver quién está detrás.",
+  "start": 52.614,
+  "end": 54.891
+ }
+]

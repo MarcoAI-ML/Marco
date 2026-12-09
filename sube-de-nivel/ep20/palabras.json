@@ -1,0 +1,742 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.536
+},
+{
+"text": "veinte.",
+"start": 0.536,
+"end": 0.993
+},
+{
+"text": "Final",
+"start": 1.05,
+"end": 1.184
+},
+{
+"text": "del",
+"start": 1.308,
+"end": 1.469
+},
+{
+"text": "torneo",
+"start": 1.469,
+"end": 1.803
+},
+{
+"text": "regional.",
+"start": 1.832,
+"end": 2.394
+},
+{
+"text": "Contra",
+"start": 2.394,
+"end": 2.737
+},
+{
+"text": "el",
+"start": 2.746,
+"end": 2.86
+},
+{
+"text": "Norte.",
+"start": 2.86,
+"end": 3.394
+},
+{
+"text": "Tres",
+"start": 3.534,
+"end": 3.595
+},
+{
+"text": "años",
+"start": 3.82,
+"end": 3.892
+},
+{
+"text": "sin",
+"start": 3.892,
+"end": 4.066
+},
+{
+"text": "perder.",
+"start": 4.117,
+"end": 4.536
+},
+{
+"text": "Y",
+"start": 4.536,
+"end": 4.669
+},
+{
+"text": "un",
+"start": 4.669,
+"end": 4.761
+},
+{
+"text": "campo",
+"start": 4.761,
+"end": 5.119
+},
+{
+"text": "lleno.",
+"start": 5.129,
+"end": 5.763
+},
+{
+"text": "Si",
+"start": 5.903,
+"end": 6.228
+},
+{
+"text": "ganan,",
+"start": 6.228,
+"end": 6.488
+},
+{
+"text": "Leo",
+"start": 6.488,
+"end": 6.682
+},
+{
+"text": "sube",
+"start": 6.682,
+"end": 6.942
+},
+{
+"text": "al",
+"start": 6.942,
+"end": 7.026
+},
+{
+"text": "rango",
+"start": 7.137,
+"end": 7.388
+},
+{
+"text": "C.",
+"start": 7.397,
+"end": 7.703
+},
+{
+"text": "Todo",
+"start": 8.023,
+"end": 8.379
+},
+{
+"text": "lo",
+"start": 8.379,
+"end": 8.397
+},
+{
+"text": "que",
+"start": 8.397,
+"end": 8.629
+},
+{
+"text": "has",
+"start": 8.629,
+"end": 8.771
+},
+{
+"text": "aprendido,",
+"start": 8.771,
+"end": 9.457
+},
+{
+"text": "capitán.",
+"start": 9.457,
+"end": 10.018
+},
+{
+"text": "Hoy.",
+"start": 10.018,
+"end": 10.428
+},
+{
+"text": "Parte",
+"start": 10.748,
+"end": 11.256
+},
+{
+"text": "uno:",
+"start": 11.256,
+"end": 11.381
+},
+{
+"text": "el",
+"start": 11.381,
+"end": 11.505
+},
+{
+"text": "vestuario.",
+"start": 11.505,
+"end": 12.296
+},
+{
+"text": "El",
+"start": 12.436,
+"end": 12.9
+},
+{
+"text": "equipo",
+"start": 12.9,
+"end": 12.91
+},
+{
+"text": "tiembla.",
+"start": 12.91,
+"end": 13.438
+},
+{
+"text": "Leo",
+"start": 13.438,
+"end": 13.556
+},
+{
+"text": "usa",
+"start": 13.665,
+"end": 13.784
+},
+{
+"text": "la",
+"start": 13.784,
+"end": 13.884
+},
+{
+"text": "Voz",
+"start": 13.911,
+"end": 14.066
+},
+{
+"text": "de",
+"start": 14.075,
+"end": 14.194
+},
+{
+"text": "Mando.",
+"start": 14.194,
+"end": 14.731
+},
+{
+"text": "Tres",
+"start": 14.871,
+"end": 14.937
+},
+{
+"text": "ideas:",
+"start": 15.181,
+"end": 15.414
+},
+{
+"text": "calma,",
+"start": 15.414,
+"end": 15.879
+},
+{
+"text": "pase",
+"start": 15.879,
+"end": 16.145
+},
+{
+"text": "y",
+"start": 16.145,
+"end": 16.212
+},
+{
+"text": "corazón.",
+"start": 16.212,
+"end": 16.954
+},
+{
+"text": "Parte",
+"start": 17.094,
+"end": 17.118
+},
+{
+"text": "dos:",
+"start": 17.38,
+"end": 17.559
+},
+{
+"text": "el",
+"start": 17.559,
+"end": 17.714
+},
+{
+"text": "golpe.",
+"start": 17.738,
+"end": 18.477
+},
+{
+"text": "Minuto",
+"start": 18.617,
+"end": 18.681
+},
+{
+"text": "diez.",
+"start": 18.916,
+"end": 19.278
+},
+{
+"text": "El",
+"start": 19.278,
+"end": 19.428
+},
+{
+"text": "Norte",
+"start": 19.428,
+"end": 19.662
+},
+{
+"text": "marca.",
+"start": 19.801,
+"end": 20.174
+},
+{
+"text": "Cero",
+"start": 20.174,
+"end": 20.388
+},
+{
+"text": "a",
+"start": 20.409,
+"end": 20.473
+},
+{
+"text": "uno.",
+"start": 20.473,
+"end": 20.985
+},
+{
+"text": "Leo",
+"start": 21.125,
+"end": 21.619
+},
+{
+"text": "activa",
+"start": 21.619,
+"end": 21.677
+},
+{
+"text": "el",
+"start": 21.687,
+"end": 21.794
+},
+{
+"text": "Corazón",
+"start": 21.794,
+"end": 22.171
+},
+{
+"text": "de",
+"start": 22.23,
+"end": 22.346
+},
+{
+"text": "Hierro.",
+"start": 22.346,
+"end": 22.821
+},
+{
+"text": "Nadie",
+"start": 22.821,
+"end": 23.131
+},
+{
+"text": "baja",
+"start": 23.131,
+"end": 23.354
+},
+{
+"text": "la",
+"start": 23.373,
+"end": 23.489
+},
+{
+"text": "cabeza.",
+"start": 23.489,
+"end": 24.119
+},
+{
+"text": "Parte",
+"start": 24.259,
+"end": 24.364
+},
+{
+"text": "tres:",
+"start": 24.552,
+"end": 24.793
+},
+{
+"text": "el",
+"start": 24.793,
+"end": 24.961
+},
+{
+"text": "pacto.",
+"start": 24.961,
+"end": 25.683
+},
+{
+"text": "Último",
+"start": 26.063,
+"end": 26.084
+},
+{
+"text": "minuto.",
+"start": 26.282,
+"end": 26.605
+},
+{
+"text": "Leo",
+"start": 26.667,
+"end": 26.813
+},
+{
+"text": "tiene",
+"start": 26.813,
+"end": 27.084
+},
+{
+"text": "el",
+"start": 27.22,
+"end": 27.293
+},
+{
+"text": "balón.",
+"start": 27.293,
+"end": 27.762
+},
+{
+"text": "Kai",
+"start": 27.762,
+"end": 27.96
+},
+{
+"text": "está",
+"start": 27.96,
+"end": 28.147
+},
+{
+"text": "solo.",
+"start": 28.252,
+"end": 28.783
+},
+{
+"text": "El",
+"start": 28.923,
+"end": 29.199
+},
+{
+"text": "viejo",
+"start": 29.199,
+"end": 29.399
+},
+{
+"text": "Leo",
+"start": 29.399,
+"end": 29.599
+},
+{
+"text": "tiraría.",
+"start": 29.599,
+"end": 30.208
+},
+{
+"text": "El",
+"start": 30.208,
+"end": 30.331
+},
+{
+"text": "nuevo",
+"start": 30.398,
+"end": 30.683
+},
+{
+"text": "Leo,",
+"start": 30.683,
+"end": 30.836
+},
+{
+"text": "pasa.",
+"start": 30.931,
+"end": 31.416
+},
+{
+"text": "Kai",
+"start": 31.556,
+"end": 31.938
+},
+{
+"text": "empata.",
+"start": 31.938,
+"end": 32.125
+},
+{
+"text": "Y",
+"start": 32.125,
+"end": 32.181
+},
+{
+"text": "en",
+"start": 32.181,
+"end": 32.292
+},
+{
+"text": "el",
+"start": 32.348,
+"end": 32.423
+},
+{
+"text": "descuento…",
+"start": 32.423,
+"end": 32.964
+},
+{
+"text": "¡Leo",
+"start": 32.964,
+"end": 33.15
+},
+{
+"text": "marca!",
+"start": 33.15,
+"end": 33.672
+},
+{
+"text": "¡Dos",
+"start": 33.812,
+"end": 34.068
+},
+{
+"text": "a",
+"start": 34.068,
+"end": 34.096
+},
+{
+"text": "uno!",
+"start": 34.297,
+"end": 34.425
+},
+{
+"text": "¡Campeones!",
+"start": 34.425,
+"end": 35.257
+},
+{
+"text": "Torneo",
+"start": 35.397,
+"end": 35.57
+},
+{
+"text": "superado.",
+"start": 35.699,
+"end": 36.358
+},
+{
+"text": "¡Rango",
+"start": 36.358,
+"end": 36.747
+},
+{
+"text": "C!",
+"start": 36.747,
+"end": 37.103
+},
+{
+"text": "Más",
+"start": 37.243,
+"end": 37.776
+},
+{
+"text": "cien",
+"start": 37.776,
+"end": 37.855
+},
+{
+"text": "de",
+"start": 37.855,
+"end": 37.954
+},
+{
+"text": "experiencia.",
+"start": 37.954,
+"end": 38.705
+},
+{
+"text": "¡Nivel",
+"start": 38.845,
+"end": 38.862
+},
+{
+"text": "veintiuno!",
+"start": 39.316,
+"end": 39.955
+},
+{
+"text": "Buen",
+"start": 40.275,
+"end": 40.522
+},
+{
+"text": "pase,",
+"start": 40.622,
+"end": 40.9
+},
+{
+"text": "capitán.",
+"start": 40.955,
+"end": 41.472
+},
+{
+"text": "Te",
+"start": 41.472,
+"end": 41.596
+},
+{
+"text": "debo",
+"start": 41.596,
+"end": 41.843
+},
+{
+"text": "una.",
+"start": 41.843,
+"end": 42.221
+},
+{
+"text": "Fin",
+"start": 42.541,
+"end": 43.04
+},
+{
+"text": "del",
+"start": 43.04,
+"end": 43.06
+},
+{
+"text": "arco",
+"start": 43.21,
+"end": 43.36
+},
+{
+"text": "dos.",
+"start": 43.36,
+"end": 43.739
+},
+{
+"text": "Nueva",
+"start": 44.059,
+"end": 44.269
+},
+{
+"text": "zona",
+"start": 44.367,
+"end": 44.585
+},
+{
+"text": "desbloqueada:",
+"start": 44.585,
+"end": 45.343
+},
+{
+"text": "el",
+"start": 45.486,
+"end": 45.501
+},
+{
+"text": "instituto.",
+"start": 45.501,
+"end": 46.252
+},
+{
+"text": "Comenta",
+"start": 46.572,
+"end": 46.624
+},
+{
+"text": "qué",
+"start": 46.624,
+"end": 46.863
+},
+{
+"text": "habilidad",
+"start": 46.863,
+"end": 47.467
+},
+{
+"text": "del",
+"start": 47.467,
+"end": 47.592
+},
+{
+"text": "arco",
+"start": 47.728,
+"end": 47.946
+},
+{
+"text": "dos",
+"start": 47.946,
+"end": 48.102
+},
+{
+"text": "te",
+"start": 48.175,
+"end": 48.269
+},
+{
+"text": "ha",
+"start": 48.321,
+"end": 48.425
+},
+{
+"text": "gustado",
+"start": 48.425,
+"end": 48.925
+},
+{
+"text": "más.",
+"start": 48.925,
+"end": 49.466
+},
+{
+"text": "Y",
+"start": 49.606,
+"end": 49.633
+},
+{
+"text": "sigue",
+"start": 49.633,
+"end": 49.767
+},
+{
+"text": "la",
+"start": 49.895,
+"end": 49.906
+},
+{
+"text": "serie:",
+"start": 49.906,
+"end": 50.409
+},
+{
+"text": "empieza",
+"start": 50.409,
+"end": 50.923
+},
+{
+"text": "el",
+"start": 50.923,
+"end": 51.052
+},
+{
+"text": "rango",
+"start": 51.063,
+"end": 51.416
+},
+{
+"text": "C.",
+"start": 51.427,
+"end": 51.748
+}
+]
