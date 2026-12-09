@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y dos. Kai lleva tres días sin hablar con Leo.",
+  "start": 0.25,
+  "end": 3.765
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo intenta arreglarlo. Pero no para de hablar él.",
+  "start": 3.905,
+  "end": 6.528
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "Tienes dos orejas y una boca. Úsalas en ese orden.",
+  "start": 6.848,
+  "end": 10.371
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: no interrumpas.",
+  "start": 10.751,
+  "end": 12.375
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Kai empieza a contar. Leo quiere opinar. Y se muerde la lengua.",
+  "start": 12.515,
+  "end": 15.809
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El silencio le da espacio al otro para seguir.",
+  "start": 15.949,
+  "end": 18.517
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: pregunta.",
+  "start": 18.897,
+  "end": 20.305
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "No le preguntes si está bien. Pregúntale: ¿qué ha pasado?",
+  "start": 20.445,
+  "end": 23.263
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Y Kai lo suelta: sus padres se separan.",
+  "start": 23.403,
+  "end": 25.696
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: repite lo que entendiste.",
+  "start": 26.076,
+  "end": 28.251
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo dice: o sea, te sientes solo y nadie te ha preguntado.",
+  "start": 28.391,
+  "end": 31.399
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Kai asiente. Por fin alguien le entiende.",
+  "start": 31.539,
+  "end": 33.695
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "No hacía falta un consejo. Hacía falta escucharle.",
+  "start": 33.835,
+  "end": 36.754
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Oído Sabio.",
+  "start": 36.894,
+  "end": 38.813
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 38.953,
+  "end": 40.415
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y tres!",
+  "start": 40.555,
+  "end": 41.987
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Escuchar es el regalo más barato. Y el más raro.",
+  "start": 42.307,
+  "end": 45.488
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero al día siguiente, Dani y Bruno se pelean en el recreo. Y los dos quieren que Leo elija bando.",
+  "start": 45.808,
+  "end": 51.09
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta a quién te gustaría que te escuchara más.",
+  "start": 51.23,
+  "end": 53.874
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué bando elige Leo.",
+  "start": 54.014,
+  "end": 56.48
+ }
+]

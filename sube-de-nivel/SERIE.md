@@ -47,6 +47,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 39 | Mente de Fénix | 39 → 40 | **Mente de Fénix**: aprender de un fracaso (averiguar qué pasó, no es personal, cambiar y probar en pequeño) | La feria de jóvenes emprendedores contra el Norte | ✅ hecho |
 | 40 | La feria de emprendedores | 40 → 41 · **rango A** | Jefe del arco 4: Lengua de Plata, Escudo Anti-Timo y Mente de Fénix en la feria contra el Norte (primer premio) | Nueva misión: el último rango | ✅ hecho |
 | 41 | Ojo del Alma | 41 → 42 | **Ojo del Alma**: entender lo que sientes (ponle nombre, búscalo en el cuerpo, pregunta qué te pide). Nueva mentora: Pilar | Kai no le habla | ✅ hecho |
+| 42 | Oído Sabio | 42 → 43 | **Oído Sabio**: escuchar de verdad (no interrumpir, preguntar, repetir lo que entendiste) | Dani y Bruno se pelean y quieren que Leo elija bando | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
