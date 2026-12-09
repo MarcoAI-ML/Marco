@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintiocho. Dani ha suspendido matemáticas. Y dice que no necesita a nadie.",
+  "start": 0.25,
+  "end": 4.889
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Pero Leo lo ve en la biblioteca, borrando el mismo ejercicio sin parar.",
+  "start": 5.029,
+  "end": 8.917
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Pedir ayuda no es de débiles. Es de estrategas.",
+  "start": 9.237,
+  "end": 11.899
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: ofrece sin humillar.",
+  "start": 12.28,
+  "end": 14.174
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo no le dice: eso es facilísimo. Le dice: a mí también me costó.",
+  "start": 14.314,
+  "end": 18.133
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Y se sienta a su lado. Sin prisa.",
+  "start": 18.273,
+  "end": 20.218
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: enseña a pescar.",
+  "start": 20.598,
+  "end": 22.393
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "No le da las respuestas. Le pregunta: ¿qué paso harías primero?",
+  "start": 22.533,
+  "end": 25.976
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Dani se equivoca. Lo intenta otra vez. Y lo saca él solo.",
+  "start": 26.116,
+  "end": 29.335
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: da las gracias de verdad.",
+  "start": 29.715,
+  "end": 31.817
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "En casa, Leo le dice a su madre: gracias por la comida de cada día.",
+  "start": 31.957,
+  "end": 35.701
+ },
+ {
+  "i": 12,
+  "quien": "MAMÁ",
+  "texto": "¿Y esto a qué viene?",
+  "start": 36.021,
+  "end": 37.276
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo sonríe. Y Dani le manda un mensaje: gracias, tío.",
+  "start": 37.596,
+  "end": 40.546
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Dani aprueba el examen de recuperación.",
+  "start": 40.686,
+  "end": 42.905
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Mano Abierta.",
+  "start": 43.045,
+  "end": 45.044
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 45.184,
+  "end": 46.646
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintinueve!",
+  "start": 46.786,
+  "end": 48.153
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Lo que das con la mano abierta vuelve multiplicado.",
+  "start": 48.473,
+  "end": 51.623
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero el médico le dice a Leo que tiene la espalda torcida.",
+  "start": 51.944,
+  "end": 55.063
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta a quién le darías las gracias hoy.",
+  "start": 55.203,
+  "end": 57.512
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver cómo lo arregla Leo.",
+  "start": 57.652,
+  "end": 60.068
+ }
+]
