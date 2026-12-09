@@ -1,0 +1,191 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel uno. Rango E. El más bajo que existe.",
+  "start": 0.25,
+  "end": 2.494
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Así empieza cada lunes de Leo.",
+  "start": 2.634,
+  "end": 4.627
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Hasta que esta mañana, algo le habla.",
+  "start": 4.767,
+  "end": 6.783
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Jugador detectado. Bienvenido al Sistema.",
+  "start": 6.923,
+  "end": 9.269
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Misión uno: la alarma.",
+  "start": 9.649,
+  "end": 11.118
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Levántate antes de que vuelva a sonar.",
+  "start": 11.258,
+  "end": 13.601
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Leo la apaga… y se da la vuelta.",
+  "start": 13.741,
+  "end": 15.497
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Misión fallida. Menos diez de experiencia.",
+  "start": 15.877,
+  "end": 18.397
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Misión dos: desayunar sin mirar el móvil.",
+  "start": 18.777,
+  "end": 21.168
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "El panel le sigue hasta la cocina.",
+  "start": 21.308,
+  "end": 23.301
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Su hermana Nora no ve nada.",
+  "start": 23.441,
+  "end": 25.141
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Pero ve a su hermano sin móvil… y se asusta.",
+  "start": 25.281,
+  "end": 27.724
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Más veinte de experiencia.",
+  "start": 27.864,
+  "end": 29.519
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Misión tres: veinte flexiones.",
+  "start": 29.899,
+  "end": 31.867
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "A la séptima, se cae de cara.",
+  "start": 32.007,
+  "end": 33.634
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "El Sistema escribe: ¿eso es todo?",
+  "start": 33.774,
+  "end": 35.696
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Leo aprieta los dientes y sigue.",
+  "start": 35.836,
+  "end": 37.69
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Diecinueve. Veinte.",
+  "start": 37.83,
+  "end": 39.034
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Misión completada. Más cien de experiencia.",
+  "start": 39.414,
+  "end": 41.984
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel dos!",
+  "start": 42.124,
+  "end": 42.897
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Primera ranura de habilidad: desbloqueada.",
+  "start": 43.037,
+  "end": 45.31
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Al salir de casa, la vecina del cuarto le para.",
+  "start": 45.45,
+  "end": 48.095
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Le mira encima de la cabeza y sonríe.",
+  "start": 48.235,
+  "end": 50.374
+ },
+ {
+  "i": 24,
+  "quien": "UME",
+  "texto": "Nivel dos. Vas lento, chaval.",
+  "start": 50.694,
+  "end": 52.538
+ },
+ {
+  "i": 25,
+  "quien": "NARRADOR",
+  "texto": "Ella también ve el Sistema.",
+  "start": 52.858,
+  "end": 54.486
+ },
+ {
+  "i": 26,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad debería aprender Leo.",
+  "start": 54.626,
+  "end": 57.206
+ },
+ {
+  "i": 27,
+  "quien": "NARRADOR",
+  "texto": "Y síguele hasta el nivel cien.",
+  "start": 57.346,
+  "end": 59.048
+ }
+]
