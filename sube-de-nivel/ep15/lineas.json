@@ -79,71 +79,71 @@
  {
   "i": 12,
   "quien": "NARRADOR",
-  "texto": "Leo escribe una nota: quiero ser capitán.",
+  "texto": "Leo escribe una nota: quiero ser un gran capitán.",
   "start": 28.97,
-  "end": 31.268
+  "end": 31.681
  },
  {
   "i": 13,
   "quien": "NARRADOR",
   "texto": "Los días malos, la lee… y sigue.",
-  "start": 31.408,
-  "end": 33.353
+  "start": 31.821,
+  "end": 33.766
  },
  {
   "i": 14,
   "quien": "NARRADOR",
   "texto": "Tres semanas sin fallar ni un solo día.",
-  "start": 33.493,
-  "end": 35.718
+  "start": 33.906,
+  "end": 36.131
  },
  {
   "i": 15,
   "quien": "NARRADOR",
   "texto": "Habilidad aprendida: Llama Interior.",
-  "start": 35.858,
-  "end": 37.878
+  "start": 36.271,
+  "end": 38.291
  },
  {
   "i": 16,
   "quien": "NARRADOR",
   "texto": "Más cien de experiencia.",
-  "start": 38.018,
-  "end": 39.479
+  "start": 38.431,
+  "end": 39.892
  },
  {
   "i": 17,
   "quien": "NARRADOR",
   "texto": "¡Nivel dieciséis!",
-  "start": 39.619,
-  "end": 40.795
+  "start": 40.032,
+  "end": 41.208
  },
  {
   "i": 18,
   "quien": "REN",
   "texto": "Ahora ya no dependes de las ganas.",
-  "start": 41.115,
-  "end": 43.087
+  "start": 41.528,
+  "end": 43.5
  },
  {
   "i": 19,
   "quien": "NARRADOR",
   "texto": "Pero el lunes, Leo descubre que tiene tres exámenes… y un partido.",
-  "start": 43.407,
-  "end": 46.951
+  "start": 43.82,
+  "end": 47.364
  },
  {
   "i": 20,
   "quien": "NARRADOR",
   "texto": "Comenta qué haces tú cuando no tienes ganas.",
-  "start": 47.091,
-  "end": 49.5
+  "start": 47.504,
+  "end": 49.913
  },
  {
   "i": 21,
   "quien": "NARRADOR",
   "texto": "Y sigue la serie para ver cómo lo organiza.",
-  "start": 49.64,
-  "end": 51.961
+  "start": 50.053,
+  "end": 52.374
  }
 ]

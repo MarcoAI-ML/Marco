@@ -20,6 +20,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 12 | Lengua Universal | 12 → 13 | **Lengua Universal**: idiomas (10 min al día, rodearse, hablar sin miedo) | Llega Emma; Kai también quiere hablar con ella | ✅ hecho
 | 13 | Armadura del Sueño | 13 → 14 | **Armadura del Sueño**: dormir (móvil fuera 1 h antes, misma hora, cuarto oscuro y fresco) | Ren obliga a Leo a hacer un trabajo con Kai | ✅ hecho
 | 14 | Pacto de Rivales | 14 → 15 | **Pacto de Rivales**: trabajo en equipo (repartir por fuerzas, escuchar antes de hablar, compartir el mérito) | Leo se despierta sin ganas de nada | ✅ hecho
+| 15 | Llama Interior | 15 → 16 | **Llama Interior**: motivación (regla de los 2 minutos, no romper la cadena, recordar el porqué) | Tres exámenes y un partido la misma semana | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

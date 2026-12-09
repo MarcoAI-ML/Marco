@@ -22,6 +22,10 @@ case "$DESDE" in voz)
   python3 "$M/check.py" check.json
   paso "render"; $HF render -o video-FINAL.mp4 > render.log 2>&1; tail -n 6 render.log | grep -E "MB|Render" || true
   node "$M/generar.mjs" --sin-subs > /dev/null; $HF render -o video-SIN-SUBTITULOS.mp4 > render2.log 2>&1; node "$M/generar.mjs" > /dev/null
+  # el render puede aplicar ganancia al audio: se vuelve a poner la mezcla exacta (vídeo sin recodificar)
+  for f in video-FINAL.mp4 video-SIN-SUBTITULOS.mp4; do
+    ffmpeg -hide_banner -loglevel error -y -i "$f" -i assets/mezcla.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest "_tmp_$f" && mv "_tmp_$f" "$f"
+  done
   paso "comprobaciones"
   for f in video-FINAL.mp4 video-SIN-SUBTITULOS.mp4; do
     d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
