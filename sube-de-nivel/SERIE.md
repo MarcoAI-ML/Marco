@@ -40,6 +40,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 32 | Ojo del Mercader | 32 → 33 | **Ojo del Mercader**: comprar con cabeza (precio por kilo, necesitar o querer, detectar los trucos) | Una bici de 300 euros | ✅ hecho
 | 33 | Primer Encargo | 33 → 34 | **Primer Encargo**: ganar dinero (qué sabes hacer, ponerle precio, cumplir siempre). Llega la señora Pilar | Hablar delante de cien vecinos | ✅ hecho
 | 34 | Lengua de Plata | 34 → 35 | **Lengua de Plata**: hablar en público (empezar con una historia, solo tres ideas, mirar a los ojos y respirar) | «¡Has ganado un móvil gratis!» | ✅ hecho
+| 35 | Escudo Anti-Timo | 35 → 36 | **Escudo Anti-Timo**: estafas (demasiado bueno para ser verdad, la prisa es una trampa, nunca dar tus datos) | A Leo no le llega el día | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

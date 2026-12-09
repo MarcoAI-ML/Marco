@@ -1,0 +1,902 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.7
+},
+{
+"text": "treinta",
+"start": 0.7,
+"end": 1.144
+},
+{
+"text": "y",
+"start": 1.144,
+"end": 1.207
+},
+{
+"text": "cinco.",
+"start": 1.207,
+"end": 1.525
+},
+{
+"text": "¡Has",
+"start": 1.525,
+"end": 1.649
+},
+{
+"text": "ganado",
+"start": 1.889,
+"end": 2.109
+},
+{
+"text": "un",
+"start": 2.109,
+"end": 2.234
+},
+{
+"text": "móvil!",
+"start": 2.234,
+"end": 2.732
+},
+{
+"text": "Solo",
+"start": 2.742,
+"end": 3.0
+},
+{
+"text": "paga",
+"start": 3.0,
+"end": 3.182
+},
+{
+"text": "dos",
+"start": 3.278,
+"end": 3.441
+},
+{
+"text": "euros",
+"start": 3.441,
+"end": 3.71
+},
+{
+"text": "de",
+"start": 3.796,
+"end": 3.882
+},
+{
+"text": "envío.",
+"start": 3.882,
+"end": 4.457
+},
+{
+"text": "Leo",
+"start": 4.597,
+"end": 4.998
+},
+{
+"text": "pulsa",
+"start": 4.998,
+"end": 5.129
+},
+{
+"text": "el",
+"start": 5.129,
+"end": 5.26
+},
+{
+"text": "enlace.",
+"start": 5.26,
+"end": 5.651
+},
+{
+"text": "Y",
+"start": 5.651,
+"end": 5.717
+},
+{
+"text": "le",
+"start": 5.717,
+"end": 5.847
+},
+{
+"text": "piden",
+"start": 5.847,
+"end": 6.174
+},
+{
+"text": "los",
+"start": 6.174,
+"end": 6.417
+},
+{
+"text": "datos",
+"start": 6.417,
+"end": 6.697
+},
+{
+"text": "de",
+"start": 6.697,
+"end": 6.827
+},
+{
+"text": "la",
+"start": 6.827,
+"end": 6.958
+},
+{
+"text": "tarjeta.",
+"start": 6.958,
+"end": 7.667
+},
+{
+"text": "Cuando",
+"start": 7.987,
+"end": 8.099
+},
+{
+"text": "algo",
+"start": 8.271,
+"end": 8.393
+},
+{
+"text": "es",
+"start": 8.393,
+"end": 8.504
+},
+{
+"text": "gratis",
+"start": 8.606,
+"end": 8.971
+},
+{
+"text": "y",
+"start": 8.971,
+"end": 9.042
+},
+{
+"text": "tiene",
+"start": 9.042,
+"end": 9.407
+},
+{
+"text": "prisa,",
+"start": 9.407,
+"end": 9.904
+},
+{
+"text": "el",
+"start": 9.904,
+"end": 10.046
+},
+{
+"text": "producto",
+"start": 10.046,
+"end": 10.614
+},
+{
+"text": "eres",
+"start": 10.634,
+"end": 10.928
+},
+{
+"text": "tú.",
+"start": 10.928,
+"end": 11.354
+},
+{
+"text": "Lección",
+"start": 11.734,
+"end": 11.755
+},
+{
+"text": "uno:",
+"start": 11.954,
+"end": 12.154
+},
+{
+"text": "demasiado",
+"start": 12.154,
+"end": 12.751
+},
+{
+"text": "bueno",
+"start": 12.751,
+"end": 13.066
+},
+{
+"text": "para",
+"start": 13.118,
+"end": 13.265
+},
+{
+"text": "ser",
+"start": 13.527,
+"end": 13.569
+},
+{
+"text": "verdad.",
+"start": 13.569,
+"end": 14.272
+},
+{
+"text": "Nadie",
+"start": 14.412,
+"end": 14.444
+},
+{
+"text": "regala",
+"start": 14.644,
+"end": 14.844
+},
+{
+"text": "móviles",
+"start": 14.844,
+"end": 15.244
+},
+{
+"text": "a",
+"start": 15.317,
+"end": 15.36
+},
+{
+"text": "desconocidos.",
+"start": 15.36,
+"end": 16.339
+},
+{
+"text": "Desconfía.",
+"start": 16.402,
+"end": 17.181
+},
+{
+"text": "Leo",
+"start": 17.321,
+"end": 17.596
+},
+{
+"text": "cierra",
+"start": 17.596,
+"end": 17.929
+},
+{
+"text": "la",
+"start": 17.929,
+"end": 18.062
+},
+{
+"text": "página.",
+"start": 18.062,
+"end": 18.698
+},
+{
+"text": "Lección",
+"start": 19.078,
+"end": 19.681
+},
+{
+"text": "dos:",
+"start": 19.681,
+"end": 19.862
+},
+{
+"text": "la",
+"start": 19.862,
+"end": 19.978
+},
+{
+"text": "prisa",
+"start": 19.978,
+"end": 20.275
+},
+{
+"text": "es",
+"start": 20.275,
+"end": 20.391
+},
+{
+"text": "una",
+"start": 20.391,
+"end": 20.572
+},
+{
+"text": "trampa.",
+"start": 20.572,
+"end": 21.175
+},
+{
+"text": "Solo",
+"start": 21.315,
+"end": 21.6
+},
+{
+"text": "diez",
+"start": 21.6,
+"end": 21.884
+},
+{
+"text": "minutos.",
+"start": 21.884,
+"end": 22.385
+},
+{
+"text": "Cuenta",
+"start": 22.453,
+"end": 22.738
+},
+{
+"text": "bloqueada.",
+"start": 22.738,
+"end": 23.405
+},
+{
+"text": "Última",
+"start": 23.464,
+"end": 23.739
+},
+{
+"text": "oportunidad.",
+"start": 23.739,
+"end": 24.455
+},
+{
+"text": "Los",
+"start": 24.595,
+"end": 24.91
+},
+{
+"text": "timadores",
+"start": 24.91,
+"end": 25.374
+},
+{
+"text": "meten",
+"start": 25.374,
+"end": 25.643
+},
+{
+"text": "prisa",
+"start": 25.708,
+"end": 26.023
+},
+{
+"text": "para",
+"start": 26.023,
+"end": 26.264
+},
+{
+"text": "que",
+"start": 26.264,
+"end": 26.505
+},
+{
+"text": "no",
+"start": 26.505,
+"end": 26.607
+},
+{
+"text": "pienses.",
+"start": 26.607,
+"end": 27.284
+},
+{
+"text": "Lección",
+"start": 27.664,
+"end": 28.272
+},
+{
+"text": "tres:",
+"start": 28.272,
+"end": 28.452
+},
+{
+"text": "nunca",
+"start": 28.452,
+"end": 28.751
+},
+{
+"text": "des",
+"start": 28.751,
+"end": 28.931
+},
+{
+"text": "tus",
+"start": 28.931,
+"end": 29.111
+},
+{
+"text": "datos.",
+"start": 29.111,
+"end": 29.659
+},
+{
+"text": "Ni",
+"start": 29.799,
+"end": 29.934
+},
+{
+"text": "la",
+"start": 29.934,
+"end": 30.069
+},
+{
+"text": "tarjeta,",
+"start": 30.069,
+"end": 30.545
+},
+{
+"text": "ni",
+"start": 30.61,
+"end": 30.712
+},
+{
+"text": "la",
+"start": 30.712,
+"end": 30.834
+},
+{
+"text": "contraseña,",
+"start": 30.834,
+"end": 31.514
+},
+{
+"text": "ni",
+"start": 31.57,
+"end": 31.682
+},
+{
+"text": "códigos",
+"start": 31.682,
+"end": 32.111
+},
+{
+"text": "por",
+"start": 32.111,
+"end": 32.288
+},
+{
+"text": "mensaje.",
+"start": 32.399,
+"end": 32.968
+},
+{
+"text": "Si",
+"start": 33.108,
+"end": 33.437
+},
+{
+"text": "dudas,",
+"start": 33.437,
+"end": 33.693
+},
+{
+"text": "entra",
+"start": 33.693,
+"end": 34.004
+},
+{
+"text": "tú",
+"start": 34.068,
+"end": 34.141
+},
+{
+"text": "en",
+"start": 34.141,
+"end": 34.269
+},
+{
+"text": "la",
+"start": 34.269,
+"end": 34.397
+},
+{
+"text": "web",
+"start": 34.397,
+"end": 34.589
+},
+{
+"text": "oficial.",
+"start": 34.589,
+"end": 35.037
+},
+{
+"text": "O",
+"start": 35.037,
+"end": 35.101
+},
+{
+"text": "pregunta",
+"start": 35.101,
+"end": 35.612
+},
+{
+"text": "a",
+"start": 35.612,
+"end": 35.676
+},
+{
+"text": "un",
+"start": 35.676,
+"end": 35.731
+},
+{
+"text": "adulto.",
+"start": 35.823,
+"end": 36.426
+},
+{
+"text": "Al",
+"start": 36.566,
+"end": 36.651
+},
+{
+"text": "día",
+"start": 36.651,
+"end": 36.862
+},
+{
+"text": "siguiente,",
+"start": 36.862,
+"end": 37.538
+},
+{
+"text": "Pilar",
+"start": 37.538,
+"end": 37.855
+},
+{
+"text": "recibe",
+"start": 37.855,
+"end": 38.109
+},
+{
+"text": "un",
+"start": 38.109,
+"end": 38.383
+},
+{
+"text": "mensaje",
+"start": 38.383,
+"end": 38.785
+},
+{
+"text": "falso",
+"start": 38.816,
+"end": 39.123
+},
+{
+"text": "del",
+"start": 39.123,
+"end": 39.302
+},
+{
+"text": "banco.",
+"start": 39.313,
+"end": 39.799
+},
+{
+"text": "Leo",
+"start": 39.939,
+"end": 40.274
+},
+{
+"text": "lo",
+"start": 40.274,
+"end": 40.321
+},
+{
+"text": "reconoce",
+"start": 40.507,
+"end": 40.749
+},
+{
+"text": "al",
+"start": 40.843,
+"end": 40.936
+},
+{
+"text": "instante.",
+"start": 40.936,
+"end": 41.439
+},
+{
+"text": "Y",
+"start": 41.439,
+"end": 41.457
+},
+{
+"text": "le",
+"start": 41.504,
+"end": 41.616
+},
+{
+"text": "salva",
+"start": 41.616,
+"end": 41.923
+},
+{
+"text": "los",
+"start": 41.923,
+"end": 42.109
+},
+{
+"text": "ahorros.",
+"start": 42.109,
+"end": 42.752
+},
+{
+"text": "Habilidad",
+"start": 42.892,
+"end": 43.228
+},
+{
+"text": "aprendida:",
+"start": 43.228,
+"end": 43.984
+},
+{
+"text": "Escudo",
+"start": 43.984,
+"end": 44.361
+},
+{
+"text": "Anti-Timo.",
+"start": 44.361,
+"end": 45.138
+},
+{
+"text": "Más",
+"start": 45.278,
+"end": 45.831
+},
+{
+"text": "cien",
+"start": 45.831,
+"end": 45.89
+},
+{
+"text": "de",
+"start": 45.89,
+"end": 45.989
+},
+{
+"text": "experiencia.",
+"start": 45.989,
+"end": 46.74
+},
+{
+"text": "¡Nivel",
+"start": 46.88,
+"end": 47.416
+},
+{
+"text": "treinta",
+"start": 47.416,
+"end": 47.934
+},
+{
+"text": "y",
+"start": 47.934,
+"end": 48.008
+},
+{
+"text": "seis!",
+"start": 48.008,
+"end": 48.303
+},
+{
+"text": "El",
+"start": 48.623,
+"end": 48.877
+},
+{
+"text": "que",
+"start": 48.877,
+"end": 49.132
+},
+{
+"text": "tiene",
+"start": 49.132,
+"end": 49.386
+},
+{
+"text": "prisa",
+"start": 49.386,
+"end": 49.683
+},
+{
+"text": "por",
+"start": 49.683,
+"end": 49.819
+},
+{
+"text": "tu",
+"start": 49.878,
+"end": 50.005
+},
+{
+"text": "dinero,",
+"start": 50.005,
+"end": 50.387
+},
+{
+"text": "no",
+"start": 50.387,
+"end": 50.599
+},
+{
+"text": "es",
+"start": 50.599,
+"end": 50.658
+},
+{
+"text": "tu",
+"start": 50.658,
+"end": 50.785
+},
+{
+"text": "amigo.",
+"start": 50.785,
+"end": 51.362
+},
+{
+"text": "Pero",
+"start": 51.682,
+"end": 52.017
+},
+{
+"text": "entre",
+"start": 52.017,
+"end": 52.353
+},
+{
+"text": "clases,",
+"start": 52.353,
+"end": 52.738
+},
+{
+"text": "entreno,",
+"start": 52.738,
+"end": 53.262
+},
+{
+"text": "robots",
+"start": 53.308,
+"end": 53.436
+},
+{
+"text": "y",
+"start": 53.666,
+"end": 53.721
+},
+{
+"text": "clientes,",
+"start": 53.721,
+"end": 54.401
+},
+{
+"text": "a",
+"start": 54.41,
+"end": 54.465
+},
+{
+"text": "Leo",
+"start": 54.465,
+"end": 54.539
+},
+{
+"text": "no",
+"start": 54.64,
+"end": 54.732
+},
+{
+"text": "le",
+"start": 54.741,
+"end": 54.851
+},
+{
+"text": "llega",
+"start": 54.851,
+"end": 55.117
+},
+{
+"text": "el",
+"start": 55.127,
+"end": 55.218
+},
+{
+"text": "día.",
+"start": 55.228,
+"end": 55.595
+},
+{
+"text": "Comenta",
+"start": 55.735,
+"end": 55.96
+},
+{
+"text": "si",
+"start": 56.009,
+"end": 56.097
+},
+{
+"text": "alguna",
+"start": 56.097,
+"end": 56.508
+},
+{
+"text": "vez",
+"start": 56.577,
+"end": 56.743
+},
+{
+"text": "te",
+"start": 56.743,
+"end": 56.88
+},
+{
+"text": "han",
+"start": 56.88,
+"end": 57.096
+},
+{
+"text": "intentado",
+"start": 57.096,
+"end": 57.742
+},
+{
+"text": "timar.",
+"start": 57.742,
+"end": 58.339
+},
+{
+"text": "Y",
+"start": 58.479,
+"end": 58.78
+},
+{
+"text": "sigue",
+"start": 58.78,
+"end": 59.082
+},
+{
+"text": "la",
+"start": 59.082,
+"end": 59.383
+},
+{
+"text": "serie",
+"start": 59.383,
+"end": 59.434
+},
+{
+"text": "para",
+"start": 59.434,
+"end": 59.629
+},
+{
+"text": "ver",
+"start": 59.722,
+"end": 59.897
+},
+{
+"text": "cómo",
+"start": 59.897,
+"end": 60.164
+},
+{
+"text": "organiza",
+"start": 60.164,
+"end": 60.698
+},
+{
+"text": "su",
+"start": 60.698,
+"end": 60.862
+},
+{
+"text": "tiempo.",
+"start": 60.862,
+"end": 61.273
+}
+]
