@@ -60,7 +60,8 @@ function nuevo(id, tipo, sala, x, cara = 1) {
 const L0 = EP.leo; nuevo("leo", "leo", L0.sala, L0.x, L0.cara || SALA[L0.sala].dir);
 if (L0.pose) CH.leo.pose = [[0, L0.pose, 0.01]];
 if (L0.expr) CH.leo.expr = [[0, ...L0.expr]];
-for (const p of EP.reparto || []) { nuevo(p.id, p.tipo, p.sala, p.x, p.cara || -SALA[p.sala].dir); if (p.pose) CH[p.id].pose = [[0, p.pose, 0.01]]; if (p.expr) CH[p.id].expr = [[0, ...p.expr]]; }
+for (const p of EP.reparto || []) { nuevo(p.id, p.tipo, p.sala, p.x, p.cara || -SALA[p.sala].dir); if (p.pose) CH[p.id].pose = [[0, p.pose, 0.01]]; if (p.expr) CH[p.id].expr = [[0, ...p.expr]]; if (p.oculto) CH[p.id].op = [[0, 0]]; }
+const ORBES = []; // esferas de energía en la mano: {who, keys:[[t, tamaño]], col}
 function posAt(id, t) { // posición en el mundo (para la cámara y los bocadillos)
   const c = CH[id]; let [x, y] = c.start;
   for (const [t0, t1, nx, ny] of c.moves) { if (t >= t1) { x = nx; y = ny; continue; } if (t > t0) { const p = (t - t0) / (t1 - t0); return [x + (nx - x) * p, y + (ny - y) * p]; } break; }
@@ -139,6 +140,10 @@ for (const { t, c } of cmds) {
     }
     case "mover": { const [who, x, d = 0.6, ez = "io"] = a; const c_ = CH[who]; const r = salaDe(who, t); const [, y] = posAt(who, t); c_.moves.push([t, t + d, wx(r, x), y, ez]); break; }
     case "mira": CH[a[0]].face.push([t, a[1]]); break;
+    case "aparece": CH[a[0]].op.push([t, 0], [t + 0.3, 1]); sx(t, "magia", 0.4); break;
+    case "desaparece": CH[a[0]].op.push([t, 1], [t + 0.3, 0]); break;
+    case "orbe": { const [who, tam, col] = a; let o = ORBES.find((x) => x.who === who); if (!o) { o = { who, keys: [[0, 0]], col: col || "#22d3ee" }; ORBES.push(o); }
+      o.keys.push([t, o.keys[o.keys.length - 1][1]], [t + (a[3] ?? 0.4), tam]); if (tam > o.keys[o.keys.length - 3][1]) sx(t, tam > 0.5 ? "magia" : "pop", 0.45); break; }
     case "cara": CH[a[0]].expr.push([t, a[1], a[2] || 0, a[3] ? 1 : 0]); break;
     case "pose": CH[a[0]].pose.push([t, a[1], a[2] ?? 0.25]); if (a[1] === "suelo") { sx(t + 0.1, "caida", 0.55); } break;
     case "salto": CH[a[0]].hops.push([t, a[2] || 0.45, a[1] || 90]); sx(t, "pop", 0.35); break;
@@ -147,7 +152,7 @@ for (const { t, c } of cmds) {
     case "hablar": CH[a[0]].talk.push([t, T(a[1])]); break;
     case "aura": CH[a[0]].aura.push([t, a[1]]); if (a[2]) CH[a[0]].auraCol = a[2]; break;
     case "marca": { const id = `mk${MARKS.length}`; const [who, tipo, t1] = a; MARKS.push({ id, who, t0: t, t1: T(t1 ?? t + 1.4), tipo });
-      const sym = { "!": `<b style="color:#facc15">!</b>`, "?": `<b style="color:#38bdf8">?</b>`, sudor: icon("drop", "#7dd3fc", 90), corazon: icon("heart", "#f43f5e", 96), enfado: icon("lightning", "#ef4444", 96), idea: icon("lightbulb", "#facc15", 100) }[tipo];
+      const sym = { "!": `<b style="color:#facc15">!</b>`, "?": `<b style="color:#38bdf8">?</b>`, sudor: icon("drop", "#7dd3fc", 90), corazon: icon("heart", "#f43f5e", 96), enfado: icon("lightning", "#ef4444", 96), idea: icon("lightbulb", "#facc15", 100), fuego: icon("fire", "#f97316", 110) }[tipo];
       WH.push(`<div class="mark" id="${id}">${sym}</div>`); sx(t, "pop", 0.4); break; }
     case "panel": {
       const o = a[0]; const P = PANEL[o.tipo || "info"]; const id = `pn${nP++}`;
@@ -367,6 +372,9 @@ const mundoHTML = `<template>
       ${roomsBack}
       <path id="camino-in" d="${PATH_D}" fill="none" stroke="#c4b5fd" stroke-width="8" stroke-linecap="round" opacity=".55" stroke-dasharray="${Math.ceil(total) + 10}"/>
       ${chars}
+      ${ORBES.map((o) => `<g id="orbe-${o.who}" style="opacity:0"><circle r="120" fill="url(#orbeG-${o.who})"/><circle r="46" fill="${o.col}"/><circle r="30" fill="#fff" opacity=".9"/>
+        <g class="espiral"><path d="M0,0 m-40,0 a40,40 0 1 1 80,0 a30,30 0 1 1 -60,0 a20,20 0 1 1 40,0" stroke="#fff" stroke-width="7" fill="none" opacity=".85"/><path d="M-62,-10 Q0,-80 62,-10 M-62,10 Q0,80 62,10" stroke="${o.col}" stroke-width="5" fill="none" opacity=".8"/></g></g>
+        <radialGradient id="orbeG-${o.who}"><stop offset="0" stop-color="${o.col}" stop-opacity=".8"/><stop offset="1" stop-color="${o.col}" stop-opacity="0"/></radialGradient>`).join("")}
       ${roomsFront}
     </svg>
     ${titles}
@@ -384,7 +392,7 @@ const mundoHTML = `<template>
 </div>
 <script>
   window.DUR = ${DUR};
-  window.D = ${JSON.stringify({ CAM, SHAKES, LEVEL, EXP, CH: Object.values(CH), TEXTS, PROPS, MARKS, PATH_KEYS })};
+  window.D = ${JSON.stringify({ CAM, SHAKES, LEVEL, EXP, CH: Object.values(CH), TEXTS, PROPS, MARKS, PATH_KEYS, ORBES })};
   window.BUILD = function (tl) {
     ${g.join("\n    ")}
   };

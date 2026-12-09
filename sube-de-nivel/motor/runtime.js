@@ -124,6 +124,7 @@
   const texts = D.TEXTS.map((x) => ({ ...x, el: $("#" + x.id) }));
   const props = D.PROPS.map((p) => ({ ...p, el: $("#" + p.id + " svg") }));
   const marks = D.MARKS.map((m) => ({ ...m, el: $("#" + m.id) }));
+  const orbes = (D.ORBES || []).map((o) => ({ ...o, el: $("#orbe-" + o.who), sp: $("#orbe-" + o.who + " .espiral") }));
   const paths = ["#camino", "#camino-glow", "#camino-in"].map((s) => $(s));
   const pathLen = paths[0].getTotalLength();
   const twk = [...root.querySelectorAll(".twk")], sway = [...root.querySelectorAll(".sway")];
@@ -147,6 +148,14 @@
     // personajes
     const ST = {};
     for (const { c, R } of chars) { const st = charState(t, c); ST[c.id] = st; poseChar(R, t, st); }
+    // esferas de energía en la mano delantera
+    for (const o of orbes) {
+      const st = ST[o.who]; const tam = track(t, o.keys, E.io2)[0]; o.el.style.opacity = tam > 0.01 ? 1 : 0; if (tam <= 0.01) continue;
+      const rad = (d) => (d * Math.PI) / 180, rot2 = (p, c, a) => { const s_ = Math.sin(rad(a)), c_ = Math.cos(rad(a)); const dx = p[0] - c[0], dy = p[1] - c[1]; return [c[0] + dx * c_ - dy * s_, c[1] + dx * s_ + dy * c_]; };
+      let h = rot2([61, -150], [60, -318], (st.armF || 0) + 6); h = rot2(h, [0, -170], st.lean || 0); h = rot2(h, [0, 0], st.rot || 0); h = [h[0], h[1] - (st.lift || 0)];
+      const x = st.x + h[0] * st.face * st.sc, y = st.y + h[1] * st.sc, pul = 1 + Math.sin(t * 11) * 0.06;
+      o.el.setAttribute("transform", `translate(${x},${y}) scale(${tam * pul})`); o.sp.setAttribute("transform", `rotate(${t * 240})`);
+    }
     // marcas sobre la cabeza (! ? gota…)
     for (const m of marks) {
       const st = ST[m.who]; const k = clamp((t - m.t0) / 0.25), out = clamp((t - m.t1) / 0.2);

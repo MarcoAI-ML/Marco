@@ -1,0 +1,37 @@
+# Sube de nivel: continuidad de la serie
+
+Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mira la última fila de la tabla.
+
+## Estado de Leo por episodio
+
+| Ep | Título | Nivel (inicio → fin) | Habilidad nueva | Gancho para el siguiente |
+| --- | --- | --- | --- | --- |
+| 1 | El Sistema | 1 → 2 | Primera ranura de habilidad (vacía) | La vecina Ume también ve el Sistema |
+| 2 | La Esfera Espiral | 2 → 3 | **Esfera Espiral**: concentración, una tarea cada vez | Aparece Kai, nivel 9 | ✅ hecho
+
+## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
+
+- **Leo** (16–17 años): sudadera gris en el rango E. Voz: el narrador cuenta su historia; Leo casi no habla.
+- **Maestra Ume:** la vecina del 4.º, moño blanco, gafas y chaqueta verde. Fue jugadora del Sistema hace años. Voz `ef_dora`.
+- **Nora:** hermana pequeña, coletas y sudadera rosa. Sospecha algo y es el humor de la serie. Voz `ef_dora` más rápida.
+- **Kai:** el rival, pelo de pincho y chaqueta roja. Empieza en el nivel 9 y siempre va por delante. Voz `em_alex`.
+- **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
+
+## Reglas de la serie
+
+- **Gancho:** el episodio empieza diciendo el nivel de Leo («Nivel dos…»), para que se entienda sin haber visto los anteriores.
+- **Bloques:** Misión o Lección 1, 2 y 3, cada uno en una sala distinta del mismo mundo, con el camino que se dibuja entre salas.
+- **Clímax:** habilidad aprendida, EXP y ¡NIVEL N!.
+- **Final:** un gancho para el siguiente episodio y el CTA de comentar y seguir.
+- **Habilidades:** inspiradas en anime pero con nombre y dibujo propios, y siempre metáfora de un hábito real (ver `../animia/ESTRATEGIA.md`).
+- **Duración:** 50–62 s. Todo el audio es apto para monetizar: voz Kokoro (Apache 2.0), música sintetizada por `motor/musica.py` (original) y efectos de Pixabay o sintetizados.
+
+## Próximos episodios (plan del arco 1, rango E)
+
+3. **Paso Fantasma:** Kai le reta a llegar antes que él a clase; Leo aprende a organizarse (puntualidad). Nivel 4.
+4. **Copias de Estudio:** el primer examen; Leo estudia en bloques con copias de sí mismo. Nivel 5.
+5. **Fruta Maldita:** una «fruta» que da fuerza pero le prohíbe mentir; la ventaja tiene un precio. Nivel 6.
+6. **Ojo del Egoísta:** prueba de fútbol con el Maestro Bruno; ve la jugada antes que nadie. Nivel 7.
+7. **Ritmo del Trueno:** mil repeticiones de un solo golpe (práctica deliberada). Nivel 8.
+8. **Ejército de Ecos:** invoca a sus versiones pasadas y aprende de sus errores. Nivel 9.
+9. **Jefe del arco 1:** el examen final contra Kai. Nivel 10 → rango D.

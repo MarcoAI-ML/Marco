@@ -147,6 +147,16 @@ export const SETS = {
       <g transform="translate(640,${FL - 380})"><rect x="-170" y="-8" width="340" height="16" rx="8" fill="#9ca3af"/><rect x="-200" y="-50" width="40" height="100" rx="8" fill="#111827"/><rect x="160" y="-50" width="40" height="100" rx="8" fill="#111827"/></g>`,
     frente: ``,
   }),
+  tatami: () => ({
+    pared: "#3a2f22", suelo: "#a3a065",
+    fondo: `${[0, 220, 440, 660].map((x) => `<rect x="${x + 10}" y="${FL + 6}" width="200" height="${RH - FL}" fill="none" stroke="#6b6a3a" stroke-width="6"/>`).join("")}
+      <g transform="translate(130,120)"><rect width="150" height="380" rx="8" fill="#f5f0e1"/><rect y="-14" width="150" height="20" rx="8" fill="#78350f"/><rect y="374" width="150" height="20" rx="8" fill="#78350f"/>
+        <path d="M75,80 C40,140 110,190 75,260 M50,300 Q75,320 100,300" stroke="#1f2937" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+      <rect x="380" y="150" width="420" height="300" rx="10" fill="#f5f0e1" opacity=".9"/><path d="M590,150 V450 M380,300 H800" stroke="#78350f" stroke-width="10"/><circle cx="700" cy="220" r="40" fill="#fca5a5" opacity=".7"/>
+      <g transform="translate(720,${FL})"><rect x="-60" y="-40" width="120" height="40" rx="8" fill="#57534e"/><path d="M0,-40 C-10,-90 -40,-110 -70,-120 M0,-60 C20,-110 50,-120 70,-110" stroke="#78350f" stroke-width="10" fill="none"/>
+        <g class="sway"><circle cx="-70" cy="-130" r="34" fill="#15803d"/><circle cx="70" cy="-120" r="30" fill="#166534"/><circle cx="0" cy="-150" r="30" fill="#16a34a"/></g></g>`,
+    frente: `<g transform="translate(440,${FL})"><rect x="-130" y="-90" width="260" height="22" rx="6" fill="#78350f"/><rect x="-115" y="-68" width="230" height="68" rx="6" fill="#b91c1c" opacity=".85"/><ellipse cx="0" cy="-100" rx="40" ry="10" fill="#e5e7eb"/></g>`,
+  }),
   campo: () => ({
     pared: "#0f2a1a", suelo: "#15803d",
     fondo: `<rect x="0" y="0" width="${RW}" height="300" fill="#0b1226"/>${[120, 440, 760].map((x) => `<g transform="translate(${x},40)"><rect x="-6" y="0" width="12" height="200" fill="#64748b"/><rect x="-50" y="-30" width="100" height="40" rx="8" fill="#f8fafc"/><ellipse cx="0" cy="40" rx="200" ry="140" fill="url(#lampG)"/></g>`).join("")}

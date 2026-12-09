@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel dos. Y la vecina del cuarto lo sabe.",
+  "start": 0.25,
+  "end": 2.544
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Se llama Ume. Y fue jugadora mucho antes que él.",
+  "start": 2.684,
+  "end": 5.322
+ },
+ {
+  "i": 3,
+  "quien": "UME",
+  "texto": "Si quieres subir, primero aprende a concentrarte.",
+  "start": 5.642,
+  "end": 8.478
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Esfera Espiral.",
+  "start": 8.798,
+  "end": 10.641
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Junta toda tu energía en un solo punto.",
+  "start": 10.781,
+  "end": 13.151
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo lo intenta… y le sale una chispa.",
+  "start": 13.291,
+  "end": 15.292
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Le vibra el móvil. Y la chispa desaparece.",
+  "start": 15.432,
+  "end": 17.728
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: cero distracciones.",
+  "start": 17.868,
+  "end": 19.762
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Ume le quita el móvil y lo encierra en una caja.",
+  "start": 19.902,
+  "end": 22.421
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Veinticinco minutos de estudio. Una sola tarea.",
+  "start": 22.561,
+  "end": 25.33
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Minuto cinco: Nora pone música a todo volumen.",
+  "start": 25.47,
+  "end": 28.033
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo respira… y no se mueve.",
+  "start": 28.173,
+  "end": 29.776
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Minuto quince: la esfera ya es como una canica.",
+  "start": 29.916,
+  "end": 32.461
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: aguantar.",
+  "start": 32.601,
+  "end": 34.053
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Minuto veinticuatro. Le arde la cabeza.",
+  "start": 34.193,
+  "end": 36.538
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Veinticinco.",
+  "start": 36.678,
+  "end": 37.645
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Esfera Espiral.",
+  "start": 37.785,
+  "end": 39.88
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 40.02,
+  "end": 41.481
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel tres!",
+  "start": 41.621,
+  "end": 42.466
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "La esfera brilla en su mano… y alguien aplaude desde la puerta.",
+  "start": 42.606,
+  "end": 46.001
+ },
+ {
+  "i": 21,
+  "quien": "KAI",
+  "texto": "¿Nivel tres? Qué tierno. Yo voy por el nueve.",
+  "start": 46.321,
+  "end": 48.764
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta si Leo alcanzará a Kai.",
+  "start": 49.084,
+  "end": 51.138
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver el siguiente nivel.",
+  "start": 51.278,
+  "end": 53.677
+ }
+]

@@ -1,0 +1,782 @@
+[
+{
+"text": "Nivel",
+"start": 0,
+"end": 0.35
+},
+{
+"text": "dos.",
+"start": 0.35,
+"end": 0.55
+},
+{
+"text": "Y",
+"start": 0.55,
+"end": 0.63
+},
+{
+"text": "la",
+"start": 0.63,
+"end": 0.77
+},
+{
+"text": "vecina",
+"start": 0.77,
+"end": 1.19
+},
+{
+"text": "del",
+"start": 1.19,
+"end": 1.4
+},
+{
+"text": "cuarto",
+"start": 1.4,
+"end": 1.82
+},
+{
+"text": "lo",
+"start": 1.82,
+"end": 1.93
+},
+{
+"text": "sabe.",
+"start": 2.01,
+"end": 2.46
+},
+{
+"text": "Se",
+"start": 2.46,
+"end": 2.51
+},
+{
+"text": "llama",
+"start": 2.71,
+"end": 2.96
+},
+{
+"text": "Ume.",
+"start": 2.96,
+"end": 3.16
+},
+{
+"text": "Y",
+"start": 3.16,
+"end": 3.23
+},
+{
+"text": "fue",
+"start": 3.23,
+"end": 3.4
+},
+{
+"text": "jugadora",
+"start": 3.53,
+"end": 3.99
+},
+{
+"text": "mucho",
+"start": 3.99,
+"end": 4.33
+},
+{
+"text": "antes",
+"start": 4.33,
+"end": 4.67
+},
+{
+"text": "que",
+"start": 4.67,
+"end": 4.88
+},
+{
+"text": "él.",
+"start": 4.88,
+"end": 5.27
+},
+{
+"text": "Si",
+"start": 5.27,
+"end": 5.605
+},
+{
+"text": "quieres",
+"start": 5.605,
+"end": 5.94
+},
+{
+"text": "subir,",
+"start": 5.94,
+"end": 6.34
+},
+{
+"text": "primero",
+"start": 6.34,
+"end": 6.8
+},
+{
+"text": "aprende",
+"start": 6.81,
+"end": 7.27
+},
+{
+"text": "a",
+"start": 7.27,
+"end": 7.33
+},
+{
+"text": "concentrarte.",
+"start": 7.33,
+"end": 8.38
+},
+{
+"text": "Lección",
+"start": 8.84,
+"end": 8.88
+},
+{
+"text": "uno:",
+"start": 9.09,
+"end": 9.23
+},
+{
+"text": "la",
+"start": 9.23,
+"end": 9.37
+},
+{
+"text": "Esfera",
+"start": 9.37,
+"end": 9.74
+},
+{
+"text": "Espiral.",
+"start": 9.85,
+"end": 10.52
+},
+{
+"text": "Junta",
+"start": 10.63,
+"end": 10.92
+},
+{
+"text": "toda",
+"start": 10.92,
+"end": 11.21
+},
+{
+"text": "tu",
+"start": 11.21,
+"end": 11.34
+},
+{
+"text": "energía",
+"start": 11.55,
+"end": 11.86
+},
+{
+"text": "en",
+"start": 11.86,
+"end": 12
+},
+{
+"text": "un",
+"start": 12,
+"end": 12.14
+},
+{
+"text": "solo",
+"start": 12.14,
+"end": 12.43
+},
+{
+"text": "punto.",
+"start": 12.43,
+"end": 13.06
+},
+{
+"text": "Leo",
+"start": 13.06,
+"end": 13.36
+},
+{
+"text": "lo",
+"start": 13.36,
+"end": 13.39
+},
+{
+"text": "intenta…",
+"start": 13.64,
+"end": 13.86
+},
+{
+"text": "y",
+"start": 13.86,
+"end": 13.92
+},
+{
+"text": "le",
+"start": 13.93,
+"end": 14.06
+},
+{
+"text": "sale",
+"start": 14.06,
+"end": 14.26
+},
+{
+"text": "una",
+"start": 14.37,
+"end": 14.52
+},
+{
+"text": "chispa.",
+"start": 14.53,
+"end": 15.22
+},
+{
+"text": "Le",
+"start": 15.22,
+"end": 15.29
+},
+{
+"text": "vibra",
+"start": 15.37,
+"end": 15.68
+},
+{
+"text": "el",
+"start": 15.68,
+"end": 15.8
+},
+{
+"text": "móvil.",
+"start": 15.8,
+"end": 16.14
+},
+{
+"text": "Y",
+"start": 16.14,
+"end": 16.18
+},
+{
+"text": "la",
+"start": 16.21,
+"end": 16.33
+},
+{
+"text": "chispa",
+"start": 16.33,
+"end": 16.72
+},
+{
+"text": "desaparece.",
+"start": 16.72,
+"end": 17.7
+},
+{
+"text": "Lección",
+"start": 17.9,
+"end": 18.12
+},
+{
+"text": "dos:",
+"start": 18.18,
+"end": 18.42
+},
+{
+"text": "cero",
+"start": 18.42,
+"end": 18.66
+},
+{
+"text": "distracciones.",
+"start": 18.66,
+"end": 19.58
+},
+{
+"text": "Ume",
+"start": 19.69,
+"end": 19.83
+},
+{
+"text": "le",
+"start": 19.91,
+"end": 19.98
+},
+{
+"text": "quita",
+"start": 19.98,
+"end": 20.31
+},
+{
+"text": "el",
+"start": 20.31,
+"end": 20.41
+},
+{
+"text": "móvil",
+"start": 20.57,
+"end": 20.77
+},
+{
+"text": "y",
+"start": 20.77,
+"end": 20.83
+},
+{
+"text": "lo",
+"start": 20.83,
+"end": 20.96
+},
+{
+"text": "encierra",
+"start": 20.96,
+"end": 21.48
+},
+{
+"text": "en",
+"start": 21.48,
+"end": 21.61
+},
+{
+"text": "una",
+"start": 21.61,
+"end": 21.81
+},
+{
+"text": "caja.",
+"start": 21.81,
+"end": 22.3
+},
+{
+"text": "Veinticinco",
+"start": 22.3,
+"end": 22.86
+},
+{
+"text": "minutos",
+"start": 22.86,
+"end": 23.29
+},
+{
+"text": "de",
+"start": 23.29,
+"end": 23.42
+},
+{
+"text": "estudio.",
+"start": 23.43,
+"end": 24.07
+},
+{
+"text": "Una",
+"start": 24.07,
+"end": 24.26
+},
+{
+"text": "sola",
+"start": 24.37,
+"end": 24.51
+},
+{
+"text": "tarea.",
+"start": 24.59,
+"end": 25.09
+},
+{
+"text": "Minuto",
+"start": 25.5,
+"end": 25.6
+},
+{
+"text": "cinco:",
+"start": 25.78,
+"end": 25.93
+},
+{
+"text": "Nora",
+"start": 25.93,
+"end": 26.2
+},
+{
+"text": "pone",
+"start": 26.2,
+"end": 26.4
+},
+{
+"text": "música",
+"start": 26.51,
+"end": 26.87
+},
+{
+"text": "a",
+"start": 26.88,
+"end": 26.94
+},
+{
+"text": "todo",
+"start": 26.94,
+"end": 27.18
+},
+{
+"text": "volumen.",
+"start": 27.29,
+"end": 27.95
+},
+{
+"text": "Leo",
+"start": 27.95,
+"end": 28.24
+},
+{
+"text": "respira…",
+"start": 28.24,
+"end": 28.73
+},
+{
+"text": "y",
+"start": 28.73,
+"end": 28.8
+},
+{
+"text": "no",
+"start": 28.8,
+"end": 28.86
+},
+{
+"text": "se",
+"start": 28.97,
+"end": 29.1
+},
+{
+"text": "mueve.",
+"start": 29.1,
+"end": 29.76
+},
+{
+"text": "Minuto",
+"start": 29.98,
+"end": 30.12
+},
+{
+"text": "quince:",
+"start": 30.26,
+"end": 30.54
+},
+{
+"text": "la",
+"start": 30.61,
+"end": 30.73
+},
+{
+"text": "esfera",
+"start": 30.73,
+"end": 31.09
+},
+{
+"text": "ya",
+"start": 31.09,
+"end": 31.21
+},
+{
+"text": "es",
+"start": 31.21,
+"end": 31.33
+},
+{
+"text": "como",
+"start": 31.33,
+"end": 31.57
+},
+{
+"text": "una",
+"start": 31.57,
+"end": 31.66
+},
+{
+"text": "canica.",
+"start": 31.77,
+"end": 32.37
+},
+{
+"text": "Lección",
+"start": 32.64,
+"end": 32.88
+},
+{
+"text": "tres:",
+"start": 32.92,
+"end": 33.2
+},
+{
+"text": "aguantar.",
+"start": 33.23,
+"end": 34.04
+},
+{
+"text": "Minuto",
+"start": 34.24,
+"end": 34.48
+},
+{
+"text": "veinticuatro.",
+"start": 34.52,
+"end": 35.08
+},
+{
+"text": "Le",
+"start": 35.08,
+"end": 35.14
+},
+{
+"text": "arde",
+"start": 35.25,
+"end": 35.51
+},
+{
+"text": "la",
+"start": 35.53,
+"end": 35.68
+},
+{
+"text": "cabeza.",
+"start": 35.68,
+"end": 36.4
+},
+{
+"text": "Veinticinco.",
+"start": 36.86,
+"end": 37.0
+},
+{
+"text": "Habilidad",
+"start": 37.02,
+"end": 37.62
+},
+{
+"text": "aprendida:",
+"start": 37.73,
+"end": 38.53
+},
+{
+"text": "Esfera",
+"start": 38.53,
+"end": 38.98
+},
+{
+"text": "Espiral.",
+"start": 38.98,
+"end": 39.78
+},
+{
+"text": "Más",
+"start": 39.78,
+"end": 40.36
+},
+{
+"text": "cien",
+"start": 40.36,
+"end": 40.41
+},
+{
+"text": "de",
+"start": 40.41,
+"end": 40.51
+},
+{
+"text": "experiencia.",
+"start": 40.51,
+"end": 41.28
+},
+{
+"text": "¡Nivel",
+"start": 41.28,
+"end": 41.85
+},
+{
+"text": "tres!",
+"start": 41.85,
+"end": 41.98
+},
+{
+"text": "La",
+"start": 42,
+"end": 42.13
+},
+{
+"text": "esfera",
+"start": 42.13,
+"end": 42.54
+},
+{
+"text": "brilla",
+"start": 42.55,
+"end": 42.98
+},
+{
+"text": "en",
+"start": 42.99,
+"end": 43.13
+},
+{
+"text": "su",
+"start": 43.13,
+"end": 43.26
+},
+{
+"text": "mano…",
+"start": 43.27,
+"end": 43.56
+},
+{
+"text": "y",
+"start": 43.56,
+"end": 43.63
+},
+{
+"text": "alguien",
+"start": 43.63,
+"end": 44.09
+},
+{
+"text": "aplaude",
+"start": 44.13,
+"end": 44.63
+},
+{
+"text": "desde",
+"start": 44.63,
+"end": 44.99
+},
+{
+"text": "la",
+"start": 44.99,
+"end": 45.1
+},
+{
+"text": "puerta.",
+"start": 45.23,
+"end": 45.88
+},
+{
+"text": "¿Nivel",
+"start": 45.88,
+"end": 46.38
+},
+{
+"text": "tres?",
+"start": 46.38,
+"end": 46.6
+},
+{
+"text": "Qué",
+"start": 46.66,
+"end": 46.82
+},
+{
+"text": "tierno.",
+"start": 46.82,
+"end": 47.4
+},
+{
+"text": "Yo",
+"start": 47.4,
+"end": 47.54
+},
+{
+"text": "voy",
+"start": 47.55,
+"end": 47.77
+},
+{
+"text": "por",
+"start": 47.77,
+"end": 47.99
+},
+{
+"text": "el",
+"start": 47.99,
+"end": 48.06
+},
+{
+"text": "nueve.",
+"start": 48.17,
+"end": 48.64
+},
+{
+"text": "Comenta",
+"start": 49.1,
+"end": 49.25
+},
+{
+"text": "si",
+"start": 49.38,
+"end": 49.42
+},
+{
+"text": "Leo",
+"start": 49.42,
+"end": 49.67
+},
+{
+"text": "alcanzará",
+"start": 49.67,
+"end": 50.43
+},
+{
+"text": "a",
+"start": 50.43,
+"end": 50.51
+},
+{
+"text": "Kai.",
+"start": 50.51,
+"end": 51.03
+},
+{
+"text": "Y",
+"start": 51.28,
+"end": 51.305
+},
+{
+"text": "sigue",
+"start": 51.305,
+"end": 51.43
+},
+{
+"text": "la",
+"start": 51.43,
+"end": 51.58
+},
+{
+"text": "serie",
+"start": 51.58,
+"end": 51.85
+},
+{
+"text": "para",
+"start": 51.85,
+"end": 52.06
+},
+{
+"text": "ver",
+"start": 52.1,
+"end": 52.3
+},
+{
+"text": "el",
+"start": 52.3,
+"end": 52.42
+},
+{
+"text": "siguiente",
+"start": 52.42,
+"end": 52.96
+},
+{
+"text": "nivel.",
+"start": 53.07,
+"end": 53.54
+}
+]
