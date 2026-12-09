@@ -53,6 +53,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 45 | Espejo Sereno | 45 → 46 | **Espejo Sereno**: compararse en redes (mirar detrás de la foto, tu yo de ayer, apuntar tus logros) | Kai desaparece del entrenamiento | ✅ hecho |
 | 46 | Lazo de Acero | 46 → 47 | **Lazo de Acero**: cuidar una amistad (aparecer en lo malo, pedir perdón, celebrar lo bueno) | Un señor se desploma en el parque | ✅ hecho |
 | 47 | Mano Sanadora | 47 → 48 | **Mano Sanadora**: primeros auxilios con la regla PAS (proteger, avisar al 112, socorrer) | El señor del parque llama a la puerta | ✅ hecho |
+| 48 | Corazón Agradecido | 48 → 49 | **Corazón Agradecido**: la gratitud (tres cosas buenas al día, decirlo en voz alta, fijarse en lo pequeño) | Bruno se rompe la pierna y el equipo necesita capitán | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

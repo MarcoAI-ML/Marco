@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y ocho. El señor del parque está en la puerta. Y trae una caja.",
+  "start": 0.25,
+  "end": 4.768
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Dentro: una carta. Gracias, chaval. Mis nietos todavía tienen abuelo.",
+  "start": 4.908,
+  "end": 8.666
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "Dar las gracias cuesta una palabra. Y vale una vida.",
+  "start": 8.986,
+  "end": 12.041
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: tres cosas buenas al día.",
+  "start": 12.421,
+  "end": 14.685
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada noche, Leo apunta tres cosas buenas.",
+  "start": 14.825,
+  "end": 17.268
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Un bocadillo caliente. Un pase bonito. Una risa con Kai.",
+  "start": 17.408,
+  "end": 20.797
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "El cerebro aprende a buscar lo bueno. Como un músculo.",
+  "start": 20.937,
+  "end": 23.832
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: dilo en voz alta.",
+  "start": 24.212,
+  "end": 25.942
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Leo le da las gracias a su madre por la cena. Ella se queda de piedra.",
+  "start": 26.082,
+  "end": 29.751
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Gracias de verdad: qué hizo y por qué te importa.",
+  "start": 29.891,
+  "end": 32.465
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: fíjate en lo pequeño.",
+  "start": 32.845,
+  "end": 34.89
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "El conserje que abre temprano. La frutera que le guarda fresas.",
+  "start": 35.03,
+  "end": 38.667
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Nadie se da cuenta. Leo, ahora, sí.",
+  "start": 38.807,
+  "end": 40.926
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Corazón Agradecido.",
+  "start": 41.066,
+  "end": 43.36
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 43.5,
+  "end": 44.962
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y nueve!",
+  "start": 45.102,
+  "end": 46.645
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Quien da las gracias por lo poco, vive en la abundancia.",
+  "start": 46.965,
+  "end": 50.091
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero Bruno se rompe la pierna. Y el equipo necesita capitán para la final.",
+  "start": 50.411,
+  "end": 54.535
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta a quién le darías las gracias hoy.",
+  "start": 54.675,
+  "end": 56.985
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo acepta el reto.",
+  "start": 57.125,
+  "end": 59.719
+ }
+]
