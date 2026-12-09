@@ -30,7 +30,8 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 22 | Escudo Digital | 22 → 23 | **Escudo Digital**: seguridad en internet (frase larga y distinta + verificación, perfil privado, ciberacoso: capturas, bloquear, denunciar, contarlo) | Vega le da un libro de 300 páginas | ✅ hecho
 | 23 | Raíz Profunda | 23 → 24 | **Raíz Profunda**: leer (veinte páginas al día, móvil fuera, contar lo leído) | Cambian a Leo de clase: no conoce a nadie | ✅ hecho
 | 24 | Puente de Amistad | 24 → 25 | **Puente de Amistad**: hacer amigos (primer paso con una pregunta, recordar nombres y detalles, proponer un plan concreto) | Club de robótica o entreno: el mismo día | ✅ hecho
-| 25 | Brújula Interior | 25 → 26 | **Brújula Interior**: decidir (pros y contras, qué te importa, tercera opción) | Kai se ríe del club y Leo explota | ✅ hecho |
+| 25 | Brújula Interior | 25 → 26 | **Brújula Interior**: decidir (pros y contras, qué te importa, tercera opción) | Kai se ríe del club y Leo explota | ✅ hecho
+| 26 | Corriente Serena | 26 → 27 | **Corriente Serena**: el enfado (pausa de diez segundos, ponerle nombre, hablar en «yo») | Ocho exámenes en una semana | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

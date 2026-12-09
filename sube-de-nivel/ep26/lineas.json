@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintiséis. Kai se ríe del club de robótica. Y Leo explota.",
+  "start": 0.25,
+  "end": 3.919
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Grita. Da una patada al banquillo. Bruno tiene que pararlo.",
+  "start": 4.059,
+  "end": 7.253
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "El río que se desborda lo arrasa todo. El que fluye llega al mar.",
+  "start": 7.573,
+  "end": 11.289
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Corriente Serena.",
+  "start": 11.669,
+  "end": 13.707
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cuando sientas el fuego, para. Diez segundos. Y aléjate si hace falta.",
+  "start": 13.847,
+  "end": 17.911
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo respira y cuenta hasta diez. El corazón baja.",
+  "start": 18.051,
+  "end": 20.871
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ponle nombre.",
+  "start": 21.251,
+  "end": 22.808
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "No es solo enfado. Es que le duele que se rían de sus amigos.",
+  "start": 22.948,
+  "end": 26.209
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Cuando lo nombra, pesa menos.",
+  "start": 26.349,
+  "end": 27.972
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: habla en primera persona.",
+  "start": 28.352,
+  "end": 30.547
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "No: eres un idiota. Sino: me molestó que te rieras del club.",
+  "start": 30.687,
+  "end": 34.011
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Kai se queda callado. Y luego confiesa.",
+  "start": 34.151,
+  "end": 36.379
+ },
+ {
+  "i": 13,
+  "quien": "KAI",
+  "texto": "Pensé que ibas a dejar el equipo.",
+  "start": 36.699,
+  "end": 38.652
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Se dan la mano. Y Kai promete ir a ver el robot.",
+  "start": 38.972,
+  "end": 41.719
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Corriente Serena.",
+  "start": 41.859,
+  "end": 44.007
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 44.147,
+  "end": 45.608
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintisiete!",
+  "start": 45.748,
+  "end": 47.004
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Controlar el fuego es más difícil que encenderlo.",
+  "start": 47.324,
+  "end": 50.342
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero llegan los exámenes del trimestre: ocho asignaturas en una semana.",
+  "start": 50.662,
+  "end": 54.755
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué haces tú cuando te enfadas.",
+  "start": 54.895,
+  "end": 57.076
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver cómo lo prepara Leo.",
+  "start": 57.216,
+  "end": 59.756
+ }
+]
