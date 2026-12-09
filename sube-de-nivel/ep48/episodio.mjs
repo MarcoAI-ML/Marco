@@ -5,7 +5,7 @@ export default (T) => ({
     vida: "#facc15", tres: "#16a34a", buenas: "#16a34a", bocadillo: "#f59e0b", pase: "#f59e0b", risa: "#f59e0b",
     cerebro: "#a78bfa", músculo: "#a78bfa", alta: "#22d3ee", piedra: "#22d3ee", verdad: "#16a34a", importa: "#16a34a",
     pequeño: "#facc15", conserje: "#facc15", frutera: "#facc15", sí: "#16a34a", corazón: "#ef4444", agradecido: "#ef4444",
-    cien: "#16a34a", nueve: "#7c3aed", abundancia: "#facc15", bruno: "#ef4444", pierna: "#ef4444", capitán: "#f59e0b",
+    cien: "#16a34a", nueve: "#7c3aed", abundancia: "#facc15", hugo: "#ef4444", pierna: "#ef4444", capitán: "#f59e0b",
     final: "#f59e0b", hoy: "#16a34a" },
   salas: [
     { id: "rellano", set: "rellano" },
@@ -20,7 +20,7 @@ export default (T) => ({
     { id: "pilar", tipo: "pilar", sala: "rellano", x: 530, cara: -1, oculto: true },
     { id: "mama", tipo: "mama", sala: "cocina", x: 760, cara: -1 },
     { id: "pilar3", tipo: "pilar", sala: "calle", x: 760, cara: -1, oculto: true },
-    { id: "bruno", tipo: "bruno", sala: "campo", x: 880, cara: -1 },
+    { id: "bruno", tipo: "hugo", sala: "campo", x: 880, cara: -1 },
   ],
   guion: [
     // GANCHO: el regalo del señor

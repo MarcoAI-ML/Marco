@@ -121,22 +121,22 @@
  {
   "i": 18,
   "quien": "NARRADOR",
-  "texto": "Pero Bruno se rompe la pierna. Y el equipo necesita capitán para la final.",
+  "texto": "Pero Hugo se rompe la pierna. Y el equipo necesita capitán para la final.",
   "start": 50.411,
-  "end": 54.535
+  "end": 54.435
  },
  {
   "i": 19,
   "quien": "NARRADOR",
   "texto": "Comenta a quién le darías las gracias hoy.",
-  "start": 54.675,
-  "end": 56.985
+  "start": 54.575,
+  "end": 56.885
  },
  {
   "i": 20,
   "quien": "NARRADOR",
   "texto": "Y sigue la serie para ver si Leo acepta el reto.",
-  "start": 57.125,
-  "end": 59.719
+  "start": 57.025,
+  "end": 59.619
  }
 ]
