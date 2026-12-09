@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintitrés. Y Vega le ha dado a Leo un libro de trescientas páginas.",
+  "start": 0.25,
+  "end": 4.236
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "A la tercera página, Leo ya está mirando el móvil.",
+  "start": 4.376,
+  "end": 7.168
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Un árbol no crece en un día. Crece cada día.",
+  "start": 7.488,
+  "end": 10.318
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Raíz Profunda.",
+  "start": 10.698,
+  "end": 12.595
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "No leas un libro. Lee veinte páginas. Solo veinte.",
+  "start": 12.735,
+  "end": 15.555
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Siempre a la misma hora: antes de dormir.",
+  "start": 15.695,
+  "end": 17.863
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: quita las distracciones.",
+  "start": 18.243,
+  "end": 20.263
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "El móvil se queda en la cocina. En su lugar, un marcapáginas.",
+  "start": 20.403,
+  "end": 23.841
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Si un capítulo le aburre, se lo salta. No pasa nada.",
+  "start": 23.981,
+  "end": 26.874
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: cuéntalo.",
+  "start": 27.254,
+  "end": 28.686
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Cada noche, Leo apunta una idea del libro en una libreta.",
+  "start": 28.826,
+  "end": 31.874
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y en la cena se la cuenta a Nora.",
+  "start": 32.014,
+  "end": 33.77
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Veinte páginas al día. Quince días. Trescientas páginas.",
+  "start": 33.91,
+  "end": 37.195
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Leo cierra el libro. Lo ha terminado.",
+  "start": 37.335,
+  "end": 39.255
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Raíz Profunda.",
+  "start": 39.395,
+  "end": 41.441
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 41.581,
+  "end": 43.043
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veinticuatro!",
+  "start": 43.183,
+  "end": 44.465
+ },
+ {
+  "i": 18,
+  "quien": "NORA",
+  "texto": "¿Me lo prestas? Quiero saber cómo acaba.",
+  "start": 44.785,
+  "end": 46.837
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero el lunes, cambian a Leo de clase. Y no conoce a nadie.",
+  "start": 47.157,
+  "end": 50.276
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué libro te ha enganchado más.",
+  "start": 50.416,
+  "end": 52.674
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo hace amigos.",
+  "start": 52.814,
+  "end": 55.252
+ }
+]

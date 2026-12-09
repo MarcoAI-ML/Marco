@@ -1,0 +1,872 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.6
+},
+{
+"text": "veintidós.",
+"start": 0.6,
+"end": 0.988
+},
+{
+"text": "Y",
+"start": 1.063,
+"end": 1.092
+},
+{
+"text": "alguien",
+"start": 1.092,
+"end": 1.593
+},
+{
+"text": "le",
+"start": 1.593,
+"end": 1.735
+},
+{
+"text": "escribe",
+"start": 1.735,
+"end": 2.132
+},
+{
+"text": "a",
+"start": 2.227,
+"end": 2.293
+},
+{
+"text": "Leo:",
+"start": 2.293,
+"end": 2.643
+},
+{
+"text": "sé",
+"start": 2.643,
+"end": 2.747
+},
+{
+"text": "tu",
+"start": 2.785,
+"end": 2.917
+},
+{
+"text": "contraseña.",
+"start": 2.974,
+"end": 3.693
+},
+{
+"text": "Su",
+"start": 3.833,
+"end": 4.247
+},
+{
+"text": "contraseña",
+"start": 4.247,
+"end": 4.536
+},
+{
+"text": "es",
+"start": 4.536,
+"end": 4.661
+},
+{
+"text": "su",
+"start": 4.661,
+"end": 4.767
+},
+{
+"text": "nombre",
+"start": 4.834,
+"end": 5.142
+},
+{
+"text": "y",
+"start": 5.142,
+"end": 5.19
+},
+{
+"text": "su",
+"start": 5.19,
+"end": 5.325
+},
+{
+"text": "cumpleaños.",
+"start": 5.325,
+"end": 6.105
+},
+{
+"text": "La",
+"start": 6.105,
+"end": 6.239
+},
+{
+"text": "misma",
+"start": 6.239,
+"end": 6.547
+},
+{
+"text": "en",
+"start": 6.586,
+"end": 6.711
+},
+{
+"text": "todo.",
+"start": 6.711,
+"end": 7.202
+},
+{
+"text": "Tu",
+"start": 7.522,
+"end": 7.82
+},
+{
+"text": "cuenta",
+"start": 7.82,
+"end": 8.118
+},
+{
+"text": "es",
+"start": 8.118,
+"end": 8.23
+},
+{
+"text": "tu",
+"start": 8.23,
+"end": 8.37
+},
+{
+"text": "casa.",
+"start": 8.37,
+"end": 8.789
+},
+{
+"text": "No",
+"start": 8.789,
+"end": 8.919
+},
+{
+"text": "dejes",
+"start": 8.919,
+"end": 9.283
+},
+{
+"text": "la",
+"start": 9.283,
+"end": 9.348
+},
+{
+"text": "llave",
+"start": 9.413,
+"end": 9.711
+},
+{
+"text": "debajo",
+"start": 9.804,
+"end": 10.205
+},
+{
+"text": "del",
+"start": 10.205,
+"end": 10.419
+},
+{
+"text": "felpudo.",
+"start": 10.419,
+"end": 11.183
+},
+{
+"text": "Lección",
+"start": 11.563,
+"end": 12.181
+},
+{
+"text": "uno:",
+"start": 12.181,
+"end": 12.304
+},
+{
+"text": "el",
+"start": 12.32,
+"end": 12.428
+},
+{
+"text": "Escudo",
+"start": 12.428,
+"end": 12.765
+},
+{
+"text": "Digital.",
+"start": 12.79,
+"end": 13.432
+},
+{
+"text": "Una",
+"start": 13.572,
+"end": 14.067
+},
+{
+"text": "contraseña",
+"start": 14.067,
+"end": 14.349
+},
+{
+"text": "larga,",
+"start": 14.408,
+"end": 14.854
+},
+{
+"text": "una",
+"start": 14.854,
+"end": 14.99
+},
+{
+"text": "frase",
+"start": 15.136,
+"end": 15.36
+},
+{
+"text": "que",
+"start": 15.437,
+"end": 15.564
+},
+{
+"text": "solo",
+"start": 15.564,
+"end": 15.739
+},
+{
+"text": "tú",
+"start": 15.836,
+"end": 15.952
+},
+{
+"text": "entiendes.",
+"start": 15.952,
+"end": 16.71
+},
+{
+"text": "Distinta",
+"start": 16.72,
+"end": 17.215
+},
+{
+"text": "en",
+"start": 17.215,
+"end": 17.342
+},
+{
+"text": "cada",
+"start": 17.555,
+"end": 17.604
+},
+{
+"text": "cuenta.",
+"start": 17.653,
+"end": 18.216
+},
+{
+"text": "Y",
+"start": 18.356,
+"end": 18.517
+},
+{
+"text": "el",
+"start": 18.517,
+"end": 18.84
+},
+{
+"text": "código",
+"start": 18.84,
+"end": 18.915
+},
+{
+"text": "de",
+"start": 18.915,
+"end": 19.036
+},
+{
+"text": "verificación,",
+"start": 19.036,
+"end": 19.715
+},
+{
+"text": "activado.",
+"start": 19.855,
+"end": 20.525
+},
+{
+"text": "Lección",
+"start": 20.905,
+"end": 21.474
+},
+{
+"text": "dos:",
+"start": 21.474,
+"end": 21.583
+},
+{
+"text": "cierra",
+"start": 21.583,
+"end": 21.918
+},
+{
+"text": "las",
+"start": 21.918,
+"end": 22.085
+},
+{
+"text": "ventanas.",
+"start": 22.085,
+"end": 22.772
+},
+{
+"text": "Perfil",
+"start": 22.912,
+"end": 22.996
+},
+{
+"text": "privado.",
+"start": 23.195,
+"end": 23.488
+},
+{
+"text": "Sin",
+"start": 23.562,
+"end": 23.729
+},
+{
+"text": "ubicación.",
+"start": 23.813,
+"end": 24.463
+},
+{
+"text": "Sin",
+"start": 24.463,
+"end": 24.588
+},
+{
+"text": "el",
+"start": 24.662,
+"end": 24.777
+},
+{
+"text": "nombre",
+"start": 24.777,
+"end": 25.165
+},
+{
+"text": "del",
+"start": 25.165,
+"end": 25.353
+},
+{
+"text": "instituto.",
+"start": 25.353,
+"end": 26.181
+},
+{
+"text": "Lo",
+"start": 26.321,
+"end": 26.55
+},
+{
+"text": "que",
+"start": 26.55,
+"end": 26.646
+},
+{
+"text": "subes",
+"start": 26.808,
+"end": 26.933
+},
+{
+"text": "a",
+"start": 26.933,
+"end": 26.99
+},
+{
+"text": "internet",
+"start": 26.99,
+"end": 27.439
+},
+{
+"text": "se",
+"start": 27.458,
+"end": 27.582
+},
+{
+"text": "queda",
+"start": 27.582,
+"end": 27.878
+},
+{
+"text": "para",
+"start": 27.878,
+"end": 28.098
+},
+{
+"text": "siempre.",
+"start": 28.146,
+"end": 28.767
+},
+{
+"text": "Lección",
+"start": 29.147,
+"end": 29.465
+},
+{
+"text": "tres:",
+"start": 29.465,
+"end": 29.783
+},
+{
+"text": "si",
+"start": 29.851,
+"end": 29.908
+},
+{
+"text": "te",
+"start": 29.908,
+"end": 30.034
+},
+{
+"text": "acosan,",
+"start": 30.034,
+"end": 30.535
+},
+{
+"text": "no",
+"start": 30.535,
+"end": 30.66
+},
+{
+"text": "estás",
+"start": 30.66,
+"end": 30.94
+},
+{
+"text": "solo.",
+"start": 31.036,
+"end": 31.489
+},
+{
+"text": "Leo",
+"start": 31.629,
+"end": 31.857
+},
+{
+"text": "no",
+"start": 31.857,
+"end": 31.933
+},
+{
+"text": "responde.",
+"start": 32.124,
+"end": 32.542
+},
+{
+"text": "Hace",
+"start": 32.542,
+"end": 32.79
+},
+{
+"text": "capturas",
+"start": 32.79,
+"end": 33.284
+},
+{
+"text": "de",
+"start": 33.284,
+"end": 33.379
+},
+{
+"text": "todo.",
+"start": 33.446,
+"end": 33.874
+},
+{
+"text": "Bloquea",
+"start": 34.014,
+"end": 34.223
+},
+{
+"text": "la",
+"start": 34.307,
+"end": 34.349
+},
+{
+"text": "cuenta,",
+"start": 34.349,
+"end": 34.84
+},
+{
+"text": "la",
+"start": 34.914,
+"end": 34.997
+},
+{
+"text": "denuncia…",
+"start": 34.997,
+"end": 35.52
+},
+{
+"text": "y",
+"start": 35.52,
+"end": 35.583
+},
+{
+"text": "se",
+"start": 35.583,
+"end": 35.688
+},
+{
+"text": "lo",
+"start": 35.771,
+"end": 35.834
+},
+{
+"text": "cuenta",
+"start": 35.834,
+"end": 36.232
+},
+{
+"text": "a",
+"start": 36.232,
+"end": 36.294
+},
+{
+"text": "su",
+"start": 36.294,
+"end": 36.42
+},
+{
+"text": "madre.",
+"start": 36.42,
+"end": 37.058
+},
+{
+"text": "El",
+"start": 37.198,
+"end": 37.72
+},
+{
+"text": "instituto",
+"start": 37.72,
+"end": 37.907
+},
+{
+"text": "encuentra",
+"start": 37.907,
+"end": 38.479
+},
+{
+"text": "al",
+"start": 38.479,
+"end": 38.607
+},
+{
+"text": "culpable:",
+"start": 38.607,
+"end": 39.237
+},
+{
+"text": "un",
+"start": 39.237,
+"end": 39.355
+},
+{
+"text": "jugador",
+"start": 39.355,
+"end": 39.809
+},
+{
+"text": "del",
+"start": 39.809,
+"end": 39.996
+},
+{
+"text": "Norte",
+"start": 39.996,
+"end": 40.311
+},
+{
+"text": "que",
+"start": 40.311,
+"end": 40.498
+},
+{
+"text": "no",
+"start": 40.498,
+"end": 40.626
+},
+{
+"text": "aceptó",
+"start": 40.626,
+"end": 40.991
+},
+{
+"text": "perder.",
+"start": 41.267,
+"end": 41.641
+},
+{
+"text": "Al",
+"start": 41.781,
+"end": 42.081
+},
+{
+"text": "día",
+"start": 42.081,
+"end": 42.108
+},
+{
+"text": "siguiente,",
+"start": 42.329,
+"end": 42.709
+},
+{
+"text": "le",
+"start": 42.709,
+"end": 42.78
+},
+{
+"text": "pide",
+"start": 42.841,
+"end": 43.098
+},
+{
+"text": "perdón.",
+"start": 43.098,
+"end": 43.725
+},
+{
+"text": "Habilidad",
+"start": 43.865,
+"end": 44.193
+},
+{
+"text": "aprendida:",
+"start": 44.193,
+"end": 44.905
+},
+{
+"text": "Escudo",
+"start": 44.905,
+"end": 45.2
+},
+{
+"text": "Digital.",
+"start": 45.364,
+"end": 46.01
+},
+{
+"text": "Más",
+"start": 46.15,
+"end": 46.74
+},
+{
+"text": "cien",
+"start": 46.74,
+"end": 46.768
+},
+{
+"text": "de",
+"start": 46.768,
+"end": 46.871
+},
+{
+"text": "experiencia.",
+"start": 46.871,
+"end": 47.611
+},
+{
+"text": "¡Nivel",
+"start": 47.751,
+"end": 47.847
+},
+{
+"text": "veintitrés!",
+"start": 48.136,
+"end": 49.057
+},
+{
+"text": "Ahora,",
+"start": 49.377,
+"end": 49.704
+},
+{
+"text": "un",
+"start": 49.704,
+"end": 50.032
+},
+{
+"text": "reto",
+"start": 50.032,
+"end": 50.174
+},
+{
+"text": "de",
+"start": 50.174,
+"end": 50.316
+},
+{
+"text": "verdad.",
+"start": 50.316,
+"end": 50.994
+},
+{
+"text": "Le",
+"start": 51.314,
+"end": 51.544
+},
+{
+"text": "da",
+"start": 51.544,
+"end": 51.774
+},
+{
+"text": "un",
+"start": 51.774,
+"end": 52.004
+},
+{
+"text": "libro",
+"start": 52.004,
+"end": 52.013
+},
+{
+"text": "de",
+"start": 52.013,
+"end": 52.138
+},
+{
+"text": "trescientas",
+"start": 52.138,
+"end": 52.73
+},
+{
+"text": "páginas.",
+"start": 52.73,
+"end": 53.169
+},
+{
+"text": "Y",
+"start": 53.169,
+"end": 53.196
+},
+{
+"text": "Leo",
+"start": 53.258,
+"end": 53.429
+},
+{
+"text": "nunca",
+"start": 53.429,
+"end": 53.742
+},
+{
+"text": "ha",
+"start": 53.751,
+"end": 53.877
+},
+{
+"text": "terminado",
+"start": 53.877,
+"end": 54.459
+},
+{
+"text": "uno.",
+"start": 54.459,
+"end": 54.934
+},
+{
+"text": "Comenta",
+"start": 55.074,
+"end": 55.343
+},
+{
+"text": "si",
+"start": 55.364,
+"end": 55.489
+},
+{
+"text": "usas",
+"start": 55.489,
+"end": 55.779
+},
+{
+"text": "la",
+"start": 55.779,
+"end": 55.893
+},
+{
+"text": "misma",
+"start": 55.965,
+"end": 56.297
+},
+{
+"text": "contraseña",
+"start": 56.297,
+"end": 57.033
+},
+{
+"text": "en",
+"start": 57.033,
+"end": 57.137
+},
+{
+"text": "todo.",
+"start": 57.24,
+"end": 57.769
+},
+{
+"text": "Y",
+"start": 57.909,
+"end": 57.976
+},
+{
+"text": "sigue",
+"start": 58.178,
+"end": 58.322
+},
+{
+"text": "la",
+"start": 58.322,
+"end": 58.447
+},
+{
+"text": "serie",
+"start": 58.457,
+"end": 58.803
+},
+{
+"text": "para",
+"start": 58.803,
+"end": 59.081
+},
+{
+"text": "ver",
+"start": 59.226,
+"end": 59.283
+},
+{
+"text": "si",
+"start": 59.283,
+"end": 59.418
+},
+{
+"text": "Leo",
+"start": 59.418,
+"end": 59.62
+},
+{
+"text": "lo",
+"start": 59.62,
+"end": 59.754
+},
+{
+"text": "termina.",
+"start": 59.754,
+"end": 60.254
+}
+]
