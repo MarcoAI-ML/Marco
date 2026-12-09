@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cinco. Y Leo se ha comido la fruta.",
+  "start": 0.25,
+  "end": 2.571
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Ahora es más fuerte… pero no puede mentir.",
+  "start": 2.711,
+  "end": 5.005
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: decir la verdad.",
+  "start": 5.145,
+  "end": 6.799
+ },
+ {
+  "i": 4,
+  "quien": "MAMA",
+  "texto": "¿Has hecho los deberes?",
+  "start": 7.119,
+  "end": 8.449
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo quiere decir que sí… y le sale un no.",
+  "start": 8.769,
+  "end": 10.913
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Así que los hace. Esa misma tarde.",
+  "start": 11.053,
+  "end": 13.101
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: la verdad, con cariño.",
+  "start": 13.241,
+  "end": 15.26
+ },
+ {
+  "i": 8,
+  "quien": "NORA",
+  "texto": "¿A que mi dibujo es precioso?",
+  "start": 15.58,
+  "end": 17.212
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "El dibujo es… raro.",
+  "start": 17.532,
+  "end": 18.876
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Leo le dice lo que le gusta… y lo que puede mejorar.",
+  "start": 19.016,
+  "end": 21.685
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Nora no se enfada. Lo mejora.",
+  "start": 21.825,
+  "end": 23.541
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: admitir el error.",
+  "start": 23.681,
+  "end": 25.501
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En el gimnasio, un balonazo rompe un cristal.",
+  "start": 25.641,
+  "end": 28.24
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Fue Leo. Y nadie le ha visto.",
+  "start": 28.38,
+  "end": 29.96
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Pero levanta la mano.",
+  "start": 30.1,
+  "end": 31.396
+ },
+ {
+  "i": 16,
+  "quien": "BRUNO",
+  "texto": "Gracias por decirlo. Eso es de capitán.",
+  "start": 31.716,
+  "end": 34.159
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Fruta Maldita.",
+  "start": 34.479,
+  "end": 36.527
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 36.667,
+  "end": 38.129
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel seis!",
+  "start": 38.269,
+  "end": 39.078
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Bruno le apunta a la prueba de fútbol.",
+  "start": 39.218,
+  "end": 41.362
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Pero Kai también juega.",
+  "start": 41.502,
+  "end": 42.97
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta: ¿tú habrías levantado la mano?",
+  "start": 43.11,
+  "end": 45.148
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver el partido.",
+  "start": 45.288,
+  "end": 47.264
+ }
+]

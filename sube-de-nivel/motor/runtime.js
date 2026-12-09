@@ -76,6 +76,7 @@
       else if (kind === "saluda") { st.armF = -160 + Math.sin(t * 12) * 18; }
       else if (kind === "risa") { st.lift += Math.abs(Math.sin(t * 14)) * 12; st.tilt = Math.sin(t * 7) * 5; st.mouth = "grin"; }
       else if (kind === "golpes") { const k = Math.sin(ph * Math.PI * 2); st.armF = k > 0 ? -100 * k : 0; st.armB = k < 0 ? 100 * k : 0; st.lean += 6; }
+      else if (kind === "escribir") { st.armF = -62 + Math.sin(t * 26 + ph) * 7; st.armB = -30; st.tilt = (st.tilt || 0) + 8; st.lean += 3; }
       else if (kind === "cargar") { st.armF = -55; st.armB = -45; st.lean = -3; st.dx = Math.sin(t * 60) * 3; st.aura = Math.max(st.aura, 0.6 + 0.2 * Math.sin(t * 9)); }
     }
     for (const [t0, t1] of c.talk) if (t > t0 && t < t1) st.mouth = Math.floor((t - t0) * 9) % 2 ? "open" : "flat";

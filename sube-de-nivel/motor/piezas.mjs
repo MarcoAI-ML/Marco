@@ -23,6 +23,7 @@ const HAIR = {
   coletas: (c) => `<ellipse cx="-92" cy="-440" rx="22" ry="44" fill="${c}" transform="rotate(-20,-92,-440)"/><ellipse cx="92" cy="-440" rx="22" ry="44" fill="${c}" transform="rotate(20,92,-440)"/><path d="M-80,-420 C-86,-516 84,-520 80,-420 C60,-470 20,-490 -10,-470 C-40,-480 -66,-460 -80,-420 Z" fill="${c}"/>`,
   pincho: (c) => `<path d="M-78,-428 L-74,-478 L-50,-466 L-36,-506 L-12,-478 L10,-514 L30,-480 L56,-500 L60,-462 L80,-432 C64,-470 -40,-474 -78,-428 Z" fill="${c}"/>`,
   calvo: (c) => `<ellipse cx="-74" cy="-436" rx="12" ry="24" fill="${c}"/><ellipse cx="74" cy="-436" rx="12" ry="24" fill="${c}"/>`,
+  capucha: (c) => `<path d="M-96,-380 C-110,-520 110,-520 96,-380 L80,-350 C84,-430 60,-490 0,-490 C-60,-490 -84,-430 -80,-350 Z" fill="${c}"/><path d="M-80,-440 C-60,-470 60,-470 80,-440 L80,-470 C60,-500 -60,-500 -80,-470 Z" fill="#000" opacity=".25"/>`,
   gorra: (c) => `<path d="M-78,-440 C-78,-520 78,-520 78,-440 Z" fill="${c}"/><path d="M40,-448 L118,-440 L118,-428 L40,-432 Z" fill="${c}"/>`,
 };
 const EXTRA = {
@@ -40,6 +41,8 @@ export const TIPOS = {
   kai:   { hair: "#0b0b10", style: "pincho", hood: "#dc2626", hoodD: "#991b1b", pants: "#111827", shoe: "#f9fafb", skin: "#e8b48f", scale: 1.02 },
   mama:  { hair: "#5b3a24", style: "larga", hood: "#f59e0b", hoodD: "#b45309", pants: "#1e3a8a", shoe: "#f3f4f6", scale: 0.96 },
   papa:  { hair: "#3f2a1d", style: "calvo", hood: "#2563eb", hoodD: "#1d4ed8", pants: "#374151", shoe: "#111827", extra: ["barba"], scale: 1.04 },
+  copia: { hair: "#2b1d14", style: "corto", hood: "#0891b2", hoodD: "#0e7490", pants: "#1f2937", shoe: "#e5e7eb", scale: 1 },
+  extrano: { hair: "#1e1b4b", style: "capucha", hood: "#1e1b4b", hoodD: "#151238", pants: "#0f0d24", shoe: "#312e81", skin: "#d9b49a", scale: 1.04 },
   bruno: { hair: "#111827", style: "gorra", hood: "#16a34a", hoodD: "#15803d", pants: "#14532d", shoe: "#f9fafb", skin: "#d6a37e", extra: ["silbato"], scale: 1.06 },
 };
 export function personaje(id, tipo) {

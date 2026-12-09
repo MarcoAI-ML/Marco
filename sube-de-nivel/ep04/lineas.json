@@ -1,0 +1,170 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuatro. Y el viernes tiene su primer examen.",
+  "start": 0.25,
+  "end": 3.075
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Cinco temas… y solo tres días.",
+  "start": 3.215,
+  "end": 5.071
+ },
+ {
+  "i": 3,
+  "quien": "NORA",
+  "texto": "Vas a suspender. Lo sé.",
+  "start": 5.391,
+  "end": 6.797
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: Copias de Estudio.",
+  "start": 7.117,
+  "end": 8.899
+ },
+ {
+  "i": 5,
+  "quien": "UME",
+  "texto": "Una copia, un tema. Nunca todo a la vez.",
+  "start": 9.219,
+  "end": 11.591
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo invoca tres copias de sí mismo.",
+  "start": 11.911,
+  "end": 14.132
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Cada una se lleva un tema distinto.",
+  "start": 14.272,
+  "end": 16.321
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: bloques cortos.",
+  "start": 16.461,
+  "end": 18.156
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Veinticinco minutos de estudio. Cinco de descanso.",
+  "start": 18.296,
+  "end": 21.165
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Al cuarto bloque, las copias ya bostezan.",
+  "start": 21.305,
+  "end": 23.674
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Pero aguantan.",
+  "start": 23.814,
+  "end": 24.747
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: preguntarse a sí mismo.",
+  "start": 24.887,
+  "end": 27.082
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo cierra el libro… y se hace preguntas.",
+  "start": 27.222,
+  "end": 29.416
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Lo que no sabe responder, lo repasa otra vez.",
+  "start": 29.556,
+  "end": 32.225
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Viernes. Examen.",
+  "start": 32.365,
+  "end": 33.52
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Leo sabe todas las respuestas.",
+  "start": 33.66,
+  "end": 35.53
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Saca un ocho.",
+  "start": 35.67,
+  "end": 36.693
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Copias de Estudio.",
+  "start": 36.833,
+  "end": 39.007
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 39.147,
+  "end": 40.608
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cinco!",
+  "start": 40.748,
+  "end": 41.765
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Al salir, un desconocido le ofrece una fruta que brilla.",
+  "start": 41.905,
+  "end": 44.913
+ },
+ {
+  "i": 22,
+  "quien": "EXTRAÑO",
+  "texto": "Te hará más fuerte. Pero tiene un precio.",
+  "start": 45.233,
+  "end": 47.749
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué asignatura se te da peor.",
+  "start": 48.069,
+  "end": 50.277
+ },
+ {
+  "i": 24,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: ¿se comerá Leo la fruta?",
+  "start": 50.417,
+  "end": 52.686
+ }
+]

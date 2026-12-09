@@ -9,6 +9,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 1 | El Sistema | 1 → 2 | Primera ranura de habilidad (vacía) | La vecina Ume también ve el Sistema |
 | 2 | La Esfera Espiral | 2 → 3 | **Esfera Espiral**: concentración, una tarea cada vez | Aparece Kai, nivel 9 | ✅ hecho
 | 3 | Paso Fantasma | 3 → 4 | **Paso Fantasma**: puntualidad (noche antes, cuenta atrás, margen) | Kai llega tarde; se acerca el primer examen | ✅ hecho
+| 4 | Copias de Estudio | 4 → 5 | **Copias de Estudio**: repartir temas, bloques cortos, autoexamen | Un desconocido le ofrece una fruta que brilla | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -16,6 +17,8 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **Maestra Ume:** la vecina del 4.º, moño blanco, gafas y chaqueta verde. Fue jugadora del Sistema hace años. Voz `ef_dora`.
 - **Nora:** hermana pequeña, coletas y sudadera rosa. Sospecha algo y es el humor de la serie. Voz `ef_dora` más rápida.
 - **Kai:** el rival, pelo de pincho y chaqueta roja. Empieza en el nivel 9 y siempre va por delante. Voz `em_alex`.
+- **El desconocido** (encapuchado morado, tipo `extrano`, voz `em_santa`): reparte frutas con precio.
+- **Copias de Leo** (tipo `copia`, sudadera turquesa).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 
 ## Reglas de la serie

@@ -148,7 +148,7 @@ for (const { t, c } of cmds) {
     case "pose": CH[a[0]].pose.push([t, a[1], a[2] ?? 0.25]); if (a[1] === "suelo") { sx(t + 0.1, "caida", 0.55); } break;
     case "salto": CH[a[0]].hops.push([t, a[2] || 0.45, a[1] || 90]); sx(t, "pop", 0.35); break;
     case "temblar": CH[a[0]].shakes.push([t, T(a[1])]); break;
-    case "flexiones": case "saluda": case "risa": case "golpes": case "cargar": CH[a[0]].loops.push([cmd, t, T(a[1]), a[2] || 0.7]); break;
+    case "flexiones": case "saluda": case "risa": case "golpes": case "escribir": case "cargar": CH[a[0]].loops.push([cmd, t, T(a[1]), a[2] || 0.7]); break;
     case "hablar": CH[a[0]].talk.push([t, T(a[1])]); break;
     case "aura": CH[a[0]].aura.push([t, a[1]]); if (a[2]) CH[a[0]].auraCol = a[2]; break;
     case "marca": { const id = `mk${MARKS.length}`; const [who, tipo, t1] = a; MARKS.push({ id, who, t0: t, t1: T(t1 ?? t + 1.4), tipo });
