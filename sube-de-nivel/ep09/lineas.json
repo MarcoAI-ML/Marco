@@ -72,113 +72,113 @@
  {
   "i": 11,
   "quien": "NARRADOR",
-  "texto": "Ve el hueco… y marca.",
+  "texto": "Ve el hueco y marca. Pero Kai marca dos.",
   "start": 22.654,
-  "end": 24.001
+  "end": 25.03
  },
  {
   "i": 12,
   "quien": "NARRADOR",
   "texto": "Prueba tres: el último tiro.",
-  "start": 24.381,
-  "end": 26.018
+  "start": 25.41,
+  "end": 27.046
  },
  {
   "i": 13,
   "quien": "NARRADOR",
   "texto": "Empate. Un solo disparo decide.",
-  "start": 26.158,
-  "end": 28.06
+  "start": 27.186,
+  "end": 29.088
  },
  {
   "i": 14,
   "quien": "NARRADOR",
   "texto": "Leo respira. Mil tiros en las piernas.",
-  "start": 28.2,
-  "end": 30.396
+  "start": 29.228,
+  "end": 31.424
  },
  {
   "i": 15,
   "quien": "NARRADOR",
   "texto": "Kai mira desde la barrera. Sin sonreír.",
-  "start": 30.536,
-  "end": 32.741
+  "start": 31.564,
+  "end": 33.769
  },
  {
   "i": 16,
   "quien": "NARRADOR",
   "texto": "¡Disparo Relámpago!",
-  "start": 32.881,
-  "end": 34.158
+  "start": 33.909,
+  "end": 35.186
  },
  {
   "i": 17,
   "quien": "NARRADOR",
   "texto": "¡Gol!",
-  "start": 34.298,
-  "end": 34.805
+  "start": 35.326,
+  "end": 35.834
  },
  {
   "i": 18,
   "quien": "NARRADOR",
   "texto": "Examen superado. ¡Rango D!",
-  "start": 34.945,
-  "end": 36.65
+  "start": 35.974,
+  "end": 37.679
  },
  {
   "i": 19,
   "quien": "NARRADOR",
   "texto": "Más cien de experiencia.",
-  "start": 36.79,
-  "end": 38.252
+  "start": 37.819,
+  "end": 39.28
  },
  {
   "i": 20,
   "quien": "NARRADOR",
   "texto": "¡Nivel diez!",
-  "start": 38.392,
-  "end": 39.256
+  "start": 39.42,
+  "end": 40.285
  },
  {
   "i": 21,
   "quien": "NARRADOR",
   "texto": "Kai le tiende la mano.",
-  "start": 39.396,
-  "end": 40.727
+  "start": 40.425,
+  "end": 41.755
  },
  {
   "i": 22,
   "quien": "KAI",
   "texto": "Esta vez ganas tú. La próxima, no.",
-  "start": 41.047,
-  "end": 43.141
+  "start": 42.075,
+  "end": 44.169
  },
  {
   "i": 23,
   "quien": "NARRADOR",
   "texto": "Fin del arco uno.",
-  "start": 43.461,
-  "end": 44.663
+  "start": 44.489,
+  "end": 45.692
  },
  {
   "i": 24,
   "quien": "SISTEMA",
   "texto": "Nuevo maestro desbloqueado.",
-  "start": 44.983,
-  "end": 46.698
+  "start": 46.012,
+  "end": 47.727
  },
  {
   "i": 25,
   "quien": "NARRADOR",
   "texto": "Comenta qué habilidad te ha gustado más.",
-  "start": 47.018,
-  "end": 49.305
+  "start": 48.047,
+  "end": 50.334
  },
  {
   "i": 26,
   "quien": "NARRADOR",
   "texto": "Y sigue la serie: empieza el rango D.",
-  "start": 49.445,
-  "end": 51.56
+  "start": 50.474,
+  "end": 52.589
  }
 ]

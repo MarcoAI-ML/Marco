@@ -13,6 +13,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 5 | Fruta Maldita | 5 → 6 | **Fruta Maldita**: no puede mentir (verdad, con cariño, admitir errores) | Bruno le apunta a la prueba de fútbol; Kai también juega | ✅ hecho
 | 6 | Ojo Táctico | 6 → 7 | **Ojo Táctico**: mirar antes de recibir, buscar el espacio, dar el pase | Leo capitán; Kai aprieta los puños | ✅ hecho
 | 7 | Disparo Relámpago | 7 → 8 | **Disparo Relámpago**: práctica deliberada (un tiro, despacio, cada día) | Kai, por primera vez, no sonríe | ✅ hecho
+| 8 | Ejército de Ecos | 8 → 9 | **Ejército de Ecos**: aprender de los errores pasados (libreta de errores) | Kai: «Nos vemos en el examen, capitán» | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
