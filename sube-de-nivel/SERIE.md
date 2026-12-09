@@ -49,6 +49,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 41 | Ojo del Alma | 41 → 42 | **Ojo del Alma**: entender lo que sientes (ponle nombre, búscalo en el cuerpo, pregunta qué te pide). Nueva mentora: Pilar | Kai no le habla | ✅ hecho |
 | 42 | Oído Sabio | 42 → 43 | **Oído Sabio**: escuchar de verdad (no interrumpir, preguntar, repetir lo que entendiste) | Dani y Bruno se pelean y quieren que Leo elija bando | ✅ hecho |
 | 43 | Pacto de Paz | 43 → 44 | **Pacto de Paz**: resolver un conflicto (primero calma, hablar desde el yo, la solución juntos) | Las tres de la mañana y Leo sigue con el móvil | ✅ hecho |
+| 44 | Cadena Rota | 44 → 45 | **Cadena Rota**: el móvil que te atrapa (notificaciones fuera, el móvil lejos, cambiarlo por otra cosa) | La foto perfecta de Emma | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

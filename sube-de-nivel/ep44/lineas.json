@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y cuatro. Son las tres de la mañana. Y Leo sigue con el móvil.",
+  "start": 0.25,
+  "end": 4.397
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Seis horas de pantalla al día. Y ni se ha dado cuenta.",
+  "start": 4.537,
+  "end": 7.556
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "El móvil es un gran criado. Pero un amo terrible.",
+  "start": 7.876,
+  "end": 10.932
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: apaga las notificaciones.",
+  "start": 11.312,
+  "end": 13.554
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada aviso es un anzuelo. Y está diseñado para que piques.",
+  "start": 13.694,
+  "end": 16.956
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo deja solo las llamadas y los mensajes de su familia.",
+  "start": 17.096,
+  "end": 20.127
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: el móvil, lejos.",
+  "start": 20.507,
+  "end": 22.252
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Por la noche duerme en la cocina. No en la mesilla.",
+  "start": 22.392,
+  "end": 25.186
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Si tienes que levantarte a por él, casi siempre no vas.",
+  "start": 25.326,
+  "end": 28.112
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: cámbialo por otra cosa.",
+  "start": 28.492,
+  "end": 30.736
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "El hueco no se queda vacío: un libro, el balón, una guitarra.",
+  "start": 30.876,
+  "end": 34.146
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo recupera la guitarra que tenía olvidada.",
+  "start": 34.286,
+  "end": 36.731
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En una semana: de seis horas a dos. Y duerme de un tirón.",
+  "start": 36.871,
+  "end": 39.933
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Cadena Rota.",
+  "start": 40.073,
+  "end": 42.066
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.206,
+  "end": 43.668
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y cinco!",
+  "start": 43.808,
+  "end": 45.328
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Lo que miras cada día, en eso te conviertes.",
+  "start": 45.648,
+  "end": 48.536
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero Emma sube una foto perfecta. Y Leo se siente un desastre.",
+  "start": 48.856,
+  "end": 52.425
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta cuántas horas de pantalla tienes al día.",
+  "start": 52.565,
+  "end": 55.338
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué descubre Leo sobre esa foto.",
+  "start": 55.478,
+  "end": 58.572
+ }
+]
