@@ -1,0 +1,184 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel nueve. Y hoy es el examen de rango.",
+  "start": 0.25,
+  "end": 2.47
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo contra Kai. Solo uno sube al rango D.",
+  "start": 2.61,
+  "end": 4.965
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Nueve episodios de entreno… para este momento.",
+  "start": 5.105,
+  "end": 7.5
+ },
+ {
+  "i": 4,
+  "quien": "UME",
+  "texto": "Todo lo que has aprendido, úsalo hoy.",
+  "start": 7.82,
+  "end": 9.95
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Prueba uno: concentración.",
+  "start": 10.33,
+  "end": 11.982
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El público grita. Kai se pone nervioso.",
+  "start": 12.122,
+  "end": 14.391
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Leo activa la Esfera Espiral. Ni se inmuta.",
+  "start": 14.531,
+  "end": 16.93
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Kai falla. Leo, no.",
+  "start": 17.07,
+  "end": 18.406
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Prueba dos: el campo.",
+  "start": 18.786,
+  "end": 20.116
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Kai corre a por el balón. Leo mira primero.",
+  "start": 20.256,
+  "end": 22.514
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Ve el hueco… y marca.",
+  "start": 22.654,
+  "end": 24.001
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Prueba tres: el último tiro.",
+  "start": 24.381,
+  "end": 26.018
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Empate. Un solo disparo decide.",
+  "start": 26.158,
+  "end": 28.06
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Leo respira. Mil tiros en las piernas.",
+  "start": 28.2,
+  "end": 30.396
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Kai mira desde la barrera. Sin sonreír.",
+  "start": 30.536,
+  "end": 32.741
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Disparo Relámpago!",
+  "start": 32.881,
+  "end": 34.158
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Gol!",
+  "start": 34.298,
+  "end": 34.805
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Examen superado. ¡Rango D!",
+  "start": 34.945,
+  "end": 36.65
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 36.79,
+  "end": 38.252
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel diez!",
+  "start": 38.392,
+  "end": 39.256
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Kai le tiende la mano.",
+  "start": 39.396,
+  "end": 40.727
+ },
+ {
+  "i": 22,
+  "quien": "KAI",
+  "texto": "Esta vez ganas tú. La próxima, no.",
+  "start": 41.047,
+  "end": 43.141
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Fin del arco uno.",
+  "start": 43.461,
+  "end": 44.663
+ },
+ {
+  "i": 24,
+  "quien": "SISTEMA",
+  "texto": "Nuevo maestro desbloqueado.",
+  "start": 44.983,
+  "end": 46.698
+ },
+ {
+  "i": 25,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad te ha gustado más.",
+  "start": 47.018,
+  "end": 49.305
+ },
+ {
+  "i": 26,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: empieza el rango D.",
+  "start": 49.445,
+  "end": 51.56
+ }
+]

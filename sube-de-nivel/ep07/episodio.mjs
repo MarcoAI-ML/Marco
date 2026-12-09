@@ -17,7 +17,7 @@ export default (T) => ({
   reparto: [
     { id: "bruno", tipo: "bruno", sala: "campo", x: 100, cara: 1, oculto: true },
     { id: "kai", tipo: "kai", sala: "campo", x: 640, cara: -1 },
-    { id: "kai2", tipo: "kai", sala: "partido", x: 470, cara: -1 },
+    { id: "kai2", tipo: "kai", sala: "partido", x: 500, cara: -1 },
     { id: "bruno2", tipo: "bruno", sala: "partido", x: 90, cara: 1 },
   ],
   guion: [
@@ -89,7 +89,7 @@ export default (T) => ({
     ["dispara", "pose", "leo", "patada", 0.12],
     ["dispara", "flash"],
     ["dispara", "aura", "leo", 1, "#facc15"],
-    ["dispara", "prop", "rayo", { sala: "partido", icono: "lightning", color: "#facc15", x: 560, y: 600, tam: 140, anim: "vibra", hasta: "L19" }],
+    ["dispara", "prop", "rayo", { sala: "partido", icono: "lightning", color: "#facc15", x: 650, y: 640, tam: 130, anim: "vibra", hasta: "L19" }],
     ["dispara", "sfx", "whoosh1", 0.7],
     ["L18", "cam", "partido", "accion", null, 0.3],
     ["L18", "prop", "balon3", { sala: "partido", icono: "soccer-ball", color: "#f9fafb", x: 800, y: 590, tam: 80, anim: "vibra", hasta: "L22" }],
@@ -100,7 +100,7 @@ export default (T) => ({
     ["L18", "salto", "leo", 100, 0.45],
     ["L19", "pose", "leo", "neutral", 0.3],
     ["L19", "panel", { tipo: "habilidad", texto: "Habilidad: Disparo Relámpago", ranuras: [{ icono: "orange" }, { icono: "eye" }, { abre: "relámpago", nuevo: "lightning" }], hasta: "L21-0.1" }],
-    ["cien", "exp", 199],
+    ["cien@L20", "exp", 199],
     ["L21", "nivel", 8],
     ["L21e+0.3", "aura", "leo", 0],
     // gancho: Kai serio

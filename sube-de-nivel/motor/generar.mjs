@@ -218,6 +218,13 @@ for (const { t, c } of cmds) {
     case "sacudir": SHAKES.push([t, a[0] || 10, a[1] || 0.35]); sx(t, "golpe", 0.5); break;
     case "flash": g.push(`tl.fromTo("#flash", {opacity:.7}, {opacity:0, duration:.5, immediateRender:false}, ${at(t)});`); break;
     case "sfx": sx(t, a[0], a[1] ?? 0.6); break;
+    case "rango": {
+      const COL = { E: ["#9ca3af", "#4b5563"], D: ["#f59e0b", "#b45309"], C: ["#22c55e", "#15803d"], B: ["#a78bfa", "#7c3aed"], A: ["#38bdf8", "#0369a1"], S: ["#eab308", "#a16207"] }[a[0]];
+      TEXTS.push({ id: "hud-rank-l", keys: [[0, EP.rango || "E"], [t, a[0]]] });
+      g.push(`tl.to("#hud-rank-l", {color:"${COL[1]}", duration:.3}, ${at(t)}); tl.to("#hud-badge", {borderColor:"${COL[0]}", duration:.3}, ${at(t)}); tl.fromTo("#hud-rank", {scale:1.6}, {scale:1, duration:.5, ease:"back.out(2)", immediateRender:false}, ${at(t)});`);
+      sx(t, "nivel", 0.7); SHAKES.push([t, 10, 0.35]);
+      break;
+    }
     case "cta": {
       const o = a[0]; const tc = T(o.click);
       OV.push(`<div id="cta"><div class="cta-row">${icon("user-circle", "#7c3aed", 84)}<div class="cta-in"><span>${typed("ct", o.texto, t + 0.45, 22)}</span><span id="caret"></span></div></div>
@@ -341,6 +348,7 @@ const mundoHTML = `<template>
   .roll-col { font-weight:900; text-align:center; }
   #hud-right { flex:1; display:flex; flex-direction:column; gap:14px; }
   #hud-top { display:flex; justify-content:space-between; align-items:baseline; font-size:46px; font-weight:900; color:#0b0d14; }
+  #hud-rank { display:inline-block; transform-origin:left center; }
   #hud-rank b { color:${RANGO[1]}; }
   #hud-exp { color:#475569; }
   #hud-bar { height:28px; border-radius:14px; background:#e5e7eb; overflow:hidden; }
@@ -384,7 +392,7 @@ const mundoHTML = `<template>
   ${OV.filter((h) => !h.startsWith('<div id="cta"')).join("\n  ")}
   <div id="hud">
     <div id="hud-badge"><small>NV</small><div id="hud-lv">${Array.from({ length: 2 }, () => `<div class="roll-win" style="height:84px"><div class="roll-col" style="font-size:72px; line-height:84px; width:48px">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map((d) => `<div style="height:84px">${d}</div>`).join("")}</div></div>`).join("")}</div></div>
-    <div id="hud-right"><div id="hud-top"><span id="hud-rank">RANGO <b>${EP.rango || "E"}</b></span><span id="hud-exp">EXP 0/100</span></div><div id="hud-bar"><div id="hud-fill"></div></div></div>
+    <div id="hud-right"><div id="hud-top"><span id="hud-rank">RANGO <b id="hud-rank-l">${EP.rango || "E"}</b></span><span id="hud-exp">EXP 0/100</span></div><div id="hud-bar"><div id="hud-fill"></div></div></div>
   </div>
   ${OV.filter((h) => h.startsWith('<div id="cta"')).join("")}
   <div id="flash"></div>

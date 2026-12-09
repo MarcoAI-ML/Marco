@@ -25,7 +25,7 @@ def recorta(a, umbral=0.012, margen=0.03):
 
 def pausa_antes(i, linea, quien, prev_quien):
     if i == 0: return 0.25
-    if re.match(r"^(Misión|Mision|Último|Ultimo|Jefe|Arco)\b", linea): return 0.38   # empieza un bloque
+    if re.match(r"^(Misión|Mision|Lección|Prueba|Último|Ultimo|Jefe|Arco)\b", linea): return 0.38   # empieza un bloque
     if quien != prev_quien: return 0.32                                          # cambia quien habla
     return 0.14
 
