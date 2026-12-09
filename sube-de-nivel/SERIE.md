@@ -23,6 +23,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 15 | Llama Interior | 15 → 16 | **Llama Interior**: motivación (regla de los 2 minutos, no romper la cadena, recordar el porqué) | Tres exámenes y un partido la misma semana | ✅ hecho
 | 16 | Mapa del Tiempo | 16 → 17 | **Mapa del Tiempo**: organizarse (todo al papel, lo grande primero, bloques de 25 + 5) | Bruno: el capitán hablará delante de todo el colegio | ✅ hecho
 | 17 | Voz de Mando | 17 → 18 | **Voz de Mando**: hablar en público (tres ideas, ensayar en voz alta, caras amigas y respirar) | Mamá enferma: Leo tiene que hacer la cena | ✅ hecho
+| 18 | Fuego de Cocina | 18 → 19 | **Fuego de Cocina**: cocinar (preparar antes de encender, seguridad, probar y ajustar) | Leo se tuerce el tobillo antes del torneo | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -33,6 +34,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **El desconocido** (encapuchado morado, tipo `extrano`, voz `em_santa`): reparte frutas con precio.
 - **Copias de Leo** (tipo `copia`, sudadera turquesa).
 - **Hugo** (compañero de equipo, camiseta azul, tipo `hugo`).
+- **El Norte** (equipo rival del torneo, camiseta amarilla, tipos `norte` y `norte2`): tres años sin perder.
 - **Maestro Ren** (arco 2, cinta roja, chaqueta celeste, voz `em_santa`) y **Emma** (alumna de Londres, tipo `emma`).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 

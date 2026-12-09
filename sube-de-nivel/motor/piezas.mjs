@@ -44,6 +44,8 @@ export const TIPOS = {
   copia: { hair: "#2b1d14", style: "corto", hood: "#0891b2", hoodD: "#0e7490", pants: "#1f2937", shoe: "#e5e7eb", scale: 1 },
   extrano: { hair: "#1e1b4b", style: "capucha", hood: "#1e1b4b", hoodD: "#151238", pants: "#0f0d24", shoe: "#312e81", skin: "#d9b49a", scale: 1.04 },
   hugo: { hair: "#d6a03a", style: "corto", hood: "#2563eb", hoodD: "#1e40af", pants: "#f8fafc", shoe: "#111827", skin: "#c68b63", scale: 0.98 },
+  norte: { hair: "#111827", style: "pincho", hood: "#facc15", hoodD: "#ca8a04", pants: "#111827", shoe: "#f8fafc", skin: "#e0b08a", scale: 1.06 },
+  norte2: { hair: "#7c2d12", style: "corto", hood: "#facc15", hoodD: "#ca8a04", pants: "#111827", shoe: "#111827", skin: "#a8734f", scale: 1.0 },
   eco: { hair: "#4c1d95", style: "corto", hood: "#8b5cf6", hoodD: "#6d28d9", pants: "#312e81", shoe: "#c4b5fd", skin: "#e9d5ff", scale: 1 },
   ren: { hair: "#0f172a", style: "corto", hood: "#0ea5e9", hoodD: "#0369a1", pants: "#1e293b", shoe: "#f8fafc", skin: "#e0b48f", extra: ["cinta"], scale: 1.02 },
   emma: { hair: "#f3d27a", style: "larga", hood: "#7c3aed", hoodD: "#5b21b6", pants: "#1e3a8a", shoe: "#f9fafb", skin: "#f6d3bd", scale: 0.95 },

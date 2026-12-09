@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel diecinueve. Y Leo se ha torcido el tobillo. A dos semanas del torneo.",
+  "start": 0.25,
+  "end": 4.407
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "El médico lo dice claro: nada de correr.",
+  "start": 4.547,
+  "end": 6.814
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "El hierro no se rompe con el golpe. Se forja con él.",
+  "start": 7.134,
+  "end": 10.048
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Corazón de Hierro.",
+  "start": 10.428,
+  "end": 12.371
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "No pienses en lo que no puedes hacer. Piensa en lo que sí.",
+  "start": 12.511,
+  "end": 15.65
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo no puede correr… pero sí puede entrenar brazos y abdominales.",
+  "start": 15.79,
+  "end": 19.406
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: pequeñas victorias.",
+  "start": 19.786,
+  "end": 21.681
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Cada día, un poco más de movimiento. Y lo apunta.",
+  "start": 21.821,
+  "end": 24.468
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Día tres: camina sin muletas. Día diez: trota despacio.",
+  "start": 24.608,
+  "end": 27.827
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: no te alejes del equipo.",
+  "start": 28.207,
+  "end": 30.332
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Va a todos los entrenos. Aunque sea desde el banquillo.",
+  "start": 30.472,
+  "end": 33.366
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Anima, corrige y aprende mirando.",
+  "start": 33.506,
+  "end": 35.35
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El día antes del torneo, el médico sonríe.",
+  "start": 35.49,
+  "end": 37.94
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Tobillo curado. Puede jugar.",
+  "start": 38.08,
+  "end": 39.698
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Corazón de Hierro.",
+  "start": 39.838,
+  "end": 41.957
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.097,
+  "end": 43.558
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veinte!",
+  "start": 43.698,
+  "end": 44.679
+ },
+ {
+  "i": 18,
+  "quien": "KAI",
+  "texto": "Ya era hora. Te necesitamos, capitán.",
+  "start": 44.999,
+  "end": 47.144
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero en la final les espera el Norte: tres años sin perder un partido.",
+  "start": 47.464,
+  "end": 51.133
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cómo te levantas tú después de un golpe.",
+  "start": 51.273,
+  "end": 53.947
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: se viene el gran torneo.",
+  "start": 54.087,
+  "end": 56.444
+ }
+]

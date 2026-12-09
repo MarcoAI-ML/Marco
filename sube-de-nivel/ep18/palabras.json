@@ -1,0 +1,802 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.566
+},
+{
+"text": "dieciocho.",
+"start": 0.566,
+"end": 1.151
+},
+{
+"text": "Mamá",
+"start": 1.151,
+"end": 1.4
+},
+{
+"text": "está",
+"start": 1.4,
+"end": 1.659
+},
+{
+"text": "enferma",
+"start": 1.659,
+"end": 2.11
+},
+{
+"text": "y",
+"start": 2.11,
+"end": 2.167
+},
+{
+"text": "Leo",
+"start": 2.167,
+"end": 2.359
+},
+{
+"text": "tiene",
+"start": 2.359,
+"end": 2.685
+},
+{
+"text": "que",
+"start": 2.685,
+"end": 2.877
+},
+{
+"text": "hacer",
+"start": 2.877,
+"end": 3.193
+},
+{
+"text": "la",
+"start": 3.251,
+"end": 3.327
+},
+{
+"text": "cena.",
+"start": 3.327,
+"end": 3.893
+},
+{
+"text": "Lo",
+"start": 4.033,
+"end": 4.071
+},
+{
+"text": "único",
+"start": 4.27,
+"end": 4.507
+},
+{
+"text": "que",
+"start": 4.507,
+"end": 4.677
+},
+{
+"text": "sabe",
+"start": 4.753,
+"end": 4.971
+},
+{
+"text": "hacer",
+"start": 4.971,
+"end": 5.312
+},
+{
+"text": "son",
+"start": 5.312,
+"end": 5.558
+},
+{
+"text": "tostadas.",
+"start": 5.558,
+"end": 6.184
+},
+{
+"text": "Y",
+"start": 6.364,
+"end": 6.449
+},
+{
+"text": "se",
+"start": 6.449,
+"end": 6.563
+},
+{
+"text": "le",
+"start": 6.563,
+"end": 6.648
+},
+{
+"text": "queman.",
+"start": 6.724,
+"end": 7.027
+},
+{
+"text": "El",
+"start": 7.347,
+"end": 7.366
+},
+{
+"text": "fuego",
+"start": 7.719,
+"end": 7.794
+},
+{
+"text": "no",
+"start": 7.887,
+"end": 7.989
+},
+{
+"text": "es",
+"start": 7.989,
+"end": 8.129
+},
+{
+"text": "tu",
+"start": 8.129,
+"end": 8.268
+},
+{
+"text": "enemigo.",
+"start": 8.268,
+"end": 8.864
+},
+{
+"text": "Es",
+"start": 8.901,
+"end": 9.031
+},
+{
+"text": "tu",
+"start": 9.031,
+"end": 9.041
+},
+{
+"text": "aliado,",
+"start": 9.236,
+"end": 9.58
+},
+{
+"text": "si",
+"start": 9.58,
+"end": 9.72
+},
+{
+"text": "lo",
+"start": 9.72,
+"end": 9.86
+},
+{
+"text": "respetas.",
+"start": 9.86,
+"end": 10.66
+},
+{
+"text": "Lección",
+"start": 11.04,
+"end": 11.472
+},
+{
+"text": "uno:",
+"start": 11.518,
+"end": 11.84
+},
+{
+"text": "el",
+"start": 11.84,
+"end": 11.96
+},
+{
+"text": "Fuego",
+"start": 11.96,
+"end": 12.263
+},
+{
+"text": "de",
+"start": 12.263,
+"end": 12.291
+},
+{
+"text": "Cocina.",
+"start": 12.42,
+"end": 12.935
+},
+{
+"text": "Antes",
+"start": 13.075,
+"end": 13.343
+},
+{
+"text": "de",
+"start": 13.343,
+"end": 13.561
+},
+{
+"text": "encender",
+"start": 13.561,
+"end": 14.056
+},
+{
+"text": "nada,",
+"start": 14.056,
+"end": 14.453
+},
+{
+"text": "lee",
+"start": 14.453,
+"end": 14.651
+},
+{
+"text": "la",
+"start": 14.651,
+"end": 14.72
+},
+{
+"text": "receta",
+"start": 14.918,
+"end": 15.176
+},
+{
+"text": "y",
+"start": 15.176,
+"end": 15.235
+},
+{
+"text": "prepáralo",
+"start": 15.235,
+"end": 15.82
+},
+{
+"text": "todo.",
+"start": 15.82,
+"end": 16.276
+},
+{
+"text": "Pasta,",
+"start": 16.416,
+"end": 16.75
+},
+{
+"text": "tomate,",
+"start": 16.921,
+"end": 17.263
+},
+{
+"text": "ajo",
+"start": 17.263,
+"end": 17.426
+},
+{
+"text": "y",
+"start": 17.426,
+"end": 17.46
+},
+{
+"text": "queso.",
+"start": 17.546,
+"end": 17.871
+},
+{
+"text": "Todo",
+"start": 17.871,
+"end": 18.102
+},
+{
+"text": "en",
+"start": 18.102,
+"end": 18.214
+},
+{
+"text": "la",
+"start": 18.214,
+"end": 18.299
+},
+{
+"text": "mesa.",
+"start": 18.411,
+"end": 18.89
+},
+{
+"text": "Lección",
+"start": 19.27,
+"end": 19.702
+},
+{
+"text": "dos:",
+"start": 19.755,
+"end": 20.038
+},
+{
+"text": "seguridad",
+"start": 20.038,
+"end": 20.532
+},
+{
+"text": "primero.",
+"start": 20.532,
+"end": 21.097
+},
+{
+"text": "Fuego",
+"start": 21.237,
+"end": 21.469
+},
+{
+"text": "medio.",
+"start": 21.702,
+"end": 21.963
+},
+{
+"text": "El",
+"start": 21.963,
+"end": 22.04
+},
+{
+"text": "mango",
+"start": 22.089,
+"end": 22.253
+},
+{
+"text": "de",
+"start": 22.398,
+"end": 22.524
+},
+{
+"text": "la",
+"start": 22.524,
+"end": 22.65
+},
+{
+"text": "sartén,",
+"start": 22.65,
+"end": 23.008
+},
+{
+"text": "hacia",
+"start": 23.008,
+"end": 23.318
+},
+{
+"text": "dentro.",
+"start": 23.318,
+"end": 23.847
+},
+{
+"text": "Y",
+"start": 23.987,
+"end": 24.066
+},
+{
+"text": "al",
+"start": 24.066,
+"end": 24.223
+},
+{
+"text": "cortar,",
+"start": 24.431,
+"end": 24.664
+},
+{
+"text": "los",
+"start": 24.664,
+"end": 24.828
+},
+{
+"text": "dedos",
+"start": 24.828,
+"end": 25.097
+},
+{
+"text": "doblados.",
+"start": 25.097,
+"end": 25.529
+},
+{
+"text": "Como",
+"start": 25.529,
+"end": 25.754
+},
+{
+"text": "una",
+"start": 25.754,
+"end": 25.892
+},
+{
+"text": "garra.",
+"start": 25.979,
+"end": 26.489
+},
+{
+"text": "Lección",
+"start": 26.869,
+"end": 27.209
+},
+{
+"text": "tres:",
+"start": 27.209,
+"end": 27.617
+},
+{
+"text": "prueba",
+"start": 27.617,
+"end": 27.928
+},
+{
+"text": "y",
+"start": 27.928,
+"end": 28.113
+},
+{
+"text": "ajusta.",
+"start": 28.113,
+"end": 28.676
+},
+{
+"text": "Leo",
+"start": 28.816,
+"end": 28.94
+},
+{
+"text": "prueba",
+"start": 28.95,
+"end": 29.394
+},
+{
+"text": "la",
+"start": 29.394,
+"end": 29.467
+},
+{
+"text": "salsa.",
+"start": 29.58,
+"end": 30.045
+},
+{
+"text": "Le",
+"start": 30.045,
+"end": 30.19
+},
+{
+"text": "falta",
+"start": 30.19,
+"end": 30.541
+},
+{
+"text": "sal.",
+"start": 30.541,
+"end": 30.985
+},
+{
+"text": "Una",
+"start": 31.125,
+"end": 31.237
+},
+{
+"text": "pizca",
+"start": 31.321,
+"end": 31.648
+},
+{
+"text": "más.",
+"start": 31.648,
+"end": 31.976
+},
+{
+"text": "Ahora",
+"start": 31.976,
+"end": 32.275
+},
+{
+"text": "sí.",
+"start": 32.34,
+"end": 32.63
+},
+{
+"text": "La",
+"start": 32.77,
+"end": 32.897
+},
+{
+"text": "cena",
+"start": 32.897,
+"end": 33.024
+},
+{
+"text": "llega",
+"start": 33.178,
+"end": 33.459
+},
+{
+"text": "a",
+"start": 33.522,
+"end": 33.531
+},
+{
+"text": "la",
+"start": 33.531,
+"end": 33.658
+},
+{
+"text": "mesa.",
+"start": 33.658,
+"end": 34.265
+},
+{
+"text": "¡Está",
+"start": 34.585,
+"end": 34.991
+},
+{
+"text": "buenísima!",
+"start": 34.991,
+"end": 35.517
+},
+{
+"text": "¿De",
+"start": 35.517,
+"end": 35.638
+},
+{
+"text": "verdad",
+"start": 35.638,
+"end": 36.0
+},
+{
+"text": "la",
+"start": 36.0,
+"end": 36.052
+},
+{
+"text": "has",
+"start": 36.216,
+"end": 36.311
+},
+{
+"text": "hecho",
+"start": 36.311,
+"end": 36.622
+},
+{
+"text": "tú?",
+"start": 36.622,
+"end": 36.993
+},
+{
+"text": "Habilidad",
+"start": 37.313,
+"end": 37.565
+},
+{
+"text": "aprendida:",
+"start": 37.606,
+"end": 38.319
+},
+{
+"text": "Fuego",
+"start": 38.319,
+"end": 38.571
+},
+{
+"text": "de",
+"start": 38.571,
+"end": 38.801
+},
+{
+"text": "Cocina.",
+"start": 38.801,
+"end": 39.409
+},
+{
+"text": "Más",
+"start": 39.549,
+"end": 39.652
+},
+{
+"text": "cien",
+"start": 39.652,
+"end": 40.136
+},
+{
+"text": "de",
+"start": 40.136,
+"end": 40.198
+},
+{
+"text": "experiencia.",
+"start": 40.311,
+"end": 41.011
+},
+{
+"text": "¡Nivel",
+"start": 41.151,
+"end": 41.231
+},
+{
+"text": "diecinueve!",
+"start": 41.527,
+"end": 42.291
+},
+{
+"text": "Pues",
+"start": 42.611,
+"end": 42.887
+},
+{
+"text": "mañana",
+"start": 42.895,
+"end": 43.324
+},
+{
+"text": "cocinas",
+"start": 43.324,
+"end": 43.818
+},
+{
+"text": "tú",
+"start": 43.818,
+"end": 43.956
+},
+{
+"text": "otra",
+"start": 43.956,
+"end": 44.232
+},
+{
+"text": "vez.",
+"start": 44.232,
+"end": 44.726
+},
+{
+"text": "Pero",
+"start": 45.046,
+"end": 45.287
+},
+{
+"text": "en",
+"start": 45.287,
+"end": 45.408
+},
+{
+"text": "el",
+"start": 45.408,
+"end": 45.603
+},
+{
+"text": "último",
+"start": 45.603,
+"end": 45.862
+},
+{
+"text": "entreno",
+"start": 45.946,
+"end": 46.308
+},
+{
+"text": "antes",
+"start": 46.308,
+"end": 46.605
+},
+{
+"text": "del",
+"start": 46.605,
+"end": 46.781
+},
+{
+"text": "torneo,",
+"start": 46.781,
+"end": 47.31
+},
+{
+"text": "Leo",
+"start": 47.31,
+"end": 47.477
+},
+{
+"text": "se",
+"start": 47.477,
+"end": 47.523
+},
+{
+"text": "tuerce",
+"start": 47.653,
+"end": 47.931
+},
+{
+"text": "el",
+"start": 47.931,
+"end": 48.043
+},
+{
+"text": "tobillo.",
+"start": 48.043,
+"end": 48.683
+},
+{
+"text": "Comenta",
+"start": 48.823,
+"end": 49.021
+},
+{
+"text": "qué",
+"start": 49.149,
+"end": 49.253
+},
+{
+"text": "plato",
+"start": 49.253,
+"end": 49.637
+},
+{
+"text": "sabes",
+"start": 49.637,
+"end": 49.928
+},
+{
+"text": "cocinar",
+"start": 50.032,
+"end": 50.567
+},
+{
+"text": "tú.",
+"start": 50.567,
+"end": 50.858
+},
+{
+"text": "Y",
+"start": 50.998,
+"end": 51.058
+},
+{
+"text": "sigue",
+"start": 51.058,
+"end": 51.36
+},
+{
+"text": "la",
+"start": 51.36,
+"end": 51.481
+},
+{
+"text": "serie",
+"start": 51.481,
+"end": 51.787
+},
+{
+"text": "para",
+"start": 51.787,
+"end": 52.038
+},
+{
+"text": "ver",
+"start": 52.038,
+"end": 52.149
+},
+{
+"text": "si",
+"start": 52.233,
+"end": 52.344
+},
+{
+"text": "Leo",
+"start": 52.344,
+"end": 52.53
+},
+{
+"text": "llega",
+"start": 52.53,
+"end": 52.827
+},
+{
+"text": "al",
+"start": 52.827,
+"end": 52.874
+},
+{
+"text": "torneo.",
+"start": 53.069,
+"end": 53.598
+}
+]
