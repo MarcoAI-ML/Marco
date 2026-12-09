@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y cuatro. Cien vecinos en la sala. Y Leo tiene que hablar.",
+  "start": 0.25,
+  "end": 4.214
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Le tiemblan las piernas. Y se le olvida todo.",
+  "start": 4.354,
+  "end": 6.724
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "Nadie recuerda datos. Todos recuerdan historias.",
+  "start": 7.044,
+  "end": 10.055
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: empieza con una historia.",
+  "start": 10.435,
+  "end": 12.556
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo no dice: hola, doy clases de móvil.",
+  "start": 12.696,
+  "end": 14.864
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Dice: la señora Pilar llevaba un año sin ver la cara de su nieto.",
+  "start": 15.004,
+  "end": 18.666
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: solo tres ideas.",
+  "start": 19.046,
+  "end": 20.959
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Qué hace. Cuánto cuesta. Y cómo encontrarlo.",
+  "start": 21.099,
+  "end": 23.454
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Lo que no cabe en tres ideas, sobra.",
+  "start": 23.594,
+  "end": 25.69
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: mira a los ojos.",
+  "start": 26.07,
+  "end": 27.766
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Una frase a la izquierda. Otra al centro. Otra a la derecha.",
+  "start": 27.906,
+  "end": 31.05
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y cuando se pone nervioso, hace una pausa. Y respira.",
+  "start": 31.19,
+  "end": 34.184
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo ensaya cinco veces delante del espejo.",
+  "start": 34.324,
+  "end": 36.843
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "En la reunión, la sala entera aplaude. Y consigue cinco clientes nuevos.",
+  "start": 36.983,
+  "end": 41.071
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Lengua de Plata.",
+  "start": 41.211,
+  "end": 43.334
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 43.474,
+  "end": 44.936
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y cinco!",
+  "start": 45.076,
+  "end": 46.62
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "El miedo no desaparece. Pero aprendes a hablar con él.",
+  "start": 46.94,
+  "end": 50.139
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero esa noche, a Leo le llega un mensaje: ¡has ganado un móvil gratis!",
+  "start": 50.459,
+  "end": 54.272
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué es lo que más te cuesta al hablar en público.",
+  "start": 54.412,
+  "end": 57.381
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si es un timo.",
+  "start": 57.521,
+  "end": 59.62
+ }
+]
