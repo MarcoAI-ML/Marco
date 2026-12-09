@@ -42,6 +42,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 34 | Lengua de Plata | 34 → 35 | **Lengua de Plata**: hablar en público (empezar con una historia, solo tres ideas, mirar a los ojos y respirar) | «¡Has ganado un móvil gratis!» | ✅ hecho
 | 35 | Escudo Anti-Timo | 35 → 36 | **Escudo Anti-Timo**: estafas (demasiado bueno para ser verdad, la prisa es una trampa, nunca dar tus datos) | A Leo no le llega el día | ✅ hecho
 | 36 | Reloj Maestro | 36 → 37 | **Reloj Maestro**: organizar el tiempo (lo importante primero, bloques en el calendario, decir que no) | Cómo cien euros se convierten en mil | ✅ hecho
+| 37 | Semilla Compuesta | 37 → 38 | **Semilla Compuesta**: el interés compuesto (el interés, la bola de nieve, el tiempo como secreto) | Los amigos le retan a algo peligroso | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

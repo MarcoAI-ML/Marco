@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y siete. Mateo planta una semilla en una maceta.",
+  "start": 0.25,
+  "end": 3.869
+ },
+ {
+  "i": 2,
+  "quien": "MATEO",
+  "texto": "Tu dinero es como esta semilla. Si la cuidas, crece sola.",
+  "start": 4.189,
+  "end": 7.729
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Leo no lo entiende. El dinero no crece en macetas.",
+  "start": 8.049,
+  "end": 10.768
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el interés.",
+  "start": 11.148,
+  "end": 12.644
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cien euros al cinco por ciento. Al año, son ciento cinco.",
+  "start": 12.784,
+  "end": 16.077
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El dinero ha trabajado por ti.",
+  "start": 16.217,
+  "end": 18.086
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: la bola de nieve.",
+  "start": 18.466,
+  "end": 20.097
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Al año siguiente, el interés se calcula sobre ciento cinco.",
+  "start": 20.237,
+  "end": 23.606
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Las ganancias también ganan. Y la bola se acelera.",
+  "start": 23.746,
+  "end": 26.515
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: el tiempo es el secreto.",
+  "start": 26.895,
+  "end": 29.093
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Empezar a los quince da casi cinco veces más que empezar a los cuarenta.",
+  "start": 29.233,
+  "end": 33.241
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "No gana el que más pone. Gana el que antes empieza.",
+  "start": 33.381,
+  "end": 36.151
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo abre una cuenta con sus padres. Veinte euros cada mes.",
+  "start": 36.291,
+  "end": 39.559
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y la semilla de Mateo ya tiene su primera hoja.",
+  "start": 39.699,
+  "end": 42.294
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Semilla Compuesta.",
+  "start": 42.434,
+  "end": 44.704
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 44.844,
+  "end": 46.306
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y ocho!",
+  "start": 46.446,
+  "end": 47.991
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "El mejor momento para plantar un árbol fue hace veinte años. El segundo, hoy.",
+  "start": 48.311,
+  "end": 53.059
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero en el parque, sus amigos le retan a algo peligroso.",
+  "start": 53.379,
+  "end": 56.444
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta a qué edad empezaste a ahorrar.",
+  "start": 56.584,
+  "end": 58.819
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo dice que no.",
+  "start": 58.959,
+  "end": 61.325
+ }
+]
