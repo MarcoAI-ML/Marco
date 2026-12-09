@@ -68,7 +68,7 @@ export default (T) => ({
     ["L12", "viaje", "calle", 250],
     ["L13", "cam", "calle", "accion", null, 0.4],
     ["L13", "mover", "leo", 520, 2.5],
-    ["L13", "panel", { tipo: "info", titulo: "SIGUIENTE PASO", texto: "Solo una cosa", contador: [["L13", "Toda la exposición"], ["frase", "La primera frase"]], hasta: "L14-0.1" }],
+    ["L13", "panel", { tipo: "info", titulo: "SIGUIENTE PASO", texto: "Solo una cosa", contador: [["L13", "Todo"], ["frase", "Frase 1"]], hasta: "L14-0.1" }],
     ["frase", "prop", "pasos", { sala: "calle", icono: "footprints", color: "#22c55e", x: 620, y: 780, tam: 90, anim: "late", hasta: "L14" }],
     ["frase", "cara", "leo", "grin", 0.5],
     // clímax: la exposición

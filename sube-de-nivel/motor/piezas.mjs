@@ -46,6 +46,7 @@ export const TIPOS = {
   hugo: { hair: "#d6a03a", style: "corto", hood: "#2563eb", hoodD: "#1e40af", pants: "#f8fafc", shoe: "#111827", skin: "#c68b63", scale: 0.98 },
   eco: { hair: "#4c1d95", style: "corto", hood: "#8b5cf6", hoodD: "#6d28d9", pants: "#312e81", shoe: "#c4b5fd", skin: "#e9d5ff", scale: 1 },
   ren: { hair: "#0f172a", style: "corto", hood: "#0ea5e9", hoodD: "#0369a1", pants: "#1e293b", shoe: "#f8fafc", skin: "#e0b48f", extra: ["cinta"], scale: 1.02 },
+  emma: { hair: "#f3d27a", style: "larga", hood: "#7c3aed", hoodD: "#5b21b6", pants: "#1e3a8a", shoe: "#f9fafb", skin: "#f6d3bd", scale: 0.95 },
   bruno: { hair: "#111827", style: "gorra", hood: "#16a34a", hoodD: "#15803d", pants: "#14532d", shoe: "#f9fafb", skin: "#d6a37e", extra: ["silbato"], scale: 1.06 },
 };
 export function personaje(id, tipo) {

@@ -15,6 +15,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 7 | Disparo Relámpago | 7 → 8 | **Disparo Relámpago**: práctica deliberada (un tiro, despacio, cada día) | Kai, por primera vez, no sonríe | ✅ hecho
 | 8 | Ejército de Ecos | 8 → 9 | **Ejército de Ecos**: aprender de los errores pasados (libreta de errores) | Kai: «Nos vemos en el examen, capitán» | ✅ hecho
 | 9 | El examen de rango (jefe arco 1) | 9 → 10 · **rango D** | Usa Esfera Espiral, Ojo Táctico y Disparo Relámpago | Kai: «La próxima, no». Sistema: nuevo maestro desbloqueado | ✅ hecho
+| 10 | Escudo de Calma | 10 → 11 | **Escudo de Calma**: nervios (respirar 4-4-4, nombrar el miedo, el siguiente paso) | Maestro Ren; Leo se queda sin dinero | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -25,6 +26,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 - **El desconocido** (encapuchado morado, tipo `extrano`, voz `em_santa`): reparte frutas con precio.
 - **Copias de Leo** (tipo `copia`, sudadera turquesa).
 - **Hugo** (compañero de equipo, camiseta azul, tipo `hugo`).
+- **Maestro Ren** (arco 2, cinta roja, chaqueta celeste, voz `em_santa`) y **Emma** (alumna de Londres, tipo `emma`).
 - **Maestro Bruno** (entrenador, gorra y chándal verde), **mamá** y **papá:** cuando haga falta.
 
 ## Reglas de la serie

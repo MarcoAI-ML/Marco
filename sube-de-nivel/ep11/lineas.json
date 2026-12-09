@@ -1,0 +1,156 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel once. Y Leo no tiene ni un euro.",
+  "start": 0.25,
+  "end": 2.268
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Nora quería cinco. Y él quiere unas zapatillas de cien.",
+  "start": 2.408,
+  "end": 5.495
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "El oro no llega de golpe. Se guarda poco a poco.",
+  "start": 5.815,
+  "end": 8.552
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Alquimia del Oro.",
+  "start": 8.932,
+  "end": 10.8
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada vez que entra dinero, Leo separa una parte.",
+  "start": 10.94,
+  "end": 13.588
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Quince euros de paga: tres van al bote. Antes de gastar nada.",
+  "start": 13.728,
+  "end": 17.249
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: esperar un día.",
+  "start": 17.629,
+  "end": 19.375
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "En la tienda, ve un juego que quiere ya.",
+  "start": 19.515,
+  "end": 21.633
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Pero se espera veinticuatro horas.",
+  "start": 21.773,
+  "end": 23.673
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Al día siguiente… ya no le apetece tanto.",
+  "start": 23.813,
+  "end": 26.181
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: ganar un poco más.",
+  "start": 26.561,
+  "end": 28.532
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Cada semana ayuda a la vecina con la compra. Cinco euros.",
+  "start": 28.672,
+  "end": 31.859
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Y lava el coche de papá. Cinco más.",
+  "start": 31.999,
+  "end": 34.018
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Ocho semanas después, abre el bote.",
+  "start": 34.158,
+  "end": 36.299
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "¡Ciento cuatro euros!",
+  "start": 36.439,
+  "end": 37.707
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Alquimia del Oro.",
+  "start": 37.847,
+  "end": 39.913
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 40.053,
+  "end": 41.515
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel doce!",
+  "start": 41.655,
+  "end": 42.597
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Y le sobra para darle cinco a Nora.",
+  "start": 42.737,
+  "end": 44.708
+ },
+ {
+  "i": 20,
+  "quien": "NORA",
+  "texto": "¡Hala! ¿De dónde sacas tanto?",
+  "start": 45.028,
+  "end": 46.652
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Comenta en qué ahorrarías tú.",
+  "start": 46.972,
+  "end": 48.638
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: la próxima habilidad viene de muy lejos.",
+  "start": 48.778,
+  "end": 51.943
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel doce. Y en clase hay una alumna nueva.",
+  "start": 0.25,
+  "end": 2.744
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Se llama Emma. Viene de Londres.",
+  "start": 2.884,
+  "end": 4.607
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Y no habla nada de español.",
+  "start": 4.747,
+  "end": 6.368
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Leo quiere saludarla… pero su inglés es de nivel uno.",
+  "start": 6.508,
+  "end": 9.352
+ },
+ {
+  "i": 5,
+  "quien": "REN",
+  "texto": "Un idioma no se estudia. Se vive. Diez minutos al día.",
+  "start": 9.672,
+  "end": 13.08
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Lengua Universal.",
+  "start": 13.46,
+  "end": 15.405
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Diez minutos cada mañana. Ni uno menos.",
+  "start": 15.545,
+  "end": 17.966
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Cinco palabras nuevas. Y a desayunar.",
+  "start": 18.106,
+  "end": 20.273
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: rodearse del idioma.",
+  "start": 20.653,
+  "end": 22.621
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Pone sus series en inglés. Con subtítulos.",
+  "start": 22.761,
+  "end": 25.176
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Y las canciones que cantaba sin saber… ahora las entiende.",
+  "start": 25.316,
+  "end": 28.554
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: hablar sin miedo.",
+  "start": 28.934,
+  "end": 30.777
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Leo se equivoca. Mucho.",
+  "start": 30.917,
+  "end": 32.401
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Pero cada error es una palabra nueva.",
+  "start": 32.541,
+  "end": 34.761
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Treinta días después, se acerca a Emma.",
+  "start": 34.901,
+  "end": 37.198
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Y la saluda en inglés. Sin trabarse.",
+  "start": 37.338,
+  "end": 39.361
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Emma sonríe.",
+  "start": 39.501,
+  "end": 40.419
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Lengua Universal.",
+  "start": 40.559,
+  "end": 42.733
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.873,
+  "end": 44.335
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel trece!",
+  "start": 44.475,
+  "end": 45.442
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Pero Kai también quiere hablar con Emma.",
+  "start": 45.582,
+  "end": 47.678
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué idioma te gustaría aprender.",
+  "start": 47.818,
+  "end": 50.179
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver la siguiente habilidad.",
+  "start": 50.319,
+  "end": 52.906
+ }
+]
