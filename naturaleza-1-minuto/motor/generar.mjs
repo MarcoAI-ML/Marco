@@ -74,7 +74,7 @@ const escena = `<template>
   .marca{position:absolute;left:44px;top:96px;font:700 26px Inter,sans-serif;color:#fff;opacity:.8;text-shadow:0 2px 8px #000;letter-spacing:2px}
 </style>
 <div id="root" data-composition-id="escena" data-width="1080" data-height="1920">
-${mk}${rk}<div class="marca">BORRADOR · VOZ PROVISIONAL</div>
+${mk}${rk}${process.env.SIN_MARCA ? "" : `<div class="marca">BORRADOR · VOZ PROVISIONAL</div>`}
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
