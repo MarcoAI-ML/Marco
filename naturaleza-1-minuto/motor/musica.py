@@ -19,7 +19,7 @@ k = 0; t0 = 0.0
 while t0 < dur:
     g = prog[k % len(prog)]; n = int(min(seg + 2.5, dur - t0) * SR); i0 = int(t0 * SR)
     if n <= SR: break
-    tt = np.arange(n) / SR; e = env_pad(n, 2.5, min(2.5, n / SR / 2))
+    tt = np.arange(n) / SR; e = env_pad(n, min(2.5, n / SR / 2.2), min(2.5, n / SR / 2.2))
     for j, m in enumerate(acorde(g)):
         f = hz(root + 12 + m)
         for det, pan in ((-0.25, 0.3), (0.25, 0.7)):
