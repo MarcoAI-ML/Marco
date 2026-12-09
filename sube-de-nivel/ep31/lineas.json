@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y uno. Leo recibe cincuenta euros por su cumpleaños.",
+  "start": 0.25,
+  "end": 4.338
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Y en un solo día, se los gasta todos en el juego.",
+  "start": 4.478,
+  "end": 7.147
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "El dinero que no se vigila se escapa como el agua. Soy tu tío Mateo.",
+  "start": 7.467,
+  "end": 11.504
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: págate primero.",
+  "start": 11.884,
+  "end": 13.56
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada vez que entra dinero, lo primero es apartar una parte. Dos de cada diez euros.",
+  "start": 13.7,
+  "end": 18.391
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Antes de gastar nada.",
+  "start": 18.531,
+  "end": 19.959
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: tres huchas.",
+  "start": 20.339,
+  "end": 21.884
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Una para gastar. Otra para ahorrar. Y otra para compartir.",
+  "start": 22.024,
+  "end": 24.969
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Así cada euro sabe adónde va.",
+  "start": 25.109,
+  "end": 27.093
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: la regla de las veinticuatro horas.",
+  "start": 27.473,
+  "end": 30.111
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "¿Quieres comprar algo? Espera un día entero.",
+  "start": 30.251,
+  "end": 32.587
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo quería una espada del juego. Al día siguiente, ya no la quería.",
+  "start": 32.727,
+  "end": 36.395
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Y ahorra para unos cascos de verdad.",
+  "start": 36.535,
+  "end": 38.494
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Dos meses después, ¡son suyos!",
+  "start": 38.634,
+  "end": 40.384
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Bolsa de Oro.",
+  "start": 40.524,
+  "end": 42.541
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.681,
+  "end": 44.143
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y dos!",
+  "start": 44.283,
+  "end": 45.684
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "No es rico quien más gana. Es rico quien sabe guardar.",
+  "start": 46.004,
+  "end": 49.251
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero en el súper, Leo ve una oferta increíble: tres por el precio de dos.",
+  "start": 49.571,
+  "end": 53.289
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta en qué gastaste tu último dinero.",
+  "start": 53.429,
+  "end": 55.828
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si la oferta es una trampa.",
+  "start": 55.968,
+  "end": 58.763
+ }
+]

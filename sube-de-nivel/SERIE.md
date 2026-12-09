@@ -36,6 +36,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 28 | Mano Abierta | 28 → 29 | **Mano Abierta**: ayudar (ofrecer sin humillar, enseñar a pescar, dar las gracias de verdad) | La espalda torcida de Leo | ✅ hecho
 | 29 | Forja del Cuerpo | 29 → 30 | **Forja del Cuerpo**: cuidar el cuerpo (la regla del hilo, agua primero, moverse cada hora) | La olimpiada del instituto contra el Norte | ✅ hecho
 | 30 | La olimpiada del instituto | 30 → 31 · **rango B** | Jefe del arco 3: Mente de Estratega, Mano Abierta, Corriente Serena y Puente de Amistad contra el Norte (3-0) | Nueva misión: tu primer dinero | ✅ hecho
+| 31 | Bolsa de Oro | 31 → 32 | **Bolsa de Oro**: ahorrar (págate primero, tres huchas, la regla de las 24 horas). Llega el tío Mateo | Una oferta de tres por dos | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

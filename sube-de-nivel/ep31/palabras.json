@@ -1,0 +1,902 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.663
+},
+{
+"text": "treinta",
+"start": 0.663,
+"end": 1.157
+},
+{
+"text": "y",
+"start": 1.157,
+"end": 1.228
+},
+{
+"text": "uno.",
+"start": 1.228,
+"end": 1.44
+},
+{
+"text": "Leo",
+"start": 1.44,
+"end": 1.651
+},
+{
+"text": "recibe",
+"start": 1.651,
+"end": 2.102
+},
+{
+"text": "cincuenta",
+"start": 2.102,
+"end": 2.553
+},
+{
+"text": "euros",
+"start": 2.553,
+"end": 2.927
+},
+{
+"text": "por",
+"start": 2.927,
+"end": 3.138
+},
+{
+"text": "su",
+"start": 3.148,
+"end": 3.292
+},
+{
+"text": "cumpleaños.",
+"start": 3.292,
+"end": 4.338
+},
+{
+"text": "Y",
+"start": 4.478,
+"end": 4.545
+},
+{
+"text": "en",
+"start": 4.545,
+"end": 4.679
+},
+{
+"text": "un",
+"start": 4.708,
+"end": 4.813
+},
+{
+"text": "solo",
+"start": 4.813,
+"end": 5.081
+},
+{
+"text": "día,",
+"start": 5.081,
+"end": 5.282
+},
+{
+"text": "se",
+"start": 5.282,
+"end": 5.415
+},
+{
+"text": "los",
+"start": 5.415,
+"end": 5.511
+},
+{
+"text": "gasta",
+"start": 5.645,
+"end": 5.913
+},
+{
+"text": "todos",
+"start": 5.951,
+"end": 6.257
+},
+{
+"text": "en",
+"start": 6.343,
+"end": 6.42
+},
+{
+"text": "el",
+"start": 6.42,
+"end": 6.554
+},
+{
+"text": "juego.",
+"start": 6.554,
+"end": 7.147
+},
+{
+"text": "El",
+"start": 7.467,
+"end": 7.78
+},
+{
+"text": "dinero",
+"start": 7.78,
+"end": 8.093
+},
+{
+"text": "que",
+"start": 8.093,
+"end": 8.22
+},
+{
+"text": "no",
+"start": 8.22,
+"end": 8.302
+},
+{
+"text": "se",
+"start": 8.401,
+"end": 8.492
+},
+{
+"text": "vigila",
+"start": 8.492,
+"end": 8.882
+},
+{
+"text": "se",
+"start": 8.891,
+"end": 9.027
+},
+{
+"text": "escapa",
+"start": 9.027,
+"end": 9.436
+},
+{
+"text": "como",
+"start": 9.49,
+"end": 9.708
+},
+{
+"text": "el",
+"start": 9.717,
+"end": 9.844
+},
+{
+"text": "agua.",
+"start": 9.844,
+"end": 10.316
+},
+{
+"text": "Soy",
+"start": 10.316,
+"end": 10.515
+},
+{
+"text": "tu",
+"start": 10.515,
+"end": 10.651
+},
+{
+"text": "tío",
+"start": 10.651,
+"end": 10.842
+},
+{
+"text": "Mateo.",
+"start": 10.942,
+"end": 11.504
+},
+{
+"text": "Lección",
+"start": 11.884,
+"end": 11.928
+},
+{
+"text": "uno:",
+"start": 12.149,
+"end": 12.369
+},
+{
+"text": "págate",
+"start": 12.369,
+"end": 12.799
+},
+{
+"text": "primero.",
+"start": 12.799,
+"end": 13.56
+},
+{
+"text": "Cada",
+"start": 13.7,
+"end": 13.729
+},
+{
+"text": "vez",
+"start": 13.991,
+"end": 14.117
+},
+{
+"text": "que",
+"start": 14.117,
+"end": 14.291
+},
+{
+"text": "entra",
+"start": 14.291,
+"end": 14.592
+},
+{
+"text": "dinero,",
+"start": 14.592,
+"end": 15.067
+},
+{
+"text": "lo",
+"start": 15.067,
+"end": 15.183
+},
+{
+"text": "primero",
+"start": 15.183,
+"end": 15.59
+},
+{
+"text": "es",
+"start": 15.59,
+"end": 15.706
+},
+{
+"text": "apartar",
+"start": 15.716,
+"end": 16.133
+},
+{
+"text": "una",
+"start": 16.133,
+"end": 16.268
+},
+{
+"text": "parte.",
+"start": 16.346,
+"end": 16.86
+},
+{
+"text": "Dos",
+"start": 16.86,
+"end": 17.053
+},
+{
+"text": "de",
+"start": 17.053,
+"end": 17.179
+},
+{
+"text": "cada",
+"start": 17.179,
+"end": 17.402
+},
+{
+"text": "diez",
+"start": 17.548,
+"end": 17.809
+},
+{
+"text": "euros.",
+"start": 17.848,
+"end": 18.391
+},
+{
+"text": "Antes",
+"start": 18.531,
+"end": 18.851
+},
+{
+"text": "de",
+"start": 18.97,
+"end": 19.025
+},
+{
+"text": "gastar",
+"start": 19.025,
+"end": 19.446
+},
+{
+"text": "nada.",
+"start": 19.565,
+"end": 19.959
+},
+{
+"text": "Lección",
+"start": 20.339,
+"end": 20.934
+},
+{
+"text": "dos:",
+"start": 20.934,
+"end": 21.111
+},
+{
+"text": "tres",
+"start": 21.111,
+"end": 21.254
+},
+{
+"text": "huchas.",
+"start": 21.351,
+"end": 21.884
+},
+{
+"text": "Una",
+"start": 22.024,
+"end": 22.195
+},
+{
+"text": "para",
+"start": 22.195,
+"end": 22.298
+},
+{
+"text": "gastar.",
+"start": 22.538,
+"end": 22.88
+},
+{
+"text": "Otra",
+"start": 22.88,
+"end": 23.111
+},
+{
+"text": "para",
+"start": 23.111,
+"end": 23.342
+},
+{
+"text": "ahorrar.",
+"start": 23.342,
+"end": 23.745
+},
+{
+"text": "Y",
+"start": 23.745,
+"end": 23.805
+},
+{
+"text": "otra",
+"start": 23.805,
+"end": 24.036
+},
+{
+"text": "para",
+"start": 24.036,
+"end": 24.25
+},
+{
+"text": "compartir.",
+"start": 24.301,
+"end": 24.969
+},
+{
+"text": "Así",
+"start": 25.109,
+"end": 25.307
+},
+{
+"text": "cada",
+"start": 25.307,
+"end": 25.575
+},
+{
+"text": "euro",
+"start": 25.575,
+"end": 25.784
+},
+{
+"text": "sabe",
+"start": 25.922,
+"end": 26.111
+},
+{
+"text": "adónde",
+"start": 26.111,
+"end": 26.518
+},
+{
+"text": "va.",
+"start": 26.518,
+"end": 27.093
+},
+{
+"text": "Lección",
+"start": 27.473,
+"end": 27.843
+},
+{
+"text": "tres:",
+"start": 27.843,
+"end": 28.283
+},
+{
+"text": "la",
+"start": 28.283,
+"end": 28.34
+},
+{
+"text": "regla",
+"start": 28.444,
+"end": 28.803
+},
+{
+"text": "de",
+"start": 28.803,
+"end": 28.953
+},
+{
+"text": "las",
+"start": 28.953,
+"end": 29.092
+},
+{
+"text": "veinticuatro",
+"start": 29.428,
+"end": 29.624
+},
+{
+"text": "horas.",
+"start": 29.624,
+"end": 30.111
+},
+{
+"text": "¿Quieres",
+"start": 30.251,
+"end": 30.727
+},
+{
+"text": "comprar",
+"start": 30.735,
+"end": 31.099
+},
+{
+"text": "algo?",
+"start": 31.099,
+"end": 31.463
+},
+{
+"text": "Espera",
+"start": 31.463,
+"end": 31.77
+},
+{
+"text": "un",
+"start": 31.77,
+"end": 31.778
+},
+{
+"text": "día",
+"start": 31.94,
+"end": 32.029
+},
+{
+"text": "entero.",
+"start": 32.029,
+"end": 32.587
+},
+{
+"text": "Leo",
+"start": 32.727,
+"end": 32.766
+},
+{
+"text": "quería",
+"start": 32.912,
+"end": 33.254
+},
+{
+"text": "una",
+"start": 33.254,
+"end": 33.371
+},
+{
+"text": "espada",
+"start": 33.459,
+"end": 33.781
+},
+{
+"text": "del",
+"start": 33.781,
+"end": 33.946
+},
+{
+"text": "juego.",
+"start": 33.946,
+"end": 34.434
+},
+{
+"text": "Al",
+"start": 34.434,
+"end": 34.493
+},
+{
+"text": "día",
+"start": 34.493,
+"end": 34.863
+},
+{
+"text": "siguiente,",
+"start": 34.863,
+"end": 35.302
+},
+{
+"text": "ya",
+"start": 35.4,
+"end": 35.488
+},
+{
+"text": "no",
+"start": 35.488,
+"end": 35.615
+},
+{
+"text": "la",
+"start": 35.615,
+"end": 35.741
+},
+{
+"text": "quería.",
+"start": 35.741,
+"end": 36.395
+},
+{
+"text": "Y",
+"start": 36.535,
+"end": 36.569
+},
+{
+"text": "ahorra",
+"start": 36.569,
+"end": 36.771
+},
+{
+"text": "para",
+"start": 36.822,
+"end": 37.048
+},
+{
+"text": "unos",
+"start": 37.048,
+"end": 37.325
+},
+{
+"text": "cascos",
+"start": 37.325,
+"end": 37.735
+},
+{
+"text": "de",
+"start": 37.735,
+"end": 37.868
+},
+{
+"text": "verdad.",
+"start": 37.868,
+"end": 38.494
+},
+{
+"text": "Dos",
+"start": 38.634,
+"end": 38.819
+},
+{
+"text": "meses",
+"start": 38.819,
+"end": 39.125
+},
+{
+"text": "después,",
+"start": 39.125,
+"end": 39.578
+},
+{
+"text": "¡son",
+"start": 39.578,
+"end": 39.764
+},
+{
+"text": "suyos!",
+"start": 39.764,
+"end": 40.384
+},
+{
+"text": "Habilidad",
+"start": 40.524,
+"end": 40.995
+},
+{
+"text": "aprendida:",
+"start": 41.184,
+"end": 41.73
+},
+{
+"text": "Bolsa",
+"start": 41.74,
+"end": 41.975
+},
+{
+"text": "de",
+"start": 42.107,
+"end": 42.136
+},
+{
+"text": "Oro.",
+"start": 42.136,
+"end": 42.541
+},
+{
+"text": "Más",
+"start": 42.681,
+"end": 42.829
+},
+{
+"text": "cien",
+"start": 42.829,
+"end": 43.293
+},
+{
+"text": "de",
+"start": 43.293,
+"end": 43.392
+},
+{
+"text": "experiencia.",
+"start": 43.392,
+"end": 44.143
+},
+{
+"text": "¡Nivel",
+"start": 44.283,
+"end": 44.618
+},
+{
+"text": "treinta",
+"start": 44.618,
+"end": 45.094
+},
+{
+"text": "y",
+"start": 45.102,
+"end": 45.182
+},
+{
+"text": "dos!",
+"start": 45.182,
+"end": 45.684
+},
+{
+"text": "No",
+"start": 46.004,
+"end": 46.209
+},
+{
+"text": "es",
+"start": 46.209,
+"end": 46.415
+},
+{
+"text": "rico",
+"start": 46.415,
+"end": 46.62
+},
+{
+"text": "quien",
+"start": 46.62,
+"end": 46.831
+},
+{
+"text": "más",
+"start": 46.919,
+"end": 47.069
+},
+{
+"text": "gana.",
+"start": 47.069,
+"end": 47.535
+},
+{
+"text": "Es",
+"start": 47.535,
+"end": 47.658
+},
+{
+"text": "rico",
+"start": 47.658,
+"end": 47.729
+},
+{
+"text": "quien",
+"start": 47.975,
+"end": 48.265
+},
+{
+"text": "sabe",
+"start": 48.265,
+"end": 48.529
+},
+{
+"text": "guardar.",
+"start": 48.529,
+"end": 49.251
+},
+{
+"text": "Pero",
+"start": 49.571,
+"end": 49.842
+},
+{
+"text": "en",
+"start": 49.842,
+"end": 49.945
+},
+{
+"text": "el",
+"start": 49.945,
+"end": 50.057
+},
+{
+"text": "súper,",
+"start": 50.16,
+"end": 50.365
+},
+{
+"text": "Leo",
+"start": 50.365,
+"end": 50.543
+},
+{
+"text": "ve",
+"start": 50.543,
+"end": 50.664
+},
+{
+"text": "una",
+"start": 50.664,
+"end": 50.841
+},
+{
+"text": "oferta",
+"start": 50.841,
+"end": 51.028
+},
+{
+"text": "increíble:",
+"start": 51.281,
+"end": 51.916
+},
+{
+"text": "tres",
+"start": 51.916,
+"end": 52.149
+},
+{
+"text": "por",
+"start": 52.149,
+"end": 52.327
+},
+{
+"text": "el",
+"start": 52.327,
+"end": 52.448
+},
+{
+"text": "precio",
+"start": 52.448,
+"end": 52.813
+},
+{
+"text": "de",
+"start": 52.813,
+"end": 52.934
+},
+{
+"text": "dos.",
+"start": 52.934,
+"end": 53.289
+},
+{
+"text": "Comenta",
+"start": 53.429,
+"end": 53.75
+},
+{
+"text": "en",
+"start": 53.944,
+"end": 53.983
+},
+{
+"text": "qué",
+"start": 53.983,
+"end": 54.157
+},
+{
+"text": "gastaste",
+"start": 54.167,
+"end": 54.662
+},
+{
+"text": "tu",
+"start": 54.662,
+"end": 54.76
+},
+{
+"text": "último",
+"start": 54.915,
+"end": 55.168
+},
+{
+"text": "dinero.",
+"start": 55.168,
+"end": 55.828
+},
+{
+"text": "Y",
+"start": 55.968,
+"end": 55.986
+},
+{
+"text": "sigue",
+"start": 55.986,
+"end": 56.072
+},
+{
+"text": "la",
+"start": 56.072,
+"end": 56.258
+},
+{
+"text": "serie",
+"start": 56.258,
+"end": 56.486
+},
+{
+"text": "para",
+"start": 56.486,
+"end": 56.724
+},
+{
+"text": "ver",
+"start": 56.724,
+"end": 57.231
+},
+{
+"text": "si",
+"start": 57.231,
+"end": 57.386
+},
+{
+"text": "la",
+"start": 57.386,
+"end": 57.541
+},
+{
+"text": "oferta",
+"start": 57.541,
+"end": 57.924
+},
+{
+"text": "es",
+"start": 57.924,
+"end": 58.069
+},
+{
+"text": "una",
+"start": 58.069,
+"end": 58.276
+},
+{
+"text": "trampa.",
+"start": 58.276,
+"end": 58.763
+}
+]
