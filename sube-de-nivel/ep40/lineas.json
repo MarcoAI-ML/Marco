@@ -1,0 +1,156 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta. La feria de jóvenes emprendedores. Y el Norte tiene el puesto de al lado.",
+  "start": 0.25,
+  "end": 4.975
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Si gana, Leo sube al rango A.",
+  "start": 5.115,
+  "end": 6.829
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "Hoy no vendes un servicio. Vendes todo lo que has aprendido.",
+  "start": 7.149,
+  "end": 10.752
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Parte uno: el puesto.",
+  "start": 11.072,
+  "end": 12.485
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cartel claro. Precio justo. Y veinte clientes que lo recomiendan.",
+  "start": 12.625,
+  "end": 16.364
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El Norte regala caramelos. Leo regala trucos contra los timos.",
+  "start": 16.504,
+  "end": 20.091
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Parte dos: el jurado.",
+  "start": 20.231,
+  "end": 21.568
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Leo empieza con una historia: Pilar y el mensaje falso del banco.",
+  "start": 21.708,
+  "end": 25.36
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Tres ideas. Mirada al jurado. Y ni un temblor.",
+  "start": 25.5,
+  "end": 28.051
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Parte tres: la pregunta trampa.",
+  "start": 28.191,
+  "end": 30.069
+ },
+ {
+  "i": 11,
+  "quien": "VEGA",
+  "texto": "¿Y si mañana alguien lo hace gratis?",
+  "start": 30.389,
+  "end": 32.582
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Leo sonríe: ya me pasó. Cambié. Y por eso sigo aquí.",
+  "start": 32.902,
+  "end": 35.531
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El jurado aplaude. ¡Primer premio!",
+  "start": 35.671,
+  "end": 37.615
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y el Norte le tiende la mano: ¿me enseñas cómo lo haces?",
+  "start": 37.755,
+  "end": 40.645
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Feria superada. ¡Rango A!",
+  "start": 40.785,
+  "end": 42.322
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.462,
+  "end": 43.924
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y uno!",
+  "start": 44.064,
+  "end": 45.444
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Ya no eres mi alumno. Eres mi socio.",
+  "start": 45.764,
+  "end": 48.095
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Fin del arco cuatro.",
+  "start": 48.415,
+  "end": 49.748
+ },
+ {
+  "i": 20,
+  "quien": "SISTEMA",
+  "texto": "Nueva misión desbloqueada: el último rango.",
+  "start": 50.068,
+  "end": 52.561
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad del arco cuatro te ha gustado más.",
+  "start": 52.881,
+  "end": 55.952
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: llega el último rango.",
+  "start": 56.092,
+  "end": 58.286
+ }
+]

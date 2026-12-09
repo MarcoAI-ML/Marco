@@ -45,6 +45,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 37 | Semilla Compuesta | 37 → 38 | **Semilla Compuesta**: el interés compuesto (el interés, la bola de nieve, el tiempo como secreto) | Los amigos le retan a algo peligroso | ✅ hecho
 | 38 | Voz Firme | 38 → 39 | **Voz Firme**: la presión del grupo (un no corto, proponer otra cosa, buscar un aliado) | Leo pierde la mitad de sus clientes | ✅ hecho
 | 39 | Mente de Fénix | 39 → 40 | **Mente de Fénix**: aprender de un fracaso (averiguar qué pasó, no es personal, cambiar y probar en pequeño) | La feria de jóvenes emprendedores contra el Norte | ✅ hecho |
+| 40 | La feria de emprendedores | 40 → 41 · **rango A** | Jefe del arco 4: Lengua de Plata, Escudo Anti-Timo y Mente de Fénix en la feria contra el Norte (primer premio) | Nueva misión: el último rango | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -119,3 +120,16 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 38. **Voz Firme:** decir que no a la presión del grupo. Nivel 39.
 39. **Mente de Fénix:** aprender de un fracaso. Nivel 40.
 40. **Jefe del arco 4:** la feria de jóvenes emprendedores → rango A.
+
+## Plan del arco 5 (rango A, niveles 41–50, la mente y los demás). Mentora nueva: **la vecina Pilar** (pelo blanco en moño, gafas, rebeca morada, tipo `pilar`, voz `ef_dora` 0.86)
+
+41. **Ojo del Alma:** entender lo que sientes (ponle nombre, búscalo en el cuerpo, pregunta qué te pide). Nivel 42.
+42. **Oído Sabio:** escuchar de verdad (no interrumpir, preguntar, repetir lo que entendiste). Nivel 43.
+43. **Pacto de Paz:** resolver un conflicto (calmarse primero, hablar en «yo», buscar la solución juntos). Nivel 44.
+44. **Cadena Rota:** el móvil que te atrapa (notificaciones fuera, el móvil lejos, cambiarlo por otra cosa). Nivel 45.
+45. **Espejo Sereno:** compararse en redes (filtros, compárate con tu yo de ayer, lista de logros). Nivel 46.
+46. **Lazo de Acero:** cuidar una amistad (estar en lo malo, pedir perdón, celebrar lo bueno). Nivel 47.
+47. **Mano Sanadora:** primeros auxilios (proteger, avisar al 112, socorrer). Nivel 48.
+48. **Corazón Agradecido:** la gratitud (tres cosas al día, dar las gracias, notar lo pequeño). Nivel 49.
+49. **Bastón del Líder:** liderar a otros (dar ejemplo, escuchar al equipo, repartir el mérito). Nivel 50.
+50. **Jefe final:** el reto del Sistema → rango S.
