@@ -47,13 +47,13 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 39 | Mente de Fénix | 39 → 40 | **Mente de Fénix**: aprender de un fracaso (averiguar qué pasó, no es personal, cambiar y probar en pequeño) | La feria de jóvenes emprendedores contra el Norte | ✅ hecho |
 | 40 | La feria de emprendedores | 40 → 41 · **rango A** | Jefe del arco 4: Lengua de Plata, Escudo Anti-Timo y Mente de Fénix en la feria contra el Norte (primer premio) | Nueva misión: el último rango | ✅ hecho |
 | 41 | Ojo del Alma | 41 → 42 | **Ojo del Alma**: entender lo que sientes (ponle nombre, búscalo en el cuerpo, pregunta qué te pide). Nueva mentora: Pilar | Kai no le habla | ✅ hecho |
-| 42 | Oído Sabio | 42 → 43 | **Oído Sabio**: escuchar de verdad (no interrumpir, preguntar, repetir lo que entendiste) | Dani y Bruno se pelean y quieren que Leo elija bando | ✅ hecho |
+| 42 | Oído Sabio | 42 → 43 | **Oído Sabio**: escuchar de verdad (no interrumpir, preguntar, repetir lo que entendiste) | Dani y Hugo se pelean y quieren que Leo elija bando | ✅ hecho |
 | 43 | Pacto de Paz | 43 → 44 | **Pacto de Paz**: resolver un conflicto (primero calma, hablar desde el yo, la solución juntos) | Las tres de la mañana y Leo sigue con el móvil | ✅ hecho |
 | 44 | Cadena Rota | 44 → 45 | **Cadena Rota**: el móvil que te atrapa (notificaciones fuera, el móvil lejos, cambiarlo por otra cosa) | La foto perfecta de Emma | ✅ hecho |
 | 45 | Espejo Sereno | 45 → 46 | **Espejo Sereno**: compararse en redes (mirar detrás de la foto, tu yo de ayer, apuntar tus logros) | Kai desaparece del entrenamiento | ✅ hecho |
 | 46 | Lazo de Acero | 46 → 47 | **Lazo de Acero**: cuidar una amistad (aparecer en lo malo, pedir perdón, celebrar lo bueno) | Un señor se desploma en el parque | ✅ hecho |
 | 47 | Mano Sanadora | 47 → 48 | **Mano Sanadora**: primeros auxilios con la regla PAS (proteger, avisar al 112, socorrer) | El señor del parque llama a la puerta | ✅ hecho |
-| 48 | Corazón Agradecido | 48 → 49 | **Corazón Agradecido**: la gratitud (tres cosas buenas al día, decirlo en voz alta, fijarse en lo pequeño) | Bruno se rompe la pierna y el equipo necesita capitán | ✅ hecho |
+| 48 | Corazón Agradecido | 48 → 49 | **Corazón Agradecido**: la gratitud (tres cosas buenas al día, decirlo en voz alta, fijarse en lo pequeño) | Hugo se rompe la pierna y el equipo necesita capitán | ✅ hecho |
 | 49 | Bastón del Líder | 49 → 50 | **Bastón del Líder**: liderar a otros (dar ejemplo, escuchar al equipo, repartir el mérito) | El Sistema: queda el último jefe, rango S | ✅ hecho |
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)

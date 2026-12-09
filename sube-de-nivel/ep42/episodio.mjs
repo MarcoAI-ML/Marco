@@ -5,7 +5,7 @@ export default (T) => ({
     interrumpas: "#ef4444", lengua: "#22d3ee", silencio: "#22d3ee", espacio: "#16a34a", pregunta: "#f59e0b", pasado: "#f59e0b",
     separan: "#ef4444", repite: "#16a34a", entendiste: "#16a34a", solo: "#a78bfa", entiende: "#16a34a", consejo: "#ef4444",
     escucharle: "#16a34a", oído: "#22d3ee", sabio: "#22d3ee", cien: "#16a34a", regalo: "#facc15", raro: "#facc15",
-    dani: "#f59e0b", bruno: "#f59e0b", bando: "#ef4444", escuchara: "#22d3ee" },
+    dani: "#f59e0b", hugo: "#f59e0b", bando: "#ef4444", escuchara: "#22d3ee" },
   salas: [
     { id: "aula", set: "aula" },
     { id: "rellano", set: "rellano" },
@@ -23,7 +23,7 @@ export default (T) => ({
     { id: "kai4", tipo: "kai", sala: "calle", x: 760, cara: -1 },
     { id: "pilar3", tipo: "pilar", sala: "calle", x: 530, cara: -1, oculto: true },
     { id: "dani", tipo: "dani", sala: "campo", x: 480, cara: 1 },
-    { id: "bruno", tipo: "bruno", sala: "campo", x: 840, cara: -1 },
+    { id: "bruno", tipo: "hugo", sala: "campo", x: 840, cara: -1 },
   ],
   guion: [
     // GANCHO: Kai no le habla
@@ -90,7 +90,7 @@ export default (T) => ({
     // gancho: Dani y Bruno
     ["L18", "viaje", "campo", 260],
     ["Dani", "cara", "dani", "grit", 0.3],
-    ["Bruno", "cara", "bruno", "grit", 0.3],
+    ["Hugo", "cara", "bruno", "grit", 0.3],
     ["pelean", "pose", "dani", "señalar", 0.3],
     ["pelean", "pose", "bruno", "señalar", 0.3],
     ["pelean", "sacudir", 8],

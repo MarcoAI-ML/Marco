@@ -121,22 +121,22 @@
  {
   "i": 18,
   "quien": "NARRADOR",
-  "texto": "Pero al día siguiente, Dani y Bruno se pelean en el recreo. Y los dos quieren que Leo elija bando.",
+  "texto": "Pero al día siguiente, Dani y Hugo se pelean en el recreo. Y los dos quieren que Leo elija bando.",
   "start": 45.808,
-  "end": 51.09
+  "end": 51.065
  },
  {
   "i": 19,
   "quien": "NARRADOR",
   "texto": "Comenta a quién te gustaría que te escuchara más.",
-  "start": 51.23,
-  "end": 53.874
+  "start": 51.205,
+  "end": 53.849
  },
  {
   "i": 20,
   "quien": "NARRADOR",
   "texto": "Y sigue la serie para ver qué bando elige Leo.",
-  "start": 54.014,
-  "end": 56.48
+  "start": 53.989,
+  "end": 56.455
  }
 ]

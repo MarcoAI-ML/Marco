@@ -1,7 +1,7 @@
 // Sube de nivel #43 · «Pacto de Paz». Resolver un conflicto: primero calma, hablar desde el yo, buscar la solución juntos.
 export default (T) => ({
   num: 43, titulo: "Pacto de Paz", nivel0: 43, exp0: 99, rango: "A",
-  kw: { tres: "#7c3aed", dani: "#f59e0b", bruno: "#f59e0b", bando: "#ef4444", rompe: "#ef4444", final: "#f59e0b",
+  kw: { tres: "#7c3aed", dani: "#f59e0b", hugo: "#f59e0b", bando: "#ef4444", rompe: "#ef4444", final: "#f59e0b",
     grita: "#ef4444", razón: "#22d3ee", calma: "#22d3ee", mil: "#ef4444", diez: "#22d3ee", agua: "#22d3ee", respirar: "#22d3ee",
     yo: "#16a34a", siempre: "#ef4444", fuera: "#a78bfa", defiende: "#16a34a", solución: "#16a34a", juntos: "#16a34a",
     balón: "#f59e0b", distinto: "#16a34a", mano: "#16a34a", sonreír: "#16a34a", pacto: "#22d3ee", paz: "#22d3ee",
@@ -17,14 +17,14 @@ export default (T) => ({
   leo: { sala: "campo", x: 260, cara: 1 },
   reparto: [
     { id: "dani", tipo: "dani", sala: "campo", x: 500, cara: 1 },
-    { id: "bruno", tipo: "bruno", sala: "campo", x: 840, cara: -1 },
+    { id: "bruno", tipo: "hugo", sala: "campo", x: 840, cara: -1 },
     { id: "pilar", tipo: "pilar", sala: "rellano", x: 720, cara: -1 },
     { id: "dani2", tipo: "dani", sala: "banco", x: 540, cara: -1 },
-    { id: "bruno2", tipo: "bruno", sala: "banco", x: 840, cara: -1 },
+    { id: "bruno2", tipo: "hugo", sala: "banco", x: 840, cara: -1 },
     { id: "dani3", tipo: "dani", sala: "gim", x: 520, cara: 1 },
-    { id: "bruno3", tipo: "bruno", sala: "gim", x: 820, cara: -1 },
+    { id: "bruno3", tipo: "hugo", sala: "gim", x: 820, cara: -1 },
     { id: "dani4", tipo: "dani", sala: "campo2", x: 520, cara: 1 },
-    { id: "bruno4", tipo: "bruno", sala: "campo2", x: 820, cara: -1 },
+    { id: "bruno4", tipo: "hugo", sala: "campo2", x: 820, cara: -1 },
     { id: "pilar4", tipo: "pilar", sala: "campo2", x: 520, cara: -1, oculto: true },
   ],
   guion: [
