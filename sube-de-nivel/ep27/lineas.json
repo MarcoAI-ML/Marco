@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintisiete. Ocho exámenes en una semana. Y Leo lleva tres horas leyendo el mismo tema.",
+  "start": 0.25,
+  "end": 5.641
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Cierra el libro. Y no recuerda nada.",
+  "start": 5.781,
+  "end": 7.749
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Leer no es estudiar. Estudiar es sacar lo que hay dentro.",
+  "start": 8.069,
+  "end": 11.251
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: cierra el libro.",
+  "start": 11.631,
+  "end": 13.276
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Lee una página. Tápala. Y escribe todo lo que recuerdes.",
+  "start": 13.416,
+  "end": 16.462
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Lo que falta, eso es lo que tienes que estudiar.",
+  "start": 16.602,
+  "end": 19.069
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: repasa espaciado.",
+  "start": 19.449,
+  "end": 21.347
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Hoy, mañana y dentro de tres días. Diez minutos cada vez.",
+  "start": 21.487,
+  "end": 24.975
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Repasar poco y a menudo vence a una noche entera.",
+  "start": 25.115,
+  "end": 27.861
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: explícalo como profe.",
+  "start": 28.241,
+  "end": 30.372
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo le explica la fotosíntesis a Sara con dibujos.",
+  "start": 30.512,
+  "end": 33.426
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Donde se atasca, ahí está el hueco.",
+  "start": 33.566,
+  "end": 35.585
+ },
+ {
+  "i": 13,
+  "quien": "SARA",
+  "texto": "¡Ahora lo entiendo yo también!",
+  "start": 35.905,
+  "end": 37.429
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "El viernes, Leo saca un ocho en biología.",
+  "start": 37.749,
+  "end": 40.017
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Mente de Estratega.",
+  "start": 40.157,
+  "end": 42.427
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.567,
+  "end": 44.029
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintiocho!",
+  "start": 44.169,
+  "end": 45.403
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "No estudies más horas. Estudia mejor.",
+  "start": 45.723,
+  "end": 47.924
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero Dani ha suspendido matemáticas. Y no quiere pedir ayuda a nadie.",
+  "start": 48.244,
+  "end": 52.113
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta cuál es tu truco para estudiar.",
+  "start": 52.253,
+  "end": 54.414
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver cómo lo ayuda Leo.",
+  "start": 54.554,
+  "end": 56.945
+ }
+]

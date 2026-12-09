@@ -32,6 +32,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 24 | Puente de Amistad | 24 → 25 | **Puente de Amistad**: hacer amigos (primer paso con una pregunta, recordar nombres y detalles, proponer un plan concreto) | Club de robótica o entreno: el mismo día | ✅ hecho
 | 25 | Brújula Interior | 25 → 26 | **Brújula Interior**: decidir (pros y contras, qué te importa, tercera opción) | Kai se ríe del club y Leo explota | ✅ hecho
 | 26 | Corriente Serena | 26 → 27 | **Corriente Serena**: el enfado (pausa de diez segundos, ponerle nombre, hablar en «yo») | Ocho exámenes en una semana | ✅ hecho
+| 27 | Mente de Estratega | 27 → 28 | **Mente de Estratega**: estudiar (cerrar el libro y recordar, repaso espaciado, explicarlo como profe) | Dani suspende y no quiere ayuda | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
