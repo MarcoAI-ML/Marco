@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel diez. Rango D. Y un maestro nuevo.",
+  "start": 0.25,
+  "end": 2.544
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Se llama Ren. Y habla muy poco.",
+  "start": 2.684,
+  "end": 4.453
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "Tu enemigo ya no es Kai. Son tus nervios.",
+  "start": 4.773,
+  "end": 7.256
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Mañana Leo tiene que exponer delante de toda la clase.",
+  "start": 7.576,
+  "end": 10.595
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Solo de pensarlo, le tiemblan las piernas.",
+  "start": 10.735,
+  "end": 13.103
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Escudo de Calma.",
+  "start": 13.483,
+  "end": 15.356
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Coge aire en cuatro. Aguanta cuatro. Suelta en cuatro.",
+  "start": 15.496,
+  "end": 18.44
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "El corazón de Leo va más despacio.",
+  "start": 18.58,
+  "end": 20.775
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ponerle nombre.",
+  "start": 21.155,
+  "end": 22.811
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Leo lo dice en voz alta: tengo miedo a quedarme en blanco.",
+  "start": 22.951,
+  "end": 26.069
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Y el miedo se hace más pequeño.",
+  "start": 26.209,
+  "end": 28.01
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: solo el siguiente paso.",
+  "start": 28.39,
+  "end": 30.485
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "No piensa en toda la exposición. Solo en la primera frase.",
+  "start": 30.625,
+  "end": 33.869
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Al día siguiente, toda la clase le mira.",
+  "start": 34.009,
+  "end": 36.205
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Leo respira en cuatro… y empieza.",
+  "start": 36.345,
+  "end": 38.202
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "No tiembla. Ni una vez.",
+  "start": 38.342,
+  "end": 39.678
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Escudo de Calma.",
+  "start": 39.818,
+  "end": 41.888
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 42.028,
+  "end": 43.49
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel once!",
+  "start": 43.63,
+  "end": 44.593
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Al salir, Nora le pide cinco euros.",
+  "start": 44.733,
+  "end": 46.851
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Leo abre la cartera… y está vacía.",
+  "start": 46.991,
+  "end": 48.987
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué te pone más nervioso a ti.",
+  "start": 49.127,
+  "end": 51.511
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver la siguiente habilidad.",
+  "start": 51.651,
+  "end": 54.238
+ }
+]

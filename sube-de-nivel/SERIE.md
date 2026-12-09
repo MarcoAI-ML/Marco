@@ -14,6 +14,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 6 | Ojo Táctico | 6 → 7 | **Ojo Táctico**: mirar antes de recibir, buscar el espacio, dar el pase | Leo capitán; Kai aprieta los puños | ✅ hecho
 | 7 | Disparo Relámpago | 7 → 8 | **Disparo Relámpago**: práctica deliberada (un tiro, despacio, cada día) | Kai, por primera vez, no sonríe | ✅ hecho
 | 8 | Ejército de Ecos | 8 → 9 | **Ejército de Ecos**: aprender de los errores pasados (libreta de errores) | Kai: «Nos vemos en el examen, capitán» | ✅ hecho
+| 9 | El examen de rango (jefe arco 1) | 9 → 10 · **rango D** | Usa Esfera Espiral, Ojo Táctico y Disparo Relámpago | Kai: «La próxima, no». Sistema: nuevo maestro desbloqueado | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
@@ -44,3 +45,17 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 7. **Disparo Relámpago** (antes «Ritmo del Trueno»): mil repeticiones de un solo golpe (práctica deliberada). Nivel 8.
 8. **Ejército de Ecos:** invoca a sus versiones pasadas y aprende de sus errores. Nivel 9.
 9. **Jefe del arco 1:** el examen final contra Kai. Nivel 10 → rango D.
+
+## Plan del arco 2 (rango D, niveles 10–20). Maestro nuevo: **Ren** (cinta roja, chaqueta celeste, voz `em_santa`)
+
+10. **Escudo de Calma:** los nervios antes de una exposición (respirar 4-4-4, ponerle nombre al miedo, solo el siguiente paso). Nivel 11.
+11. **Alquimia del Oro:** ahorrar (la regla del sobre, esperar 24 h antes de comprar). Nivel 12.
+12. **Lengua Universal:** un idioma, diez minutos al día. Nivel 13.
+13. **Armadura del Sueño:** dormir bien (pantallas fuera, misma hora). Nivel 14.
+14. **Pacto de Rivales:** trabajo en equipo con Kai. Nivel 15.
+15. **Llama Interior:** cuando no hay ganas, disciplina pequeña. Nivel 16.
+16. **Mapa del Tiempo:** planificar la semana. Nivel 17.
+17. **Voz de Mando:** hablar en público y liderar. Nivel 18.
+18. **Fuego de Cocina:** comer bien. Nivel 19.
+19. **Corazón de Hierro:** perder y levantarse. Nivel 20.
+20. **Jefe del arco 2:** el torneo regional → rango C.

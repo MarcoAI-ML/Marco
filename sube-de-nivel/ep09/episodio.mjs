@@ -76,7 +76,7 @@ export default (T) => ({
     ["L12", "viaje", "campo", 250],
     ["L13", "cam", "campo", "accion", null, 0.4],
     ["L13", "prop", "balon2", { sala: "campo", icono: "soccer-ball", color: "#f9fafb", x: 330, y: 800, tam: 80, hasta: "L16" }],
-    ["Empate", "panel", { tipo: "aviso", titulo: "EMPATE", texto: "Un solo disparo decide", contador: [["Empate", "2 · 2"]], hasta: "L14e" }],
+    ["decide", "panel", { tipo: "aviso", titulo: "EMPATE", texto: "Un solo disparo decide", contador: [["decide", "2 · 2"]], hasta: "L14e" }],
     ["Empate", "sfx", "pitido", 0.5],
     ["respira", "cam", "campo", "cerca", "leo", 0.5],
     ["respira", "cara", "leo", "flat", 0, 1],
