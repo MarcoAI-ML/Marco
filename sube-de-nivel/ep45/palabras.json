@@ -1,0 +1,877 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.762
+},
+{
+"text": "cuarenta",
+"start": 0.858,
+"end": 1.255
+},
+{
+"text": "y",
+"start": 1.255,
+"end": 1.305
+},
+{
+"text": "cinco.",
+"start": 1.305,
+"end": 1.553
+},
+{
+"text": "La",
+"start": 1.553,
+"end": 1.718
+},
+{
+"text": "foto",
+"start": 1.718,
+"end": 1.959
+},
+{
+"text": "de",
+"start": 2.055,
+"end": 2.113
+},
+{
+"text": "Emma",
+"start": 2.181,
+"end": 2.49
+},
+{
+"text": "es",
+"start": 2.49,
+"end": 2.644
+},
+{
+"text": "perfecta.",
+"start": 2.644,
+"end": 3.253
+},
+{
+"text": "Y",
+"start": 3.253,
+"end": 3.426
+},
+{
+"text": "Leo",
+"start": 3.426,
+"end": 3.571
+},
+{
+"text": "se",
+"start": 3.571,
+"end": 3.716
+},
+{
+"text": "siente",
+"start": 3.716,
+"end": 4.112
+},
+{
+"text": "un",
+"start": 4.16,
+"end": 4.324
+},
+{
+"text": "desastre.",
+"start": 4.324,
+"end": 4.807
+},
+{
+"text": "Pelo",
+"start": 4.947,
+"end": 4.957
+},
+{
+"text": "perfecto.",
+"start": 5.228,
+"end": 5.61
+},
+{
+"text": "Playa",
+"start": 5.61,
+"end": 5.932
+},
+{
+"text": "perfecta.",
+"start": 5.932,
+"end": 6.505
+},
+{
+"text": "Vida",
+"start": 6.616,
+"end": 6.847
+},
+{
+"text": "perfecta.",
+"start": 6.847,
+"end": 7.621
+},
+{
+"text": "En",
+"start": 7.941,
+"end": 8.248
+},
+{
+"text": "las",
+"start": 8.248,
+"end": 8.325
+},
+{
+"text": "redes",
+"start": 8.516,
+"end": 8.708
+},
+{
+"text": "ves",
+"start": 8.708,
+"end": 8.938
+},
+{
+"text": "el",
+"start": 8.938,
+"end": 9.092
+},
+{
+"text": "escaparate",
+"start": 9.092,
+"end": 9.859
+},
+{
+"text": "de",
+"start": 9.859,
+"end": 9.945
+},
+{
+"text": "los",
+"start": 10.041,
+"end": 10.242
+},
+{
+"text": "demás.",
+"start": 10.242,
+"end": 10.626
+},
+{
+"text": "Y",
+"start": 10.626,
+"end": 10.635
+},
+{
+"text": "lo",
+"start": 10.721,
+"end": 10.817
+},
+{
+"text": "comparas",
+"start": 10.913,
+"end": 11.469
+},
+{
+"text": "con",
+"start": 11.469,
+"end": 11.699
+},
+{
+"text": "tu",
+"start": 11.699,
+"end": 11.843
+},
+{
+"text": "almacén.",
+"start": 11.843,
+"end": 12.639
+},
+{
+"text": "Lección",
+"start": 13.019,
+"end": 13.041
+},
+{
+"text": "uno:",
+"start": 13.281,
+"end": 13.433
+},
+{
+"text": "mira",
+"start": 13.433,
+"end": 13.76
+},
+{
+"text": "detrás",
+"start": 13.76,
+"end": 14.24
+},
+{
+"text": "de",
+"start": 14.24,
+"end": 14.404
+},
+{
+"text": "la",
+"start": 14.404,
+"end": 14.502
+},
+{
+"text": "foto.",
+"start": 14.556,
+"end": 15.134
+},
+{
+"text": "Leo",
+"start": 15.274,
+"end": 15.581
+},
+{
+"text": "se",
+"start": 15.581,
+"end": 15.654
+},
+{
+"text": "lo",
+"start": 15.654,
+"end": 15.834
+},
+{
+"text": "pregunta",
+"start": 15.834,
+"end": 16.35
+},
+{
+"text": "a",
+"start": 16.35,
+"end": 16.395
+},
+{
+"text": "Emma.",
+"start": 16.449,
+"end": 16.693
+},
+{
+"text": "Y",
+"start": 16.693,
+"end": 16.756
+},
+{
+"text": "ella",
+"start": 16.756,
+"end": 16.973
+},
+{
+"text": "se",
+"start": 17.082,
+"end": 17.172
+},
+{
+"text": "ríe.",
+"start": 17.172,
+"end": 17.642
+},
+{
+"text": "Cuarenta",
+"start": 17.782,
+"end": 18.251
+},
+{
+"text": "intentos.",
+"start": 18.251,
+"end": 18.759
+},
+{
+"text": "Un",
+"start": 18.759,
+"end": 18.847
+},
+{
+"text": "filtro.",
+"start": 18.915,
+"end": 19.238
+},
+{
+"text": "Y",
+"start": 19.238,
+"end": 19.297
+},
+{
+"text": "llovió",
+"start": 19.297,
+"end": 19.658
+},
+{
+"text": "el",
+"start": 19.658,
+"end": 19.707
+},
+{
+"text": "resto",
+"start": 19.804,
+"end": 20.088
+},
+{
+"text": "del",
+"start": 20.088,
+"end": 20.273
+},
+{
+"text": "día.",
+"start": 20.273,
+"end": 20.752
+},
+{
+"text": "Lección",
+"start": 21.132,
+"end": 21.174
+},
+{
+"text": "dos:",
+"start": 21.403,
+"end": 21.559
+},
+{
+"text": "compárate",
+"start": 21.559,
+"end": 22.248
+},
+{
+"text": "con",
+"start": 22.269,
+"end": 22.487
+},
+{
+"text": "tu",
+"start": 22.487,
+"end": 22.644
+},
+{
+"text": "yo",
+"start": 22.644,
+"end": 22.748
+},
+{
+"text": "de",
+"start": 22.863,
+"end": 22.957
+},
+{
+"text": "ayer.",
+"start": 22.957,
+"end": 23.551
+},
+{
+"text": "Hace",
+"start": 23.691,
+"end": 23.963
+},
+{
+"text": "un",
+"start": 23.963,
+"end": 24.05
+},
+{
+"text": "año,",
+"start": 24.234,
+"end": 24.351
+},
+{
+"text": "Leo",
+"start": 24.351,
+"end": 24.458
+},
+{
+"text": "no",
+"start": 24.574,
+"end": 24.652
+},
+{
+"text": "sabía",
+"start": 24.652,
+"end": 24.952
+},
+{
+"text": "ni",
+"start": 24.952,
+"end": 25.069
+},
+{
+"text": "hacer",
+"start": 25.069,
+"end": 25.379
+},
+{
+"text": "una",
+"start": 25.379,
+"end": 25.467
+},
+{
+"text": "tortilla.",
+"start": 25.574,
+"end": 26.311
+},
+{
+"text": "Hoy",
+"start": 26.451,
+"end": 26.752
+},
+{
+"text": "cocina,",
+"start": 26.752,
+"end": 27.175
+},
+{
+"text": "da",
+"start": 27.175,
+"end": 27.231
+},
+{
+"text": "clases",
+"start": 27.344,
+"end": 27.701
+},
+{
+"text": "y",
+"start": 27.701,
+"end": 27.767
+},
+{
+"text": "habla",
+"start": 27.767,
+"end": 28.021
+},
+{
+"text": "en",
+"start": 28.096,
+"end": 28.209
+},
+{
+"text": "público.",
+"start": 28.312,
+"end": 28.895
+},
+{
+"text": "Lección",
+"start": 29.275,
+"end": 29.627
+},
+{
+"text": "tres:",
+"start": 29.627,
+"end": 29.98
+},
+{
+"text": "apunta",
+"start": 29.98,
+"end": 30.403
+},
+{
+"text": "tus",
+"start": 30.403,
+"end": 30.614
+},
+{
+"text": "logros.",
+"start": 30.614,
+"end": 31.269
+},
+{
+"text": "Cada",
+"start": 31.409,
+"end": 31.482
+},
+{
+"text": "noche,",
+"start": 31.702,
+"end": 31.839
+},
+{
+"text": "una",
+"start": 31.839,
+"end": 31.943
+},
+{
+"text": "cosa",
+"start": 32.069,
+"end": 32.331
+},
+{
+"text": "que",
+"start": 32.331,
+"end": 32.53
+},
+{
+"text": "te",
+"start": 32.551,
+"end": 32.677
+},
+{
+"text": "ha",
+"start": 32.677,
+"end": 32.813
+},
+{
+"text": "salido",
+"start": 32.813,
+"end": 33.232
+},
+{
+"text": "bien.",
+"start": 33.232,
+"end": 33.798
+},
+{
+"text": "Cuando",
+"start": 33.938,
+"end": 34.053
+},
+{
+"text": "la",
+"start": 34.053,
+"end": 34.231
+},
+{
+"text": "cabeza",
+"start": 34.231,
+"end": 34.483
+},
+{
+"text": "dice",
+"start": 34.598,
+"end": 34.829
+},
+{
+"text": "que",
+"start": 34.829,
+"end": 35.017
+},
+{
+"text": "eres",
+"start": 35.017,
+"end": 35.279
+},
+{
+"text": "un",
+"start": 35.279,
+"end": 35.353
+},
+{
+"text": "desastre,",
+"start": 35.405,
+"end": 36.044
+},
+{
+"text": "abres",
+"start": 36.044,
+"end": 36.359
+},
+{
+"text": "la",
+"start": 36.359,
+"end": 36.485
+},
+{
+"text": "lista.",
+"start": 36.485,
+"end": 37.082
+},
+{
+"text": "Leo",
+"start": 37.222,
+"end": 37.794
+},
+{
+"text": "cuenta:",
+"start": 37.794,
+"end": 37.962
+},
+{
+"text": "cuarenta",
+"start": 37.962,
+"end": 38.21
+},
+{
+"text": "y",
+"start": 38.21,
+"end": 38.241
+},
+{
+"text": "cinco",
+"start": 38.241,
+"end": 38.396
+},
+{
+"text": "niveles.",
+"start": 38.465,
+"end": 39.018
+},
+{
+"text": "Y",
+"start": 39.028,
+"end": 39.047
+},
+{
+"text": "ninguno",
+"start": 39.156,
+"end": 39.679
+},
+{
+"text": "con",
+"start": 39.679,
+"end": 39.926
+},
+{
+"text": "filtro.",
+"start": 39.926,
+"end": 40.567
+},
+{
+"text": "Habilidad",
+"start": 40.707,
+"end": 41.065
+},
+{
+"text": "aprendida:",
+"start": 41.065,
+"end": 41.772
+},
+{
+"text": "Espejo",
+"start": 41.772,
+"end": 42.13
+},
+{
+"text": "Sereno.",
+"start": 42.183,
+"end": 42.752
+},
+{
+"text": "Más",
+"start": 42.892,
+"end": 43.449
+},
+{
+"text": "cien",
+"start": 43.449,
+"end": 43.519
+},
+{
+"text": "de",
+"start": 43.519,
+"end": 43.618
+},
+{
+"text": "experiencia.",
+"start": 43.618,
+"end": 44.354
+},
+{
+"text": "¡Nivel",
+"start": 44.494,
+"end": 44.63
+},
+{
+"text": "cuarenta",
+"start": 44.971,
+"end": 45.57
+},
+{
+"text": "y",
+"start": 45.57,
+"end": 45.645
+},
+{
+"text": "seis!",
+"start": 45.645,
+"end": 45.943
+},
+{
+"text": "No",
+"start": 46.263,
+"end": 46.395
+},
+{
+"text": "hay",
+"start": 46.403,
+"end": 46.616
+},
+{
+"text": "nadie",
+"start": 46.616,
+"end": 46.939
+},
+{
+"text": "mejor",
+"start": 47.013,
+"end": 47.336
+},
+{
+"text": "que",
+"start": 47.336,
+"end": 47.55
+},
+{
+"text": "tú",
+"start": 47.55,
+"end": 47.689
+},
+{
+"text": "siendo",
+"start": 47.689,
+"end": 48.116
+},
+{
+"text": "tú.",
+"start": 48.116,
+"end": 48.52
+},
+{
+"text": "Pero",
+"start": 48.84,
+"end": 49.033
+},
+{
+"text": "Kai",
+"start": 49.033,
+"end": 49.225
+},
+{
+"text": "no",
+"start": 49.225,
+"end": 49.418
+},
+{
+"text": "aparece",
+"start": 49.418,
+"end": 49.838
+},
+{
+"text": "en",
+"start": 49.847,
+"end": 49.969
+},
+{
+"text": "el",
+"start": 49.969,
+"end": 50.09
+},
+{
+"text": "entrenamiento.",
+"start": 50.09,
+"end": 50.92
+},
+{
+"text": "Y",
+"start": 50.92,
+"end": 50.966
+},
+{
+"text": "no",
+"start": 51.022,
+"end": 51.097
+},
+{
+"text": "contesta",
+"start": 51.097,
+"end": 51.601
+},
+{
+"text": "los",
+"start": 51.601,
+"end": 51.787
+},
+{
+"text": "mensajes.",
+"start": 51.787,
+"end": 52.58
+},
+{
+"text": "Comenta",
+"start": 52.72,
+"end": 53.012
+},
+{
+"text": "un",
+"start": 53.091,
+"end": 53.197
+},
+{
+"text": "logro",
+"start": 53.197,
+"end": 53.661
+},
+{
+"text": "tuyo",
+"start": 53.661,
+"end": 54.032
+},
+{
+"text": "de",
+"start": 54.032,
+"end": 54.218
+},
+{
+"text": "este",
+"start": 54.218,
+"end": 54.509
+},
+{
+"text": "año.",
+"start": 54.589,
+"end": 54.761
+},
+{
+"text": "Y",
+"start": 54.901,
+"end": 54.935
+},
+{
+"text": "sigue",
+"start": 54.935,
+"end": 55.243
+},
+{
+"text": "la",
+"start": 55.243,
+"end": 55.363
+},
+{
+"text": "serie",
+"start": 55.363,
+"end": 55.602
+},
+{
+"text": "para",
+"start": 55.688,
+"end": 55.919
+},
+{
+"text": "ver",
+"start": 55.919,
+"end": 56.098
+},
+{
+"text": "qué",
+"start": 56.098,
+"end": 56.124
+},
+{
+"text": "le",
+"start": 56.295,
+"end": 56.398
+},
+{
+"text": "pasa",
+"start": 56.398,
+"end": 56.646
+},
+{
+"text": "a",
+"start": 56.646,
+"end": 56.706
+},
+{
+"text": "Kai.",
+"start": 56.706,
+"end": 57.176
+}
+]
