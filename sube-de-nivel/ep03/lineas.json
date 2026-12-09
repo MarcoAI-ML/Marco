@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel tres. Y Kai acaba de retarle.",
+  "start": 0.25,
+  "end": 2.322
+ },
+ {
+  "i": 2,
+  "quien": "KAI",
+  "texto": "Mañana, el primero en llegar a clase gana.",
+  "start": 2.642,
+  "end": 5.061
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Problema: Leo nunca ha llegado puntual.",
+  "start": 5.381,
+  "end": 7.646
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Paso Fantasma.",
+  "start": 7.786,
+  "end": 9.657
+ },
+ {
+  "i": 5,
+  "quien": "UME",
+  "texto": "El fantasma no corre. Llega antes porque sale antes.",
+  "start": 9.977,
+  "end": 13.091
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Esa noche, Leo prepara la mochila.",
+  "start": 13.411,
+  "end": 15.38
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "La ropa, en la silla. Las zapatillas, en la puerta.",
+  "start": 15.52,
+  "end": 18.315
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: contar hacia atrás.",
+  "start": 18.455,
+  "end": 20.274
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Clase a las ocho. Veinte minutos de camino.",
+  "start": 20.414,
+  "end": 22.865
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Quince de desayuno. Diez para vestirse.",
+  "start": 23.005,
+  "end": 25.26
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Tiene que levantarse a las siete y cuarto.",
+  "start": 25.4,
+  "end": 27.606
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: el margen.",
+  "start": 27.746,
+  "end": 29.226
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Sale cinco minutos antes. Por si acaso.",
+  "start": 29.366,
+  "end": 31.76
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y el semáforo se pone en rojo.",
+  "start": 31.9,
+  "end": 33.701
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Pero Leo ya contaba con eso.",
+  "start": 33.841,
+  "end": 35.635
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Siete y cincuenta y ocho. Primero en clase.",
+  "start": 35.775,
+  "end": 38.176
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Paso Fantasma.",
+  "start": 38.316,
+  "end": 40.411
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 40.551,
+  "end": 42.013
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuatro!",
+  "start": 42.153,
+  "end": 43.1
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Kai entra corriendo… y se queda helado.",
+  "start": 43.24,
+  "end": 45.296
+ },
+ {
+  "i": 21,
+  "quien": "KAI",
+  "texto": "¿Cómo has llegado antes que yo?",
+  "start": 45.616,
+  "end": 47.299
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta a qué hora sales tú de casa.",
+  "start": 47.619,
+  "end": 49.61
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: se acerca el primer examen.",
+  "start": 49.75,
+  "end": 52.368
+ }
+]

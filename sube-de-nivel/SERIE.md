@@ -8,6 +8,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | --- | --- | --- | --- | --- |
 | 1 | El Sistema | 1 → 2 | Primera ranura de habilidad (vacía) | La vecina Ume también ve el Sistema |
 | 2 | La Esfera Espiral | 2 → 3 | **Esfera Espiral**: concentración, una tarea cada vez | Aparece Kai, nivel 9 | ✅ hecho
+| 3 | Paso Fantasma | 3 → 4 | **Paso Fantasma**: puntualidad (noche antes, cuenta atrás, margen) | Kai llega tarde; se acerca el primer examen | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

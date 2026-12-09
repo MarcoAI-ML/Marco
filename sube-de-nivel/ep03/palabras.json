@@ -1,0 +1,752 @@
+[
+{
+"text": "Nivel",
+"start": 0,
+"end": 0.38
+},
+{
+"text": "tres.",
+"start": 0.38,
+"end": 0.54
+},
+{
+"text": "Y",
+"start": 0.64,
+"end": 0.67
+},
+{
+"text": "Kai",
+"start": 0.68,
+"end": 0.91
+},
+{
+"text": "acaba",
+"start": 0.91,
+"end": 1.29
+},
+{
+"text": "de",
+"start": 1.29,
+"end": 1.42
+},
+{
+"text": "retarle.",
+"start": 1.51,
+"end": 2.26
+},
+{
+"text": "Mañana,",
+"start": 2.26,
+"end": 2.82
+},
+{
+"text": "el",
+"start": 2.82,
+"end": 2.96
+},
+{
+"text": "primero",
+"start": 2.96,
+"end": 3.46
+},
+{
+"text": "en",
+"start": 3.46,
+"end": 3.6
+},
+{
+"text": "llegar",
+"start": 3.6,
+"end": 4.02
+},
+{
+"text": "a",
+"start": 4.02,
+"end": 4.05
+},
+{
+"text": "clase",
+"start": 4.1,
+"end": 4.44
+},
+{
+"text": "gana.",
+"start": 4.44,
+"end": 4.93
+},
+{
+"text": "Problema:",
+"start": 5.41,
+"end": 5.85
+},
+{
+"text": "Leo",
+"start": 5.96,
+"end": 6.13
+},
+{
+"text": "nunca",
+"start": 6.13,
+"end": 6.54
+},
+{
+"text": "ha",
+"start": 6.54,
+"end": 6.72
+},
+{
+"text": "llegado",
+"start": 6.72,
+"end": 7.05
+},
+{
+"text": "puntual.",
+"start": 7.15,
+"end": 7.6
+},
+{
+"text": "Lección",
+"start": 7.6,
+"end": 8.07
+},
+{
+"text": "uno:",
+"start": 8.07,
+"end": 8.4
+},
+{
+"text": "el",
+"start": 8.4,
+"end": 8.52
+},
+{
+"text": "Paso",
+"start": 8.56,
+"end": 8.8
+},
+{
+"text": "Fantasma.",
+"start": 8.8,
+"end": 9.57
+},
+{
+"text": "El",
+"start": 9.57,
+"end": 9.63
+},
+{
+"text": "fantasma",
+"start": 10,
+"end": 10.26
+},
+{
+"text": "no",
+"start": 10.33,
+"end": 10.43
+},
+{
+"text": "corre.",
+"start": 10.46,
+"end": 10.94
+},
+{
+"text": "Llega",
+"start": 10.94,
+"end": 11.2
+},
+{
+"text": "antes",
+"start": 11.4,
+"end": 11.66
+},
+{
+"text": "porque",
+"start": 11.66,
+"end": 12.04
+},
+{
+"text": "sale",
+"start": 12.14,
+"end": 12.38
+},
+{
+"text": "antes.",
+"start": 12.38,
+"end": 12.98
+},
+{
+"text": "Esa",
+"start": 12.98,
+"end": 13.21
+},
+{
+"text": "noche,",
+"start": 13.45,
+"end": 13.7
+},
+{
+"text": "Leo",
+"start": 13.7,
+"end": 13.89
+},
+{
+"text": "prepara",
+"start": 13.91,
+"end": 14.4
+},
+{
+"text": "la",
+"start": 14.4,
+"end": 14.48
+},
+{
+"text": "mochila.",
+"start": 14.56,
+"end": 15.17
+},
+{
+"text": "La",
+"start": 15.17,
+"end": 15.3
+},
+{
+"text": "ropa,",
+"start": 15.3,
+"end": 15.59
+},
+{
+"text": "en",
+"start": 15.59,
+"end": 15.73
+},
+{
+"text": "la",
+"start": 15.73,
+"end": 15.78
+},
+{
+"text": "silla.",
+"start": 15.87,
+"end": 16.36
+},
+{
+"text": "Las",
+"start": 16.36,
+"end": 16.57
+},
+{
+"text": "zapatillas,",
+"start": 16.57,
+"end": 17.27
+},
+{
+"text": "en",
+"start": 17.27,
+"end": 17.41
+},
+{
+"text": "la",
+"start": 17.41,
+"end": 17.55
+},
+{
+"text": "puerta.",
+"start": 17.55,
+"end": 18.2
+},
+{
+"text": "Lección",
+"start": 18.2,
+"end": 18.63
+},
+{
+"text": "dos:",
+"start": 18.63,
+"end": 18.93
+},
+{
+"text": "contar",
+"start": 18.93,
+"end": 19.32
+},
+{
+"text": "hacia",
+"start": 19.32,
+"end": 19.63
+},
+{
+"text": "atrás.",
+"start": 19.63,
+"end": 20.18
+},
+{
+"text": "Clase",
+"start": 20.18,
+"end": 20.51
+},
+{
+"text": "a",
+"start": 20.51,
+"end": 20.57
+},
+{
+"text": "las",
+"start": 20.57,
+"end": 20.77
+},
+{
+"text": "ocho.",
+"start": 20.77,
+"end": 21.03
+},
+{
+"text": "Veinte",
+"start": 21.12,
+"end": 21.49
+},
+{
+"text": "minutos",
+"start": 21.51,
+"end": 21.97
+},
+{
+"text": "de",
+"start": 21.97,
+"end": 22.1
+},
+{
+"text": "camino.",
+"start": 22.1,
+"end": 22.75
+},
+{
+"text": "Quince",
+"start": 22.76,
+"end": 23.14
+},
+{
+"text": "de",
+"start": 23.14,
+"end": 23.25
+},
+{
+"text": "desayuno.",
+"start": 23.27,
+"end": 23.88
+},
+{
+"text": "Diez",
+"start": 23.88,
+"end": 24.26
+},
+{
+"text": "para",
+"start": 24.26,
+"end": 24.51
+},
+{
+"text": "vestirse.",
+"start": 24.51,
+"end": 25.2
+},
+{
+"text": "Tiene",
+"start": 25.2,
+"end": 25.51
+},
+{
+"text": "que",
+"start": 25.51,
+"end": 25.68
+},
+{
+"text": "levantarse",
+"start": 25.76,
+"end": 26.33
+},
+{
+"text": "a",
+"start": 26.33,
+"end": 26.38
+},
+{
+"text": "las",
+"start": 26.38,
+"end": 26.58
+},
+{
+"text": "siete",
+"start": 26.58,
+"end": 26.77
+},
+{
+"text": "y",
+"start": 26.77,
+"end": 26.83
+},
+{
+"text": "cuarto.",
+"start": 26.83,
+"end": 27.39
+},
+{
+"text": "Lección",
+"start": 27.69,
+"end": 28.06
+},
+{
+"text": "tres:",
+"start": 28.06,
+"end": 28.43
+},
+{
+"text": "el",
+"start": 28.43,
+"end": 28.58
+},
+{
+"text": "margen.",
+"start": 28.58,
+"end": 29.24
+},
+{
+"text": "Sale",
+"start": 29.24,
+"end": 29.54
+},
+{
+"text": "cinco",
+"start": 29.54,
+"end": 29.76
+},
+{
+"text": "minutos",
+"start": 29.76,
+"end": 30.28
+},
+{
+"text": "antes.",
+"start": 30.28,
+"end": 30.62
+},
+{
+"text": "Por",
+"start": 30.72,
+"end": 30.83
+},
+{
+"text": "si",
+"start": 30.92,
+"end": 31.02
+},
+{
+"text": "acaso.",
+"start": 31.02,
+"end": 31.59
+},
+{
+"text": "Y",
+"start": 31.64,
+"end": 31.703
+},
+{
+"text": "el",
+"start": 31.703,
+"end": 31.83
+},
+{
+"text": "semáforo",
+"start": 31.83,
+"end": 32.41
+},
+{
+"text": "se",
+"start": 32.41,
+"end": 32.55
+},
+{
+"text": "pone",
+"start": 32.55,
+"end": 32.57
+},
+{
+"text": "en",
+"start": 32.95,
+"end": 33.01
+},
+{
+"text": "rojo.",
+"start": 33.01,
+"end": 33.64
+},
+{
+"text": "Pero",
+"start": 33.64,
+"end": 33.93
+},
+{
+"text": "Leo",
+"start": 34.03,
+"end": 34.17
+},
+{
+"text": "ya",
+"start": 34.17,
+"end": 34.32
+},
+{
+"text": "contaba",
+"start": 34.32,
+"end": 34.82
+},
+{
+"text": "con",
+"start": 34.88,
+"end": 35.07
+},
+{
+"text": "eso.",
+"start": 35.07,
+"end": 35.56
+},
+{
+"text": "Siete",
+"start": 35.57,
+"end": 35.82
+},
+{
+"text": "y",
+"start": 35.82,
+"end": 35.9
+},
+{
+"text": "cincuenta",
+"start": 35.9,
+"end": 36.324
+},
+{
+"text": "y",
+"start": 36.324,
+"end": 36.371
+},
+{
+"text": "ocho.",
+"start": 36.371,
+"end": 36.56
+},
+{
+"text": "Primero",
+"start": 36.63,
+"end": 37.14
+},
+{
+"text": "en",
+"start": 37.14,
+"end": 37.54
+},
+{
+"text": "clase.",
+"start": 37.54,
+"end": 38.1
+},
+{
+"text": "Habilidad",
+"start": 38.1,
+"end": 38.66
+},
+{
+"text": "aprendida:",
+"start": 38.66,
+"end": 39.35
+},
+{
+"text": "Paso",
+"start": 39.35,
+"end": 39.58
+},
+{
+"text": "Fantasma.",
+"start": 39.68,
+"end": 40.34
+},
+{
+"text": "Más",
+"start": 40.34,
+"end": 40.49
+},
+{
+"text": "cien",
+"start": 40.49,
+"end": 40.6
+},
+{
+"text": "de",
+"start": 40.99,
+"end": 41.05
+},
+{
+"text": "experiencia.",
+"start": 41.05,
+"end": 41.8
+},
+{
+"text": "¡Nivel",
+"start": 41.8,
+"end": 42.38
+},
+{
+"text": "cuatro!",
+"start": 42.38,
+"end": 42.52
+},
+{
+"text": "Kai",
+"start": 42.52,
+"end": 42.74
+},
+{
+"text": "entra",
+"start": 42.74,
+"end": 43.1
+},
+{
+"text": "corriendo…",
+"start": 43.1,
+"end": 43.75
+},
+{
+"text": "y",
+"start": 43.75,
+"end": 43.82
+},
+{
+"text": "se",
+"start": 43.82,
+"end": 43.96
+},
+{
+"text": "queda",
+"start": 43.96,
+"end": 44.29
+},
+{
+"text": "helado.",
+"start": 44.31,
+"end": 44.886
+},
+{
+"text": "¿Cómo",
+"start": 44.886,
+"end": 45.27
+},
+{
+"text": "has",
+"start": 45.38,
+"end": 45.48
+},
+{
+"text": "llegado",
+"start": 45.58,
+"end": 46.07
+},
+{
+"text": "antes",
+"start": 46.07,
+"end": 46.43
+},
+{
+"text": "que",
+"start": 46.43,
+"end": 46.65
+},
+{
+"text": "yo?",
+"start": 46.65,
+"end": 47.01
+},
+{
+"text": "Comenta",
+"start": 47.01,
+"end": 47.23
+},
+{
+"text": "a",
+"start": 47.23,
+"end": 47.61
+},
+{
+"text": "qué",
+"start": 47.61,
+"end": 47.81
+},
+{
+"text": "hora",
+"start": 47.81,
+"end": 48.05
+},
+{
+"text": "sales",
+"start": 48.16,
+"end": 48.46
+},
+{
+"text": "tú",
+"start": 48.46,
+"end": 48.59
+},
+{
+"text": "de",
+"start": 48.69,
+"end": 48.74
+},
+{
+"text": "casa.",
+"start": 48.74,
+"end": 49.25
+},
+{
+"text": "Y",
+"start": 49.25,
+"end": 49.322
+},
+{
+"text": "sigue",
+"start": 49.322,
+"end": 49.68
+},
+{
+"text": "la",
+"start": 49.68,
+"end": 49.8
+},
+{
+"text": "serie:",
+"start": 50.01,
+"end": 50.32
+},
+{
+"text": "se",
+"start": 50.32,
+"end": 50.46
+},
+{
+"text": "acerca",
+"start": 50.46,
+"end": 50.87
+},
+{
+"text": "el",
+"start": 50.98,
+"end": 51.04
+},
+{
+"text": "primer",
+"start": 51.04,
+"end": 51.42
+},
+{
+"text": "examen.",
+"start": 51.48,
+"end": 52.34
+}
+]
