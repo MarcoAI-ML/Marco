@@ -15,8 +15,8 @@ export default (T) => ({
   leo: { sala: "aula", x: 300, cara: 1 },
   reparto: [
     { id: "ren", tipo: "ren", sala: "aula", x: 800, cara: -1, oculto: true },
-    { id: "kai", tipo: "kai", sala: "campo", x: 700, cara: -1 },
-    { id: "bruno", tipo: "bruno", sala: "campo", x: 120, cara: 1, oculto: true },
+    { id: "kai", tipo: "kai", sala: "campo", x: 790, cara: -1 },
+    { id: "bruno", tipo: "bruno", sala: "campo", x: 620, cara: -1, oculto: true },
   ],
   guion: [
     // GANCHO: tres exámenes y un partido
@@ -87,7 +87,7 @@ export default (T) => ({
     ["L17", "nivel", 17],
     ["L17e+0.3", "aura", "leo", 0],
     ["L18", "aparece", "bruno"],
-    ["L18+0.6", "bocadillo", "bruno", "Leo, como capitán, hablarás delante de todo el colegio.", "L18e+0.3", 1],
+    ["L18+0.6", "bocadillo", "bruno", "Leo, como capitán, hablarás delante de todo el colegio.", "L18e+0.3", -1],
     ["L18", "pose", "bruno", "señalar", 0.3],
     ["colegio", "cara", "leo", "o", 0.6],
     ["colegio", "marca", "leo", "!", "L19"],

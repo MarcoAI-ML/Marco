@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel diecisiete. Y Leo tiene que hablar delante de todo el colegio.",
+  "start": 0.25,
+  "end": 3.943
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Solo de pensarlo, se queda en blanco.",
+  "start": 4.083,
+  "end": 6.128
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "Un líder no habla más alto. Habla más claro.",
+  "start": 6.448,
+  "end": 8.836
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: la Voz de Mando.",
+  "start": 9.216,
+  "end": 10.985
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "No te aprendas un texto entero. Elige solo tres ideas.",
+  "start": 11.125,
+  "end": 14.514
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Leo las apunta en una tarjeta. Una, dos, tres.",
+  "start": 14.654,
+  "end": 17.348
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ensayar en voz alta.",
+  "start": 17.728,
+  "end": 19.722
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Primero, delante del espejo. Luego, delante de mamá.",
+  "start": 19.862,
+  "end": 22.819
+ },
+ {
+  "i": 9,
+  "quien": "MAMA",
+  "texto": "Más despacio, cariño. Que se te entienda.",
+  "start": 23.139,
+  "end": 25.508
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: busca caras amigas.",
+  "start": 25.888,
+  "end": 27.956
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo no mira a todo el público. Mira a Ume. Mira a Nora.",
+  "start": 28.096,
+  "end": 30.942
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Y antes de cada idea, respira.",
+  "start": 31.082,
+  "end": 32.976
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Llega el día. Leo coge el micrófono.",
+  "start": 33.116,
+  "end": 35.162
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habla tranquilo. Y al final, todo el colegio aplaude.",
+  "start": 35.302,
+  "end": 38.121
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Voz de Mando.",
+  "start": 38.261,
+  "end": 40.205
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 40.345,
+  "end": 41.807
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel dieciocho!",
+  "start": 41.947,
+  "end": 43.129
+ },
+ {
+  "i": 18,
+  "quien": "KAI",
+  "texto": "Vale. Ese discurso ha estado bien.",
+  "start": 43.449,
+  "end": 45.443
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero al llegar a casa, mamá está enferma… y Leo tiene que hacer la cena.",
+  "start": 45.763,
+  "end": 49.481
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué te da más miedo: hablar en público o cocinar.",
+  "start": 49.621,
+  "end": 52.89
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué cocina Leo.",
+  "start": 53.03,
+  "end": 55.25
+ }
+]

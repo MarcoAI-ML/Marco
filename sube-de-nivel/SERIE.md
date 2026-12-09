@@ -21,6 +21,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 13 | Armadura del Sueño | 13 → 14 | **Armadura del Sueño**: dormir (móvil fuera 1 h antes, misma hora, cuarto oscuro y fresco) | Ren obliga a Leo a hacer un trabajo con Kai | ✅ hecho
 | 14 | Pacto de Rivales | 14 → 15 | **Pacto de Rivales**: trabajo en equipo (repartir por fuerzas, escuchar antes de hablar, compartir el mérito) | Leo se despierta sin ganas de nada | ✅ hecho
 | 15 | Llama Interior | 15 → 16 | **Llama Interior**: motivación (regla de los 2 minutos, no romper la cadena, recordar el porqué) | Tres exámenes y un partido la misma semana | ✅ hecho
+| 16 | Mapa del Tiempo | 16 → 17 | **Mapa del Tiempo**: organizarse (todo al papel, lo grande primero, bloques de 25 + 5) | Bruno: el capitán hablará delante de todo el colegio | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
