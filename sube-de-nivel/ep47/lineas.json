@@ -1,0 +1,142 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel cuarenta y siete. Un señor se desploma en el parque. Y todos se quedan mirando.",
+  "start": 0.25,
+  "end": 4.982
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Leo recuerda la regla de Pilar: PAS.",
+  "start": 5.122,
+  "end": 7.131
+ },
+ {
+  "i": 3,
+  "quien": "PILAR",
+  "texto": "En una emergencia, no hace falta ser médico. Hace falta no quedarse quieto.",
+  "start": 7.451,
+  "end": 12.283
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Paso uno: protege.",
+  "start": 12.603,
+  "end": 13.842
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Antes de acercarte, mira: ¿coches? ¿cables? ¿peligro?",
+  "start": 13.982,
+  "end": 16.776
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Si tú también te haces daño, ya son dos heridos.",
+  "start": 16.916,
+  "end": 19.581
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Paso dos: avisa al uno uno dos.",
+  "start": 19.721,
+  "end": 21.667
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Dónde estás. Qué ha pasado. Y no cuelgues hasta que te lo digan.",
+  "start": 21.807,
+  "end": 25.096
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Leo pone el altavoz. Y la operadora le guía.",
+  "start": 25.236,
+  "end": 27.557
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Paso tres: socorre.",
+  "start": 27.697,
+  "end": 28.942
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "¿Responde? ¿Respira? Respira. Entonces, de lado.",
+  "start": 29.082,
+  "end": 31.701
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Si no respirara, el uno uno dos te enseña a hacer las compresiones.",
+  "start": 31.841,
+  "end": 35.526
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En ocho minutos llega la ambulancia. El señor abre los ojos.",
+  "start": 35.666,
+  "end": 39.179
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Mano Sanadora.",
+  "start": 39.319,
+  "end": 41.39
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 41.53,
+  "end": 42.992
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel cuarenta y ocho!",
+  "start": 43.132,
+  "end": 44.677
+ },
+ {
+  "i": 17,
+  "quien": "PILAR",
+  "texto": "Los héroes no tienen capa. Tienen el uno uno dos.",
+  "start": 44.997,
+  "end": 48.205
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "Pero al día siguiente, el señor del parque llama a la puerta de Leo.",
+  "start": 48.525,
+  "end": 52.041
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Comenta si sabes qué significa PAS.",
+  "start": 52.181,
+  "end": 54.6
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué le trae el señor a Leo.",
+  "start": 54.74,
+  "end": 57.465
+ }
+]
