@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veintidós. Y alguien le escribe a Leo: sé tu contraseña.",
+  "start": 0.25,
+  "end": 3.693
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Su contraseña es su nombre y su cumpleaños. La misma en todo.",
+  "start": 3.833,
+  "end": 7.202
+ },
+ {
+  "i": 3,
+  "quien": "VEGA",
+  "texto": "Tu cuenta es tu casa. No dejes la llave debajo del felpudo.",
+  "start": 7.522,
+  "end": 11.183
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Escudo Digital.",
+  "start": 11.563,
+  "end": 13.432
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Una contraseña larga, una frase que solo tú entiendes. Distinta en cada cuenta.",
+  "start": 13.572,
+  "end": 18.216
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Y el código de verificación, activado.",
+  "start": 18.356,
+  "end": 20.525
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: cierra las ventanas.",
+  "start": 20.905,
+  "end": 22.772
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Perfil privado. Sin ubicación. Sin el nombre del instituto.",
+  "start": 22.912,
+  "end": 26.181
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Lo que subes a internet se queda para siempre.",
+  "start": 26.321,
+  "end": 28.767
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: si te acosan, no estás solo.",
+  "start": 29.147,
+  "end": 31.489
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Leo no responde. Hace capturas de todo.",
+  "start": 31.629,
+  "end": 33.874
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Bloquea la cuenta, la denuncia… y se lo cuenta a su madre.",
+  "start": 34.014,
+  "end": 37.058
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El instituto encuentra al culpable: un jugador del Norte que no aceptó perder.",
+  "start": 37.198,
+  "end": 41.641
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Al día siguiente, le pide perdón.",
+  "start": 41.781,
+  "end": 43.725
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Escudo Digital.",
+  "start": 43.865,
+  "end": 46.01
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 46.15,
+  "end": 47.611
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintitrés!",
+  "start": 47.751,
+  "end": 49.057
+ },
+ {
+  "i": 18,
+  "quien": "VEGA",
+  "texto": "Ahora, un reto de verdad.",
+  "start": 49.377,
+  "end": 50.994
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Le da un libro de trescientas páginas. Y Leo nunca ha terminado uno.",
+  "start": 51.314,
+  "end": 54.934
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta si usas la misma contraseña en todo.",
+  "start": 55.074,
+  "end": 57.769
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo lo termina.",
+  "start": 57.909,
+  "end": 60.254
+ }
+]

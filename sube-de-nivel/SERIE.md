@@ -26,6 +26,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 18 | Fuego de Cocina | 18 → 19 | **Fuego de Cocina**: cocinar (preparar antes de encender, seguridad, probar y ajustar) | Leo se tuerce el tobillo antes del torneo | ✅ hecho
 | 19 | Corazón de Hierro | 19 → 20 | **Corazón de Hierro**: resiliencia (lo que sí puedes hacer, pequeñas victorias, no alejarse del equipo) | La final: el Norte, tres años sin perder | ✅ hecho
 | 20 | La final del torneo | 20 → 21 · **rango C** | Jefe del arco 2: Voz de Mando, Corazón de Hierro y Pacto de Rivales contra el Norte (2-1) | Nueva zona: el instituto | ✅ hecho
+| 21 | Ojo de Halcón | 21 → 22 | **Ojo de Halcón**: bulos (quién lo dice, segunda fuente, pensar antes de compartir) | «Sé tu contraseña» | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 
