@@ -51,6 +51,7 @@ export const TIPOS = {
   ren: { hair: "#0f172a", style: "corto", hood: "#0ea5e9", hoodD: "#0369a1", pants: "#1e293b", shoe: "#f8fafc", skin: "#e0b48f", extra: ["cinta"], scale: 1.02 },
   emma: { hair: "#f3d27a", style: "larga", hood: "#7c3aed", hoodD: "#5b21b6", pants: "#1e3a8a", shoe: "#f9fafb", skin: "#f6d3bd", scale: 0.95 },
   mateo: { hair: "#9ca3af", style: "corto", hood: "#92400e", hoodD: "#78350f", pants: "#1f2937", shoe: "#f8fafc", skin: "#e2a982", extra: ["barbaGris", "arrugas"], scale: 1.05 },
+  pilar: { hair: "#f1f5f9", style: "moño", hood: "#a21caf", hoodD: "#86198f", pants: "#44403c", shoe: "#1f2937", skin: "#e9bfa0", extra: ["gafas", "arrugas"], scale: 0.86 },
   vega: { hair: "#1e3a8a", style: "larga", hood: "#f1f5f9", hoodD: "#cbd5e1", pants: "#334155", shoe: "#1e3a8a", skin: "#e8b796", scale: 0.97 },
   dani: { hair: "#7c2d12", style: "corto", hood: "#16a34a", hoodD: "#15803d", pants: "#1e3a8a", shoe: "#f8fafc", skin: "#d9a07a", extra: ["gafas"], scale: 0.95 },
   sara: { hair: "#111827", style: "coletas", hood: "#f97316", hoodD: "#c2410c", pants: "#312e81", shoe: "#f8fafc", skin: "#b9805a", scale: 0.93 },

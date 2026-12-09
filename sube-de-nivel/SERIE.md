@@ -38,6 +38,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 30 | La olimpiada del instituto | 30 → 31 · **rango B** | Jefe del arco 3: Mente de Estratega, Mano Abierta, Corriente Serena y Puente de Amistad contra el Norte (3-0) | Nueva misión: tu primer dinero | ✅ hecho
 | 31 | Bolsa de Oro | 31 → 32 | **Bolsa de Oro**: ahorrar (págate primero, tres huchas, la regla de las 24 horas). Llega el tío Mateo | Una oferta de tres por dos | ✅ hecho
 | 32 | Ojo del Mercader | 32 → 33 | **Ojo del Mercader**: comprar con cabeza (precio por kilo, necesitar o querer, detectar los trucos) | Una bici de 300 euros | ✅ hecho
+| 33 | Primer Encargo | 33 → 34 | **Primer Encargo**: ganar dinero (qué sabes hacer, ponerle precio, cumplir siempre). Llega la señora Pilar | Hablar delante de cien vecinos | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

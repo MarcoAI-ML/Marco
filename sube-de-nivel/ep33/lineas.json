@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel treinta y tres. Leo necesita trescientos euros para la bici.",
+  "start": 0.25,
+  "end": 4.064
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Con su paga, tardaría más de un año.",
+  "start": 4.204,
+  "end": 6.385
+ },
+ {
+  "i": 3,
+  "quien": "MATEO",
+  "texto": "El dinero no cae del cielo. Se gana resolviendo problemas.",
+  "start": 6.705,
+  "end": 10.216
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: ¿qué sabes hacer?",
+  "start": 10.596,
+  "end": 12.239
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Leo hace una lista. Sabe de móviles y tiene paciencia.",
+  "start": 12.379,
+  "end": 15.448
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Y en su edificio, los vecinos mayores no saben mandar fotos.",
+  "start": 15.588,
+  "end": 19.176
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: ponle precio.",
+  "start": 19.556,
+  "end": 21.163
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Ni gratis ni carísimo. Leo pregunta y decide: cinco euros la hora.",
+  "start": 21.303,
+  "end": 25.271
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Hace un cartel y lo cuelga en el portal.",
+  "start": 25.411,
+  "end": 27.556
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: cumple siempre.",
+  "start": 27.936,
+  "end": 29.645
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Llega puntual. Termina lo que promete. Y deja todo apuntado en un papel.",
+  "start": 29.785,
+  "end": 33.809
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "La señora Pilar se lo cuenta a todo el edificio.",
+  "start": 33.949,
+  "end": 36.768
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "En un mes, Leo tiene doce clientes.",
+  "start": 36.908,
+  "end": 38.952
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Y en tres meses, ¡la bici es suya!",
+  "start": 39.092,
+  "end": 41.112
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Primer Encargo.",
+  "start": 41.252,
+  "end": 43.322
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 43.462,
+  "end": 44.924
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel treinta y cuatro!",
+  "start": 45.064,
+  "end": 46.599
+ },
+ {
+  "i": 18,
+  "quien": "MATEO",
+  "texto": "Haz bien un trabajo pequeño, y te llegarán los grandes.",
+  "start": 46.919,
+  "end": 50.162
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero le piden que lo explique en la reunión del barrio. Delante de cien personas.",
+  "start": 50.482,
+  "end": 54.623
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué sabes hacer que podría ayudar a otros.",
+  "start": 54.763,
+  "end": 57.726
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver si Leo se atreve a hablar.",
+  "start": 57.866,
+  "end": 60.466
+ }
+]
