@@ -1,0 +1,732 @@
+[
+{
+"text": "Nivel",
+"start": 0.25,
+"end": 0.541
+},
+{
+"text": "doce.",
+"start": 0.541,
+"end": 1.009
+},
+{
+"text": "Y",
+"start": 1.009,
+"end": 1.066
+},
+{
+"text": "en",
+"start": 1.066,
+"end": 1.103
+},
+{
+"text": "clase",
+"start": 1.225,
+"end": 1.488
+},
+{
+"text": "hay",
+"start": 1.488,
+"end": 1.666
+},
+{
+"text": "una",
+"start": 1.666,
+"end": 1.844
+},
+{
+"text": "alumna",
+"start": 1.844,
+"end": 2.191
+},
+{
+"text": "nueva.",
+"start": 2.191,
+"end": 2.744
+},
+{
+"text": "Se",
+"start": 2.884,
+"end": 2.929
+},
+{
+"text": "llama",
+"start": 3.11,
+"end": 3.335
+},
+{
+"text": "Emma.",
+"start": 3.335,
+"end": 3.714
+},
+{
+"text": "Viene",
+"start": 3.714,
+"end": 4.039
+},
+{
+"text": "de",
+"start": 4.039,
+"end": 4.165
+},
+{
+"text": "Londres.",
+"start": 4.165,
+"end": 4.607
+},
+{
+"text": "Y",
+"start": 4.747,
+"end": 4.758
+},
+{
+"text": "no",
+"start": 4.758,
+"end": 4.915
+},
+{
+"text": "habla",
+"start": 4.915,
+"end": 5.384
+},
+{
+"text": "nada",
+"start": 5.384,
+"end": 5.72
+},
+{
+"text": "de",
+"start": 5.72,
+"end": 5.82
+},
+{
+"text": "español.",
+"start": 5.82,
+"end": 6.368
+},
+{
+"text": "Leo",
+"start": 6.508,
+"end": 6.61
+},
+{
+"text": "quiere",
+"start": 6.795,
+"end": 6.962
+},
+{
+"text": "saludarla…",
+"start": 7.064,
+"end": 7.694
+},
+{
+"text": "pero",
+"start": 7.694,
+"end": 7.814
+},
+{
+"text": "su",
+"start": 7.99,
+"end": 8.064
+},
+{
+"text": "inglés",
+"start": 8.064,
+"end": 8.426
+},
+{
+"text": "es",
+"start": 8.426,
+"end": 8.537
+},
+{
+"text": "de",
+"start": 8.546,
+"end": 8.611
+},
+{
+"text": "nivel",
+"start": 8.694,
+"end": 8.963
+},
+{
+"text": "uno.",
+"start": 8.963,
+"end": 9.352
+},
+{
+"text": "Un",
+"start": 9.672,
+"end": 9.7
+},
+{
+"text": "idioma",
+"start": 10.015,
+"end": 10.218
+},
+{
+"text": "no",
+"start": 10.265,
+"end": 10.348
+},
+{
+"text": "se",
+"start": 10.348,
+"end": 10.478
+},
+{
+"text": "estudia.",
+"start": 10.478,
+"end": 11.07
+},
+{
+"text": "Se",
+"start": 11.07,
+"end": 11.2
+},
+{
+"text": "vive.",
+"start": 11.2,
+"end": 11.598
+},
+{
+"text": "Diez",
+"start": 11.598,
+"end": 11.839
+},
+{
+"text": "minutos",
+"start": 12.034,
+"end": 12.478
+},
+{
+"text": "al",
+"start": 12.478,
+"end": 12.608
+},
+{
+"text": "día.",
+"start": 12.608,
+"end": 13.08
+},
+{
+"text": "Lección",
+"start": 13.46,
+"end": 13.702
+},
+{
+"text": "uno:",
+"start": 13.731,
+"end": 13.954
+},
+{
+"text": "la",
+"start": 14.041,
+"end": 14.176
+},
+{
+"text": "Lengua",
+"start": 14.176,
+"end": 14.582
+},
+{
+"text": "Universal.",
+"start": 14.582,
+"end": 15.405
+},
+{
+"text": "Diez",
+"start": 15.545,
+"end": 15.952
+},
+{
+"text": "minutos",
+"start": 15.952,
+"end": 16.425
+},
+{
+"text": "cada",
+"start": 16.425,
+"end": 16.689
+},
+{
+"text": "mañana.",
+"start": 16.689,
+"end": 17.096
+},
+{
+"text": "Ni",
+"start": 17.238,
+"end": 17.361
+},
+{
+"text": "uno",
+"start": 17.361,
+"end": 17.559
+},
+{
+"text": "menos.",
+"start": 17.559,
+"end": 17.966
+},
+{
+"text": "Cinco",
+"start": 18.106,
+"end": 18.249
+},
+{
+"text": "palabras",
+"start": 18.249,
+"end": 18.793
+},
+{
+"text": "nuevas.",
+"start": 18.793,
+"end": 19.166
+},
+{
+"text": "Y",
+"start": 19.252,
+"end": 19.271
+},
+{
+"text": "a",
+"start": 19.271,
+"end": 19.337
+},
+{
+"text": "desayunar.",
+"start": 19.337,
+"end": 20.273
+},
+{
+"text": "Lección",
+"start": 20.653,
+"end": 21.076
+},
+{
+"text": "dos:",
+"start": 21.076,
+"end": 21.389
+},
+{
+"text": "rodearse",
+"start": 21.389,
+"end": 21.885
+},
+{
+"text": "del",
+"start": 21.885,
+"end": 21.986
+},
+{
+"text": "idioma.",
+"start": 22.069,
+"end": 22.621
+},
+{
+"text": "Pone",
+"start": 22.761,
+"end": 22.899
+},
+{
+"text": "sus",
+"start": 22.899,
+"end": 23.274
+},
+{
+"text": "series",
+"start": 23.274,
+"end": 23.628
+},
+{
+"text": "en",
+"start": 23.628,
+"end": 23.757
+},
+{
+"text": "inglés.",
+"start": 23.757,
+"end": 24.161
+},
+{
+"text": "Con",
+"start": 24.161,
+"end": 24.358
+},
+{
+"text": "subtítulos.",
+"start": 24.358,
+"end": 25.176
+},
+{
+"text": "Y",
+"start": 25.316,
+"end": 25.505
+},
+{
+"text": "las",
+"start": 25.505,
+"end": 25.532
+},
+{
+"text": "canciones",
+"start": 25.532,
+"end": 26.081
+},
+{
+"text": "que",
+"start": 26.081,
+"end": 26.26
+},
+{
+"text": "cantaba",
+"start": 26.26,
+"end": 26.593
+},
+{
+"text": "sin",
+"start": 26.593,
+"end": 26.998
+},
+{
+"text": "saber…",
+"start": 26.998,
+"end": 27.169
+},
+{
+"text": "ahora",
+"start": 27.169,
+"end": 27.475
+},
+{
+"text": "las",
+"start": 27.475,
+"end": 27.646
+},
+{
+"text": "entiende.",
+"start": 27.727,
+"end": 28.554
+},
+{
+"text": "Lección",
+"start": 28.934,
+"end": 29.28
+},
+{
+"text": "tres:",
+"start": 29.28,
+"end": 29.616
+},
+{
+"text": "hablar",
+"start": 29.616,
+"end": 30.019
+},
+{
+"text": "sin",
+"start": 30.047,
+"end": 30.23
+},
+{
+"text": "miedo.",
+"start": 30.23,
+"end": 30.777
+},
+{
+"text": "Leo",
+"start": 30.917,
+"end": 31.127
+},
+{
+"text": "se",
+"start": 31.127,
+"end": 31.285
+},
+{
+"text": "equivoca.",
+"start": 31.285,
+"end": 31.875
+},
+{
+"text": "Mucho.",
+"start": 31.875,
+"end": 32.401
+},
+{
+"text": "Pero",
+"start": 32.541,
+"end": 32.71
+},
+{
+"text": "cada",
+"start": 32.85,
+"end": 33.075
+},
+{
+"text": "error",
+"start": 33.084,
+"end": 33.412
+},
+{
+"text": "es",
+"start": 33.412,
+"end": 33.553
+},
+{
+"text": "una",
+"start": 33.553,
+"end": 33.571
+},
+{
+"text": "palabra",
+"start": 33.759,
+"end": 34.227
+},
+{
+"text": "nueva.",
+"start": 34.227,
+"end": 34.761
+},
+{
+"text": "Treinta",
+"start": 34.901,
+"end": 35.33
+},
+{
+"text": "días",
+"start": 35.33,
+"end": 35.62
+},
+{
+"text": "después,",
+"start": 35.62,
+"end": 36.109
+},
+{
+"text": "se",
+"start": 36.129,
+"end": 36.269
+},
+{
+"text": "acerca",
+"start": 36.269,
+"end": 36.669
+},
+{
+"text": "a",
+"start": 36.669,
+"end": 36.878
+},
+{
+"text": "Emma.",
+"start": 36.878,
+"end": 37.198
+},
+{
+"text": "Y",
+"start": 37.338,
+"end": 37.396
+},
+{
+"text": "la",
+"start": 37.396,
+"end": 37.511
+},
+{
+"text": "saluda",
+"start": 37.511,
+"end": 37.856
+},
+{
+"text": "en",
+"start": 37.856,
+"end": 37.963
+},
+{
+"text": "inglés.",
+"start": 37.963,
+"end": 38.267
+},
+{
+"text": "Sin",
+"start": 38.267,
+"end": 38.621
+},
+{
+"text": "trabarse.",
+"start": 38.621,
+"end": 39.361
+},
+{
+"text": "Emma",
+"start": 39.501,
+"end": 39.795
+},
+{
+"text": "sonríe.",
+"start": 39.795,
+"end": 40.419
+},
+{
+"text": "Habilidad",
+"start": 40.559,
+"end": 40.893
+},
+{
+"text": "aprendida:",
+"start": 40.893,
+"end": 41.594
+},
+{
+"text": "Lengua",
+"start": 41.594,
+"end": 41.928
+},
+{
+"text": "Universal.",
+"start": 42.054,
+"end": 42.733
+},
+{
+"text": "Más",
+"start": 42.873,
+"end": 43.015
+},
+{
+"text": "cien",
+"start": 43.015,
+"end": 43.458
+},
+{
+"text": "de",
+"start": 43.458,
+"end": 43.555
+},
+{
+"text": "experiencia.",
+"start": 43.777,
+"end": 44.335
+},
+{
+"text": "¡Nivel",
+"start": 44.475,
+"end": 44.864
+},
+{
+"text": "trece!",
+"start": 44.864,
+"end": 45.442
+},
+{
+"text": "Pero",
+"start": 45.582,
+"end": 45.745
+},
+{
+"text": "Kai",
+"start": 45.927,
+"end": 46.018
+},
+{
+"text": "también",
+"start": 46.018,
+"end": 46.444
+},
+{
+"text": "quiere",
+"start": 46.444,
+"end": 46.807
+},
+{
+"text": "hablar",
+"start": 46.807,
+"end": 47.17
+},
+{
+"text": "con",
+"start": 47.17,
+"end": 47.333
+},
+{
+"text": "Emma.",
+"start": 47.524,
+"end": 47.678
+},
+{
+"text": "Comenta",
+"start": 47.818,
+"end": 48.272
+},
+{
+"text": "qué",
+"start": 48.272,
+"end": 48.46
+},
+{
+"text": "idioma",
+"start": 48.46,
+"end": 48.865
+},
+{
+"text": "te",
+"start": 48.865,
+"end": 48.994
+},
+{
+"text": "gustaría",
+"start": 48.994,
+"end": 49.468
+},
+{
+"text": "aprender.",
+"start": 49.557,
+"end": 50.179
+},
+{
+"text": "Y",
+"start": 50.319,
+"end": 50.37
+},
+{
+"text": "sigue",
+"start": 50.37,
+"end": 50.412
+},
+{
+"text": "la",
+"start": 50.735,
+"end": 50.777
+},
+{
+"text": "serie",
+"start": 50.777,
+"end": 51.065
+},
+{
+"text": "para",
+"start": 51.065,
+"end": 51.294
+},
+{
+"text": "ver",
+"start": 51.294,
+"end": 51.456
+},
+{
+"text": "la",
+"start": 51.464,
+"end": 51.506
+},
+{
+"text": "siguiente",
+"start": 51.583,
+"end": 52.092
+},
+{
+"text": "habilidad.",
+"start": 52.092,
+"end": 52.906
+}
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel catorce. Y Leo tiene que hacer un trabajo… con Kai.",
+  "start": 0.25,
+  "end": 3.275
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Al primer minuto, ya están discutiendo.",
+  "start": 3.415,
+  "end": 5.633
+ },
+ {
+  "i": 3,
+  "quien": "REN",
+  "texto": "Dos rivales juntos valen por cuatro. Si aprenden a sumar.",
+  "start": 5.953,
+  "end": 9.392
+ },
+ {
+  "i": 4,
+  "quien": "NARRADOR",
+  "texto": "Lección uno: el Pacto de Rivales.",
+  "start": 9.772,
+  "end": 11.694
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Cada uno hace lo que mejor se le da.",
+  "start": 11.834,
+  "end": 13.84
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "Kai dibuja rapidísimo. Leo organiza.",
+  "start": 13.98,
+  "end": 16.403
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Lección dos: escuchar antes de hablar.",
+  "start": 16.783,
+  "end": 18.976
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Kai propone una idea loca.",
+  "start": 19.116,
+  "end": 20.83
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Leo, en vez de decir que no, pregunta: ¿cómo lo harías?",
+  "start": 20.97,
+  "end": 23.716
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Y la idea loca… funciona.",
+  "start": 23.856,
+  "end": 25.45
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Lección tres: compartir el mérito.",
+  "start": 25.83,
+  "end": 27.807
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "El día de la presentación, Leo dice que la idea fue de Kai.",
+  "start": 27.947,
+  "end": 31.023
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "Kai se queda sin palabras.",
+  "start": 31.163,
+  "end": 32.725
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Nota final: un diez.",
+  "start": 32.865,
+  "end": 34.178
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "Habilidad aprendida: Pacto de Rivales.",
+  "start": 34.319,
+  "end": 36.474
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 36.614,
+  "end": 38.076
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel quince!",
+  "start": 38.216,
+  "end": 39.233
+ },
+ {
+  "i": 18,
+  "quien": "KAI",
+  "texto": "No ha estado mal. Pero sigo siendo mejor.",
+  "start": 39.553,
+  "end": 41.922
+ },
+ {
+  "i": 19,
+  "quien": "NARRADOR",
+  "texto": "Pero al día siguiente, Leo se despierta sin ganas de nada.",
+  "start": 42.242,
+  "end": 45.337
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Comenta con quién harías tú equipo.",
+  "start": 45.477,
+  "end": 47.438
+ },
+ {
+  "i": 21,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie para ver qué le pasa a Leo.",
+  "start": 47.578,
+  "end": 49.873
+ }
+]

@@ -63,5 +63,16 @@ for i in range(len(g)):
         a = res[i - 1][1] if i > 0 else 0.0
         b = res[j][0] if j < len(g) else a + 0.4 * (j - i)
         for k in range(i, j): res[k] = (round(a + (b - a) * (k - i) / (j - i), 3), round(a + (b - a) * (k - i + 1) / (j - i), 3))
+# cada frase se ajusta a su inicio y fin reales (lineas.json, exactos porque la voz se sintetiza frase a frase):
+# whisper puede adelantarse o retrasarse medio segundo, y así los subtítulos y los efectos caen justo.
+import os
+if os.path.exists("lineas.json"):
+    LIN = json.load(open("lineas.json", encoding="utf-8")); k = 0
+    for ln in open("guion.txt", encoding="utf-8"):
+        ln = re.sub(r"^[A-ZÁÉÍÓÚÑ]+:\s*", "", ln.strip()); n = len([w for w in ln.split() if norm(w)])
+        if not n: continue
+        li = LIN.pop(0); seg = res[k:k + n]; s0, s1 = seg[0][0], seg[-1][1]; d = max(0.01, s1 - s0)
+        f = lambda x: round(li["start"] + (x - s0) / d * (li["end"] - li["start"]), 3)
+        res[k:k + n] = [(f(a_), f(b_)) for a_, b_ in seg]; k += n
 json.dump([{"text": w, "start": s, "end": e} for w, (s, e) in zip(g, res)], open("palabras.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(f"palabras.json escrito · guion={len(g)} palabras, transcripción={len(t)} palabras, diferencias={bad}")

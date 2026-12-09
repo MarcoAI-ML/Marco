@@ -18,7 +18,7 @@ export default (T) => ({
     { id: "emma", tipo: "emma", sala: "aula", x: 620, cara: -1 },
     { id: "ren", tipo: "ren", sala: "aula", x: 800, cara: -1, oculto: true },
     { id: "ren2", tipo: "ren", sala: "dojo", x: 700, cara: -1 },
-    { id: "emma2", tipo: "emma", sala: "clase", x: 620, cara: -1 },
+    { id: "emma2", tipo: "emma", sala: "clase", x: 560, cara: -1 },
     { id: "kai", tipo: "kai", sala: "clase", x: 800, cara: -1, oculto: true },
   ],
   guion: [
