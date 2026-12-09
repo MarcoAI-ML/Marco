@@ -24,6 +24,7 @@ Cada episodio parte de donde acabó el anterior. Antes de escribir uno nuevo, mi
 | 16 | Mapa del Tiempo | 16 → 17 | **Mapa del Tiempo**: organizarse (todo al papel, lo grande primero, bloques de 25 + 5) | Bruno: el capitán hablará delante de todo el colegio | ✅ hecho
 | 17 | Voz de Mando | 17 → 18 | **Voz de Mando**: hablar en público (tres ideas, ensayar en voz alta, caras amigas y respirar) | Mamá enferma: Leo tiene que hacer la cena | ✅ hecho
 | 18 | Fuego de Cocina | 18 → 19 | **Fuego de Cocina**: cocinar (preparar antes de encender, seguridad, probar y ajustar) | Leo se tuerce el tobillo antes del torneo | ✅ hecho
+| 19 | Corazón de Hierro | 19 → 20 | **Corazón de Hierro**: resiliencia (lo que sí puedes hacer, pequeñas victorias, no alejarse del equipo) | La final: el Norte, tres años sin perder | ✅ hecho
 
 ## Reparto (mismos diseños y colores siempre; ver `motor/piezas.mjs`)
 

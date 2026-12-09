@@ -1,0 +1,163 @@
+[
+ {
+  "i": 1,
+  "quien": "NARRADOR",
+  "texto": "Nivel veinte. Final del torneo regional. Contra el Norte.",
+  "start": 0.25,
+  "end": 3.394
+ },
+ {
+  "i": 2,
+  "quien": "NARRADOR",
+  "texto": "Tres años sin perder. Y un campo lleno.",
+  "start": 3.534,
+  "end": 5.763
+ },
+ {
+  "i": 3,
+  "quien": "NARRADOR",
+  "texto": "Si ganan, Leo sube al rango C.",
+  "start": 5.903,
+  "end": 7.703
+ },
+ {
+  "i": 4,
+  "quien": "BRUNO",
+  "texto": "Todo lo que has aprendido, capitán. Hoy.",
+  "start": 8.023,
+  "end": 10.428
+ },
+ {
+  "i": 5,
+  "quien": "NARRADOR",
+  "texto": "Parte uno: el vestuario.",
+  "start": 10.748,
+  "end": 12.296
+ },
+ {
+  "i": 6,
+  "quien": "NARRADOR",
+  "texto": "El equipo tiembla. Leo usa la Voz de Mando.",
+  "start": 12.436,
+  "end": 14.731
+ },
+ {
+  "i": 7,
+  "quien": "NARRADOR",
+  "texto": "Tres ideas: calma, pase y corazón.",
+  "start": 14.871,
+  "end": 16.954
+ },
+ {
+  "i": 8,
+  "quien": "NARRADOR",
+  "texto": "Parte dos: el golpe.",
+  "start": 17.094,
+  "end": 18.477
+ },
+ {
+  "i": 9,
+  "quien": "NARRADOR",
+  "texto": "Minuto diez. El Norte marca. Cero a uno.",
+  "start": 18.617,
+  "end": 20.985
+ },
+ {
+  "i": 10,
+  "quien": "NARRADOR",
+  "texto": "Leo activa el Corazón de Hierro. Nadie baja la cabeza.",
+  "start": 21.125,
+  "end": 24.119
+ },
+ {
+  "i": 11,
+  "quien": "NARRADOR",
+  "texto": "Parte tres: el pacto.",
+  "start": 24.259,
+  "end": 25.683
+ },
+ {
+  "i": 12,
+  "quien": "NARRADOR",
+  "texto": "Último minuto. Leo tiene el balón. Kai está solo.",
+  "start": 26.063,
+  "end": 28.783
+ },
+ {
+  "i": 13,
+  "quien": "NARRADOR",
+  "texto": "El viejo Leo tiraría. El nuevo Leo, pasa.",
+  "start": 28.923,
+  "end": 31.416
+ },
+ {
+  "i": 14,
+  "quien": "NARRADOR",
+  "texto": "Kai empata. Y en el descuento… ¡Leo marca!",
+  "start": 31.556,
+  "end": 33.672
+ },
+ {
+  "i": 15,
+  "quien": "NARRADOR",
+  "texto": "¡Dos a uno! ¡Campeones!",
+  "start": 33.812,
+  "end": 35.257
+ },
+ {
+  "i": 16,
+  "quien": "NARRADOR",
+  "texto": "Torneo superado. ¡Rango C!",
+  "start": 35.397,
+  "end": 37.103
+ },
+ {
+  "i": 17,
+  "quien": "NARRADOR",
+  "texto": "Más cien de experiencia.",
+  "start": 37.243,
+  "end": 38.705
+ },
+ {
+  "i": 18,
+  "quien": "NARRADOR",
+  "texto": "¡Nivel veintiuno!",
+  "start": 38.845,
+  "end": 39.955
+ },
+ {
+  "i": 19,
+  "quien": "KAI",
+  "texto": "Buen pase, capitán. Te debo una.",
+  "start": 40.275,
+  "end": 42.221
+ },
+ {
+  "i": 20,
+  "quien": "NARRADOR",
+  "texto": "Fin del arco dos.",
+  "start": 42.541,
+  "end": 43.739
+ },
+ {
+  "i": 21,
+  "quien": "SISTEMA",
+  "texto": "Nueva zona desbloqueada: el instituto.",
+  "start": 44.059,
+  "end": 46.252
+ },
+ {
+  "i": 22,
+  "quien": "NARRADOR",
+  "texto": "Comenta qué habilidad del arco dos te ha gustado más.",
+  "start": 46.572,
+  "end": 49.466
+ },
+ {
+  "i": 23,
+  "quien": "NARRADOR",
+  "texto": "Y sigue la serie: empieza el rango C.",
+  "start": 49.606,
+  "end": 51.748
+ }
+]
