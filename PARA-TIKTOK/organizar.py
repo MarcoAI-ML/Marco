@@ -1,6 +1,7 @@
 """Organiza todos los vídeos para subirlos a TikTok, en orden cronológico, con título y descripción,
 y junta todos los guiones en GUIONES.md. Uso: python3 PARA-TIKTOK/organizar.py (desde la raíz del repo)."""
-import os, re, importlib.util, shutil
+import os, re, importlib.util, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from titulos import texto
 R = "/home/user/Marco"; O = f"{R}/PARA-TIKTOK"
 def enlaza(src, dst):
     if os.path.exists(dst): os.remove(dst)
@@ -46,8 +47,7 @@ for e in datos:
 # --- salida ---
 for d in {i[0] for i in items}: shutil.rmtree(f"{O}/{d}", ignore_errors=True)
 pub = ["# Publicar en TikTok · todo en orden cronológico", "",
-       "Cada vídeo está en su carpeta con un `.txt` al lado que tiene el **título** y la **descripción** listos para copiar.",
-       "En TikTok, pega el título como primera línea de la descripción (o en el campo «Título» si te aparece).", "",
+       "Cada vídeo tiene al lado un `.txt` con su **título y hashtags**, listos para pegar en la descripción de TikTok.", "",
        "**Antes de publicar, en «Más opciones» activa «Contenido generado por IA»**: las voces son sintéticas y la animación está hecha por ordenador.", "",
        "| # | Vídeo | Título |", "|---|---|---|"]
 detalle = []; k = 0; sin_video = []
@@ -56,7 +56,8 @@ for carpeta, nombre, v, tit, desc, *_ in items:
     k += 1; os.makedirs(f"{O}/{carpeta}", exist_ok=True)
     base = re.sub(r"\s+", " ", re.sub(r"[^\w\s\-()·]", "", f"{k:02d} - {nombre}")).strip()
     enlaza(v, f"{O}/{carpeta}/{base}.mp4")
-    open(f"{O}/{carpeta}/{base}.txt", "w", encoding="utf-8").write(f"TÍTULO\n{tit}\n\nDESCRIPCIÓN\n{desc}\n")
+    tit, hs = texto(k); desc = f"{tit}\n{hs}"
+    open(f"{O}/{carpeta}/{base}.txt", "w", encoding="utf-8").write(f"DESCRIPCIÓN PARA TIKTOK (copiar tal cual)\n\n{desc}\n")
     pub.append(f"| {k} | `{carpeta}/{base}.mp4` | {tit} |")
     detalle += [f"\n## {k}. {tit}\n", f"Archivo: `{carpeta}/{base}.mp4`\n", "```text", tit, "", desc, "```"]
 pub += ["", "---", "# Títulos y descripciones"] + detalle
